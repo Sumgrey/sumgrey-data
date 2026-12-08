@@ -1,0 +1,6 @@
+{
+  "label_draft": "Borrador",
+  "label_latest": "Última",
+  "label_locked": "Bloqueado por {{user}}",
+  "label_version": "v{{version}}"
+}

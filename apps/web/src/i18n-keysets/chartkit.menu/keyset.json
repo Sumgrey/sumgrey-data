@@ -1,0 +1,136 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "add-smoothing": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "add-trend": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_apply": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_cancel": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "compare-last-day": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "compare-last-year": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "data-export": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "embedded": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "get-code": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "hide-comments": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "hide-compare": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "hide-full-period": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "hide-holidays": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "hide-normalize": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "manage-comments": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "modeling": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "modeling-settings": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "normalize": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "normalize-division": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "normalize-subtraction": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "open-as-table": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "open-edit": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "open-fullscreen": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "open-in-window": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "remove-smoothing": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "remove-trend": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "show-comments": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "show-full-period": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "show-holidays": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "show-sources": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "title_select-action": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

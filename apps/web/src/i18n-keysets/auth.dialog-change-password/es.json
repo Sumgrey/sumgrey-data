@@ -1,0 +1,14 @@
+{
+  "button_cancel": "Cancelar",
+  "button_save": "Guardar",
+  "label_admin-notification": "Establece una contraseña temporal y pide al usuario que la cambie en los ajustes de la cuenta",
+  "label_error-incorrect-old-password": "La contraseña actual es incorrecta",
+  "label_error-passwords-not-match": "Las contraseñas no coinciden",
+  "label_error-required-fields": "Debes rellenar los campos obligatorios",
+  "label_new-password": "Nueva contraseña",
+  "label_old-password": "Contraseña actual",
+  "label_password": "Contraseña",
+  "label_repeat-password": "Repite la contraseña",
+  "label_success-change": "Contraseña cambiada correctamente",
+  "title_change-password": "Cambiar contraseña"
+}

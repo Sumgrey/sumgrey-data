@@ -1,0 +1,12 @@
+{
+  "label_empty-state-not-found-description": "Prueba a introducir otro valor",
+  "label_empty-state-not-found-title": "No se ha encontrado nada",
+  "label_empty-state-template-description": "Empieza a escribir el nombre de una entidad",
+  "label_empty-state-template-title": "Todavía no hay nada",
+  "label_option-all": "Todos los tipos",
+  "label_option-connections": "Conexiones",
+  "label_option-datasets": "Datasets",
+  "label_option-widgets": "Gráficos",
+  "label_search-filter-placeholder": "Buscar por nombre",
+  "label_type-select-placeholder": "Selecciona un tipo"
+}

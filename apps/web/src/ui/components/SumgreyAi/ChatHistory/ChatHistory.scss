@@ -1,0 +1,78 @@
+.sg-ai-history {
+    &__content {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        width: 360px;
+        max-width: calc(100vw - 32px);
+        padding: 12px;
+    }
+
+    &__list {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        max-height: min(440px, 60vh);
+        overflow-y: auto;
+    }
+
+    &__state {
+        display: flex;
+        justify-content: center;
+        padding: 16px;
+        text-align: center;
+    }
+
+    &__group {
+        display: flex;
+        flex-direction: column;
+    }
+
+    &__group-title {
+        padding: 4px 8px;
+    }
+
+    &__item {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        padding-right: 4px;
+        border-radius: var(--g-border-radius-m);
+
+        &:hover {
+            background: var(--g-color-base-simple-hover);
+        }
+
+        &_current {
+            background: var(--g-color-base-selection);
+
+            &:hover {
+                background: var(--g-color-base-selection-hover);
+            }
+        }
+    }
+
+    &__item-open {
+        flex: 1;
+        min-width: 0;
+        padding: 8px;
+        border: none;
+        background: transparent;
+        color: var(--g-color-text-primary);
+        font: inherit;
+        text-align: left;
+        overflow: hidden;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+        cursor: pointer;
+    }
+
+    &__item-delete {
+        opacity: 0;
+    }
+
+    &__item:hover &__item-delete,
+    &__item-delete:focus-visible {
+        opacity: 1;
+    }
+}

@@ -1,0 +1,184 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "button_apply": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_cancel": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_continue": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_copy": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_disable-all": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_enable-all": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_refresh": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_repeat": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_access-by-link": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_alert-publish-text": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_alert-publish-text-many": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_alert-unpublish-text": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_alert-unpublish-text-many": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_author-description": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_author-link": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_author-link-error": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_author-subject-dash": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_author-subject-widget": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_author-text": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_dataset-deny-publish": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_loading-failed": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_main-attention": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_main-subject-dash": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_main-subject-widget": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_no-permission-alert": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_placeholder-publishing-not-enabled": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_some-entries-not-ready": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "md_label_unavaible-publication-attention": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_alert-publish-title": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_alert-publish-title-many": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_alert-unpublish-title": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_alert-unpublish-title-many": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_author": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_connection-relations": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_current-entry": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_dataset-relations": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_main-title": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_object-relations": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_widget-relations": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "toast_get-publication-preview-failed": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "toast_link-copied": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "toast_switch-publication-status-failed": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "toast_switch-publication-status-success": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+# Spanish translation of Sumgrey Data.
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: 2023-09-22 08:16+0000\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "label_connector-starrocks"
+msgstr "StarRocks"
+
+msgid "field_listing-sources"
+msgstr "Solicitar la lista de tablas"
+
+msgid "label_listing-sources-tooltip"
+msgstr ""
+"Desactívalo si cargar la lista de tablas desde la fuente tarda demasiado o "
+"produce errores; en ese caso, añade las tablas mediante consultas SQL"
+
+msgid "value_listing-sources-off"
+msgstr "Desactivado"
+
+msgid "value_listing-sources-on"
+msgstr "Activado"
+
+msgid "label_starrocks-ssl-enabled-tooltip"
+msgstr "Si la opción está activada, se exige el uso de SSL en la conexión."
+
+msgid "source_templates-label-starrocks_catalog"
+msgstr "Nombre del catálogo"
+
+msgid "db_name-label"
+msgstr "Catálogo"

@@ -1,0 +1,53 @@
+[tool.poetry]
+authors = ["Sumgrey"]
+description = ""
+license = "Apache 2.0"
+name = "dl-query-processing"
+packages = [{include = "dl_query_processing"}]
+readme = "README.md"
+version = "0.0.1"
+
+[tool.poetry.dependencies]
+attrs = "*"
+ciso8601 = "*"
+dl-app-tools = {path = "../dl_app_tools"}
+dl-constants = {path = "../dl_constants"}
+dl-core = {path = "../dl_core"}
+dl-formula = {path = "../dl_formula"}
+dl-model-tools = {path = "../dl_model_tools"}
+dl-utils = {path = "../dl_utils"}
+frozendict = "*"
+python = ">=3.12, <3.13"
+pytz = "*"
+
+[tool.poetry.group.tests.dependencies]
+pytest = "*"
+
+[tool.deptry.package_module_name_map]
+python-dateutil = "dateutil"
+
+[tool.mypy]
+check_untyped_defs = true
+disallow_untyped_defs = true
+exclude = ["dl_query_processing_tests"]
+strict_optional = true
+warn_redundant_casts = true
+warn_unused_configs = true
+warn_unused_ignores = true
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+minversion = "6.0"
+testpaths = ["dl_query_processing_tests/unit"]
+timeout = 600
+
+[build-system]
+build-backend = "poetry.core.masonry.api"
+requires = [
+  "poetry-core",
+]
+
+[datalens.pytest.unit]
+root_dir = "dl_query_processing_tests/"
+skip_compose = "true"
+target_path = "unit"

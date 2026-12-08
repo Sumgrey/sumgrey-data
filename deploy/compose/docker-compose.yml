@@ -1,0 +1,251 @@
+# Sumgrey Data — local deployment with Docker Compose.
+#
+#   1. bash deploy/init.sh            # creates deploy/compose/.env with random secrets
+#   2. bash deploy/build-images.sh    # builds every image locally (sumgrey/*)
+#   3. docker compose -f deploy/compose/docker-compose.yml up -d
+#   4. open http://localhost:8080 (user "admin", password printed by init.sh)
+#
+# No secret has a default value here: compose refuses to start until init.sh has run.
+
+name: sumgrey-data
+
+x-auth-public-key: &auth-public-key ${AUTH_TOKEN_PUBLIC_KEY:?run bash deploy/init.sh first}
+
+services:
+  postgres:
+    container_name: sumgrey-postgres
+    image: sumgrey/postgres:${SG_VERSION:-0.1.0}
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "pg_isready", "-d", "pg-us-db", "-U", "pg-user"]
+      interval: 10s
+      retries: 6
+      timeout: 5s
+      start_period: 3s
+    environment:
+      HC: 0
+      CONTROL_API_CRYPTO_KEY: ${CONTROL_API_CRYPTO_KEY:?run bash deploy/init.sh first}
+      US_ENDPOINT: http://meta:8080
+      POSTGRES_HOST: localhost
+      POSTGRES_PORT: 5432
+      POSTGRES_MAX_CONNECTIONS: 512
+      POSTGRES_USER: pg-user
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?run bash deploy/init.sh first}
+      POSTGRES_DB_COMPENG: pg-compeng-db
+      POSTGRES_DB_AUTH: pg-auth-db
+      POSTGRES_DB_US: pg-us-db
+      POSTGRES_DB_DEMO: pg-demo-db
+      POSTGRES_DB_META_MANAGER: pg-meta-manager-db
+      POSTGRES_DB_TEMPORAL: pg-temporal-db
+      POSTGRES_DB_TEMPORAL_VISIBILITY: pg-temporal-visibility-db
+      INIT_DEMO_DATA: ${SG_DEMO_DATA:-1}
+      INIT_DB_DEMO: ${SG_DEMO_DATA:-1}
+      INIT_DB_AUTH: 1
+      INIT_DB_META_MANAGER: 1
+      INIT_DB_TEMPORAL: 1
+      INIT_EXTERNAL_POSTGRES: 0
+    volumes:
+      - db-postgres:/var/lib/postgresql/data
+
+  temporal:
+    container_name: sumgrey-temporal
+    image: sumgrey/temporal:${SG_VERSION:-0.1.0}
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "/etc/temporal/healthcheck.sh"]
+      interval: 10s
+      retries: 6
+      timeout: 5s
+      start_period: 3s
+    environment:
+      POSTGRES_HOST: postgres
+      POSTGRES_PORT: 5432
+      POSTGRES_USER: pg-user
+      POSTGRES_DB: pg-temporal-db
+      POSTGRES_DB_VISIBILITY: pg-temporal-visibility-db
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?run bash deploy/init.sh first}
+      POSTGRES_TLS_ENABLED: "false"
+      POSTGRES_TLS_DISABLE_HOST_VERIFICATION: "true"
+      POSTGRES_TLS_CA_FILE: ""
+      TEMPORAL_AUTH_ENABLED: "true"
+      TEMPORAL_AUTH_PUBLIC_KEY: ${TEMPORAL_AUTH_PUBLIC_KEY:?run bash deploy/init.sh first}
+      TEMPORAL_AUTH_PRIVATE_KEY: ${TEMPORAL_AUTH_PRIVATE_KEY:?run bash deploy/init.sh first}
+      NAMESPACES: meta-manager
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  control-api:
+    container_name: sumgrey-control-api
+    image: sumgrey/control-api:${SG_VERSION:-0.1.0}
+    restart: unless-stopped
+    environment:
+      BI_API_UWSGI_WORKERS_COUNT: 4
+      RQE_FORCE_OFF: 1
+      RQE_SECRET_KEY: ""
+      DL_CRY_ACTUAL_KEY_ID: KEY
+      DL_CRY_KEY_VAL_ID_KEY: ${CONTROL_API_CRYPTO_KEY:?run bash deploy/init.sh first}
+      US_HOST: http://meta:8080
+      US_MASTER_TOKEN: ${US_MASTER_TOKEN:?run bash deploy/init.sh first}
+      US_DYNAMIC_AUTH_PRIVATE_KEY: ${BI_DYNAMIC_US_AUTH_PRIVATE_KEY:?run bash deploy/init.sh first}
+      AUTH__TYPE: NATIVE
+      AUTH__JWT_ALGORITHM: PS256
+      AUTH__JWT_KEY: *auth-public-key
+
+  data-api:
+    container_name: sumgrey-data-api
+    image: sumgrey/data-api:${SG_VERSION:-0.1.0}
+    restart: unless-stopped
+    environment:
+      GUNICORN_WORKERS_COUNT: 5
+      RQE_FORCE_OFF: 1
+      CACHES_ON: 0
+      MUTATIONS_CACHES_ON: 0
+      RQE_SECRET_KEY: ""
+      DL_CRY_ACTUAL_KEY_ID: KEY
+      DL_CRY_KEY_VAL_ID_KEY: ${CONTROL_API_CRYPTO_KEY:?run bash deploy/init.sh first}
+      BI_COMPENG_PG_ON: 1
+      BI_COMPENG_PG_URL: postgres://pg-user:${POSTGRES_PASSWORD:?run bash deploy/init.sh first}@postgres:5432/pg-compeng-db
+      US_HOST: http://meta:8080
+      US_MASTER_TOKEN: ${US_MASTER_TOKEN:?run bash deploy/init.sh first}
+      US_DYNAMIC_AUTH_PRIVATE_KEY: ${BI_DYNAMIC_US_AUTH_PRIVATE_KEY:?run bash deploy/init.sh first}
+      AUTH__TYPE: NATIVE
+      AUTH__JWT_ALGORITHM: PS256
+      AUTH__JWT_KEY: *auth-public-key
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  meta:
+    container_name: sumgrey-meta
+    image: sumgrey/meta:${SG_VERSION:-0.1.0}
+    restart: unless-stopped
+    environment:
+      APP_INSTALLATION: opensource
+      APP_ENV: prod
+      APP_PORT: 8080
+      AUTH_ENDPOINT: http://auth:8080
+      MASTER_TOKEN: ${US_MASTER_TOKEN:?run bash deploy/init.sh first}
+      BI_MASTER_TOKEN_PUBLIC_KEY_PRIMARY: ${BI_DYNAMIC_US_AUTH_PUBLIC_KEY:?run bash deploy/init.sh first}
+      UI_MASTER_TOKEN_PUBLIC_KEY_PRIMARY: ${UI_DYNAMIC_US_AUTH_PUBLIC_KEY:?run bash deploy/init.sh first}
+      AUTH_MASTER_TOKEN: ${AUTH_MASTER_TOKEN:?run bash deploy/init.sh first}
+      POSTGRES_DSN_LIST: postgres://pg-user:${POSTGRES_PASSWORD:?run bash deploy/init.sh first}@postgres:5432/pg-us-db
+      # encrypts secrets stored in the database (falls back to MASTER_TOKEN when empty)
+      SG_SECRETS_KEY: ${SG_SECRETS_KEY:-}
+      US_SURPRESS_DB_STATUS_LOGS: "true"
+      SKIP_INSTALL_DB_EXTENSIONS: 1
+      USE_DEMO_DATA: 0
+      HC: 0
+      AUTH_ENABLED: "true"
+      AUTH_TOKEN_PUBLIC_KEY: *auth-public-key
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  auth:
+    container_name: sumgrey-auth
+    image: sumgrey/auth:${SG_VERSION:-0.1.0}
+    restart: unless-stopped
+    environment:
+      APP_INSTALLATION: opensource
+      APP_ENV: prod
+      MASTER_TOKEN: ${AUTH_MASTER_TOKEN:?run bash deploy/init.sh first}
+      US_MASTER_TOKEN: ${US_MASTER_TOKEN:?run bash deploy/init.sh first}
+      POSTGRES_DSN_LIST: postgres://pg-user:${POSTGRES_PASSWORD:?run bash deploy/init.sh first}@postgres:5432/pg-auth-db
+      US_SURPRESS_DB_STATUS_LOGS: "true"
+      SKIP_INSTALL_DB_EXTENSIONS: 1
+      TOKEN_PRIVATE_KEY: ${AUTH_TOKEN_PRIVATE_KEY:?run bash deploy/init.sh first}
+      TOKEN_PUBLIC_KEY: *auth-public-key
+      AUTH_ADMIN_PASSWORD: ${AUTH_ADMIN_PASSWORD:?run bash deploy/init.sh first}
+      # Self sign-up is off: admins add people from the users page.
+      AUTH_SIGNUP_DISABLED: ${SG_SIGNUP_DISABLED:-true}
+      UI_APP_ENDPOINT: ${SG_PUBLIC_URL:-}
+      DISABLE_WILDCARD_COOKIE: "true"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  exporter:
+    container_name: sumgrey-exporter
+    image: sumgrey/exporter:${SG_VERSION:-0.1.0}
+    restart: unless-stopped
+    environment:
+      APP_INSTALLATION: opensource
+      APP_ENV: prod
+      APP_PORT: 8080
+      US_MASTER_TOKEN: ${US_MASTER_TOKEN:?run bash deploy/init.sh first}
+      EXPORT_DATA_VERIFICATION_KEY: ${EXPORT_DATA_VERIFICATION_KEY:?run bash deploy/init.sh first}
+      POSTGRES_DSN_LIST: postgres://pg-user:${POSTGRES_PASSWORD:?run bash deploy/init.sh first}@postgres:5432/pg-meta-manager-db
+      US_ENDPOINT: http://meta:8080
+      UI_API_ENDPOINT: http://web-api:8080
+      TEMPORAL_ENDPOINT: temporal:7233
+      TEMPORAL_AUTH_ENABLED: "true"
+      TEMPORAL_AUTH_PRIVATE_KEY: ${TEMPORAL_AUTH_PRIVATE_KEY:?run bash deploy/init.sh first}
+      AUTH_ENABLED: "true"
+      AUTH_TOKEN_PUBLIC_KEY: *auth-public-key
+    depends_on:
+      temporal:
+        condition: service_healthy
+      web-api:
+        condition: service_started
+
+  web-api:
+    container_name: sumgrey-web-api
+    image: sumgrey/web:${SG_VERSION:-0.1.0}
+    restart: unless-stopped
+    environment:
+      APP_MODE: api
+      APP_ENV: production
+      APP_INSTALLATION: opensource
+      US_ENDPOINT: http://meta:8080
+      BI_API_ENDPOINT: http://control-api:8080
+    depends_on:
+      - meta
+
+  web:
+    container_name: sumgrey-web
+    image: sumgrey/web:${SG_VERSION:-0.1.0}
+    restart: unless-stopped
+    environment:
+      APP_MODE: full
+      APP_ENV: production
+      APP_INSTALLATION: opensource
+      AUTH_POLICY: disabled
+      US_ENDPOINT: http://meta:8080
+      AUTH_ENDPOINT: http://auth:8080
+      BI_API_ENDPOINT: http://control-api:8080
+      BI_DATA_ENDPOINT: http://data-api:8080
+      META_MANAGER_ENDPOINT: http://exporter:8080
+      US_MASTER_TOKEN: ${US_MASTER_TOKEN:?run bash deploy/init.sh first}
+      US_DYNAMIC_MASTER_TOKEN_PRIVATE_KEY: ${UI_DYNAMIC_US_AUTH_PRIVATE_KEY:?run bash deploy/init.sh first}
+      RELEASE_VERSION: ${SG_VERSION:-0.1.0}
+      HC: 0
+      EXPORT_WORKBOOK_ENABLED: "true"
+      AUTH_ENABLED: "true"
+      AUTH_MASTER_TOKEN: ${AUTH_MASTER_TOKEN:?run bash deploy/init.sh first}
+      AUTH_TOKEN_PUBLIC_KEY: *auth-public-key
+      AUTH_SIGNUP_DISABLED: ${SG_SIGNUP_DISABLED:-true}
+      SG_DEFAULT_LANG: ${SG_DEFAULT_LANG:-es}
+      SG_SOURCE_CODE_URL: ${SG_SOURCE_CODE_URL:-https://github.com/sumgrey/sumgrey-data}
+      # maps: optional MapLibre style URL for the basemap (the bundled offline basemap otherwise)
+      SG_MAP_STYLE_URL: ${SG_MAP_STYLE_URL:-}
+      SG_MAP_STYLE_URL_DARK: ${SG_MAP_STYLE_URL_DARK:-}
+      SG_MAPS_ENABLED: ${SG_MAPS_ENABLED:-true}
+      # AI assistant: set here to lock the provider (otherwise an admin sets it in Settings -> AI)
+      SG_AI_PROVIDER: ${SG_AI_PROVIDER:-}
+      SG_AI_MODEL: ${SG_AI_MODEL:-}
+      SG_AI_API_KEY: ${SG_AI_API_KEY:-}
+      SG_AI_BASE_URL: ${SG_AI_BASE_URL:-}
+      # files and spreadsheets: scheduled refresh, time zone of "every day" and intranet addresses
+      SG_SOURCES_SYNC: ${SG_SOURCES_SYNC:-true}
+      SG_TIMEZONE: ${SG_TIMEZONE:-Europe/Madrid}
+      SG_URL_ALLOW_PRIVATE: ${SG_URL_ALLOW_PRIVATE:-false}
+      DOCS_URL: ${SG_DOCS_URL:-}
+    depends_on:
+      - meta
+      - auth
+    ports:
+      - ${SG_PORT:-8080}:8080
+
+volumes:
+  db-postgres:

@@ -1,0 +1,9 @@
+{
+  "button_cancel": "Cancelar",
+  "button_close": "Cerrar",
+  "button_go-to-workbook": "Abrir libro de trabajo",
+  "label_success-import": "La importación de la configuración del libro de trabajo se ha completado correctamente",
+  "title_creating-workbook": "Creando libro de trabajo",
+  "title_error-creating": "Error al crear el libro de trabajo",
+  "title_workbook-created": "Libro de trabajo creado"
+}

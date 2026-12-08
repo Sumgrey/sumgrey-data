@@ -1,0 +1,10 @@
+{
+  "aria_choose-color": "Seleccionar color",
+  "aria_enter-color": "Código de color HEX",
+  "aria_opacity": "Opacidad",
+  "button_custom_value": "Introducir valor",
+  "tooltip_click-to-select": "Seleccionar valor",
+  "value_base_gray": "Fondo gris básico",
+  "value_default": "Fondo básico para gráficos",
+  "value_transparent": "Transparente"
+}

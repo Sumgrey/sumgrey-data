@@ -1,0 +1,40 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "button_sign-in": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_error-incorrect-fields": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_error-required-fields": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_login-placeholder": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_password-placeholder": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_sign-up-hint": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_sing-up-link": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

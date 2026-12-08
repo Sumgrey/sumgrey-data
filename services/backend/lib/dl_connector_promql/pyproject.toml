@@ -1,0 +1,78 @@
+[tool.poetry]
+authors = ["Sumgrey"]
+description = ""
+license = "Apache 2.0"
+name = "dl-connector-promql"
+packages = [{include = "dl_connector_promql"}]
+readme = "README.md"
+version = "0.0.1"
+
+[tool.poetry.dependencies]
+aiohttp = "*"
+attrs = "*"
+dl-api-commons = {path = "../dl_api_commons"}
+dl-api-connector = {path = "../dl_api_connector"}
+dl-app-tools = {path = "../dl_app_tools"}
+dl-constants = {path = "../dl_constants"}
+dl-core = {path = "../dl_core"}
+dl-dynamic-enum = {path = "../dl_dynamic_enum"}
+dl-i18n = {path = "../dl_i18n"}
+dl-model-tools = {path = "../dl_model_tools"}
+dl-sqlalchemy-promql = {path = "../dl_sqlalchemy_promql"}
+dl-type-transformer = {path = "../dl_type_transformer"}
+dl-utils = {path = "../dl_utils"}
+frozendict = "*"
+marshmallow = "*"
+python = ">=3.12, <3.13"
+sqlalchemy = "*"
+
+[tool.poetry.group.tests.dependencies]
+dl-api-lib-testing = {path = "../dl_api_lib_testing"}
+dl-core-testing = {path = "../dl_core_testing"}
+dl-testing = {path = "../dl_testing"}
+pytest = "*"
+
+[tool.poetry.plugins."dl_api_lib.connectors"]
+promql = "dl_connector_promql.api.connector:PromQLApiConnector"
+
+[tool.poetry.plugins."dl_core.connectors"]
+promql = "dl_connector_promql.core.connector:PromQLCoreConnector"
+
+[tool.deptry.per_rule_ignores]
+DEP002 = [
+  "dl-sqlalchemy-promql",
+]
+
+[tool.mypy]
+check_untyped_defs = true
+disallow_untyped_defs = true
+strict_optional = true
+warn_redundant_casts = true
+warn_unused_configs = true
+warn_unused_ignores = true
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+minversion = "6.0"
+testpaths = ["dl_connector_promql_tests/unit"]
+
+[build-system]
+build-backend = "poetry.core.masonry.api"
+requires = [
+  "poetry-core",
+]
+
+[datalens.i18n.domains]
+dl_connector_promql = [
+  {path = "dl_connector_promql/api"},
+  {path = "dl_connector_promql/core"},
+]
+
+[datalens.pytest.db]
+root_dir = "dl_connector_promql_tests/"
+target_path = "db"
+
+[datalens.pytest.unit]
+root_dir = "dl_connector_promql_tests/"
+skip_compose = "true"
+target_path = "unit"

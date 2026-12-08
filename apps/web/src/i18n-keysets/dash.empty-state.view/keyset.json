@@ -1,0 +1,48 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "button_edit": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_empty-dash": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_empty-fixed-content": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_empty-fixed-header": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_empty-tab": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_mobile-dash": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_mobile-tab": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_with-edit-rights": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_without-edit-rights": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

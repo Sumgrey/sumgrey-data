@@ -1,0 +1,9 @@
+{
+  "button_open-navigation": "Abrir navegación",
+  "button_redo": "Restaurar",
+  "button_switch-public": "Acceso público",
+  "button_undo": "Deshacer",
+  "label_history-changes": "Historial de cambios",
+  "label_history-changes-date-limit": "Puedes ver el historial de los últimos tres meses",
+  "label_history-changes-date-limit-dataset": "Puedes ver el historial desde"
+}

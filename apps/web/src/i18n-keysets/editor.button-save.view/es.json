@@ -1,0 +1,9 @@
+{
+  "button_save": "Guardar",
+  "button_save-as": "Guardar como copia",
+  "button_save-as-draft": "Guardar como borrador",
+  "button_save-as-published": "Guardar y hacer actual",
+  "button_saved": "Guardado",
+  "label_widget-name-copy": "{{name}} — copia",
+  "toast_warning-not-latest-version": "No estás usando la última versión del gráfico. ¿Aplicar los cambios?"
+}

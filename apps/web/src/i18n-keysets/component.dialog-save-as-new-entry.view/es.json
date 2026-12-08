@@ -1,0 +1,10 @@
+{
+  "button_apply": "Aplicar",
+  "button_cancel": "Cancelar",
+  "label_copy": "copia",
+  "label_default-name": "Nuevo",
+  "label_entry-name-already-exists": "Ese nombre ya está en uso, prueba con otro",
+  "label_placeholder": "Nombre",
+  "section_caption": "Guardar como nuevo",
+  "toast_save-as-new-failed": "No se ha podido guardar como nuevo"
+}

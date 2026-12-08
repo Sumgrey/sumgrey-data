@@ -1,0 +1,11 @@
+.sg-favorite-button {
+    color: var(--g-color-text-secondary);
+
+    &_active {
+        color: var(--g-color-base-warning-heavy);
+
+        &:hover {
+            color: var(--g-color-base-warning-heavy-hover);
+        }
+    }
+}

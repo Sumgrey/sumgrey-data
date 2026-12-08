@@ -1,0 +1,9 @@
+{
+  "button_retry": "Repetir",
+  "label_copy": "Copiar",
+  "label_delete": "Eliminar",
+  "label_edit": "Editar",
+  "label_error": "Error",
+  "label_render-markdown-error": "No se ha podido renderizar el markdown",
+  "label_settings": "Ajustes"
+}

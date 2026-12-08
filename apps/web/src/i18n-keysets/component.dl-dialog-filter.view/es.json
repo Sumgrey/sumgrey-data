@@ -1,0 +1,16 @@
+{
+  "button_add": "Añadir",
+  "button_apply": "Aplicar filtro",
+  "button_cancel": "Cancelar",
+  "button_left-column-action": "Seleccionar todo",
+  "button_right-column-action": "Borrar",
+  "label_filter-placeholder": "Buscar",
+  "label_header-title": "Selecciona un campo",
+  "label_load-limit-reached-warn": "Se muestran los primeros 1000 valores. Afina la búsqueda con el campo Buscar.",
+  "label_operation": "Operación",
+  "label_select-column-left-item-desc": "Seleccionar",
+  "label_select-column-left-title": "Disponibles",
+  "label_select-column-right-item-desc": "Eliminar",
+  "label_select-column-right-title": "Seleccionados",
+  "label_value": "Valor"
+}

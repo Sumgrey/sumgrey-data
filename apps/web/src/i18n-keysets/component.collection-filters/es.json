@@ -1,0 +1,13 @@
+{
+  "label_filter-by-ownership-all": "Todos",
+  "label_filter-by-ownership-only-my": "Solo los míos",
+  "label_filter-by-type-all": "Todos los tipos",
+  "label_filter-by-type-only-collections": "Solo colecciones",
+  "label_filter-by-type-only-entries": "Solo objetos comunes",
+  "label_filter-by-type-only-workbooks": "Solo libros de trabajo",
+  "label_filter-string-placeholder": "Buscar por nombre",
+  "label_sort-first-alphabet-asc": "Ordenar de A a Z",
+  "label_sort-first-alphabet-desc": "Ordenar de Z a A",
+  "label_sort-first-new": "Más recientes primero",
+  "label_sort-first-old": "Más antiguos primero"
+}

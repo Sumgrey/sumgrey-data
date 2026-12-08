@@ -1,0 +1,80 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "button_setup-ai": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "chip_dashboard": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "chip_history": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "chip_insights": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "chip_open-data": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_ai-off": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_ai-off-admin": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_recent-empty": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "placeholder_ask": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "prompt_dashboard": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "prompt_insights": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "prompt_open-data": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "title_greeting": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "title_greeting-anonymous": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "title_latest": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "title_page": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "title_recent": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

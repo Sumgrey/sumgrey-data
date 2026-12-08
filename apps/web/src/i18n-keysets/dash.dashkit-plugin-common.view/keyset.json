@@ -1,0 +1,32 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "label_autoheight-checkbox": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_background-checkbox": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_border-radius": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_internal-margins": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_like-dash": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

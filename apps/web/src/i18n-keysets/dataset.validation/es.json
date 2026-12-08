@@ -1,0 +1,5 @@
+{
+  "label_duplicated_paths_error": "Hay rutas repetidas en la lista",
+  "label_duplicated_titles_error": "Ya hay una fuente con este nombre en la lista. Para evitar repeticiones, cambia el nombre de la fuente añadida.",
+  "label_required-field-error": "Este campo es obligatorio"
+}

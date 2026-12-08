@@ -1,0 +1,736 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "button_add": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_add-connection": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_already-saved": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_attach-file": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_cancel": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_connection-name": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_create": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_create-connection": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_create-dataset": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_create-mdb-cluster": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_create-new": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_create-new-f": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_create-sql-chart": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_details": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_get-token-ya-podcast": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_refresh-token": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_refresh-token-help": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_remove": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_reset": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_retry": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_save": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_save-conn-v2": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_save-connection": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_setting-permissions": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_specify-manually": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_upload": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_verify": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "column_created-at": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "column_owner": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "column_status": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "column_title": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "column_type": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "context_where-can-it-be-taken-token-yt": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_accuracy": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_application": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_auth-method": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_cache-ttl-sec": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_cache-ttl-sec_unit": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_click-house-port": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_clika": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_cloud-and-folder": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_cluster": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_connection-title": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_counter-id": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_database-id": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_default-cluster": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_default-database": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_enforce-collate": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_fill-mode": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_get-token": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_host-name": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_metrica-namespace": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_moysklad-token": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_sa_key": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_service-account": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_settings": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_token-metrika": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_token-yt": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_username": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_accuracy-auto": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_advanced-settings": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_auth-method-hint": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_auth-showflake-copy": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_authentication-method-choice": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_ch-frozen-description": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_ch-geo-filtered-description": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_chyt-token-auth-description": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_chyt-user-auth-description": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_cloud-tree-fetching-failed": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_connection-csv-name": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_connection-info": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_connection-loading": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_connections-empty-msg": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_connections-list-failed": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_connections-not-exist": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_databases-empty-list": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_db-name": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_delimiter-comma": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_delimiter-semicolon": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_delimiter-tab": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_documentation": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_entry-name-already-exists": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_error-400-no-connection-title": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_error-400-title": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_error-403-title": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_error-404-title": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_error-500-title": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_error-duplicated-keys": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_error-empty-field": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_error-length-field": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_error-msg": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_error-on-template-apply": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_expiration-date": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_file-input-label": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_file-upload-failure": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_get-refresh-token-failure": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_kp-interest-index-description": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_manual-title": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_mdb-clusters-fetch-failed": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_mdb-databases-fetch-failed": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_mdb-hosts-fetch-failed": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_mdb-no-clusters": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_mdb-users-fetch-failed": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_moysklad-token-hint": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_moysklad-token-hint-conn-v2": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_name-clickhouse": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_not-found-connections": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_or": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_placeholder-appmetrica-id": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_placeholder-metrica-id": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_portal": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_project-id": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_refresh-token-label": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_secret-value": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_section-caption-counter-settings": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_select-folder": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_service-acc-key-file": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_service-account-ydb-hint": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_service-accounts-empty-list": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_service-accounts-fetching-failed": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_showflake-oauth-integration-label": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_showflake-oauth-integration-placeholder": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_snowflake-doc-help": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_token": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_utyt-conn-description": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_verify-connection-500": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_connection": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_connections": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_creation-connection": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_creation-dataset": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_db-name": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_or-another-variant": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_selection-connection": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_source-replacement": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "switch_access-settings": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "switch_create-dataset": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "switch_delete-connection": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "switch_edit-connection": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "toast_create-connection-error": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "toast_error-action-label": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "toast_modify-connection-error": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "toast_unsaved": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "toast_verify-error": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_cluster-arnold": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_cluster-hahn": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_cluster-vanga": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_counter-source-advertising": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_counter-source-hits": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_counter-source-user-param": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_counter-source-visits": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_customizable-cache-ttl": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_db-connect-method-service-name": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_db-connect-method-sid": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_default": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_enforce-collate-auto": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_enforce-collate-off": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_enforce-collate-on": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_fill-mode-cloud": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_fill-mode-manually": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_metrica-counter-input-method-list": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_metrica-counter-input-method-manually": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_metrica-namespace-audience": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_metrica-namespace-audience-socdem": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_metrica-namespace-clicks": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_metrica-namespace-client-events": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_metrica-namespace-crashes": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_metrica-namespace-deeplinks": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_metrica-namespace-errors": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_metrica-namespace-events": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_metrica-namespace-installations": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_metrica-namespace-installs": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_metrica-namespace-postbacks": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_metrica-namespace-profiles": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_metrica-namespace-push-events": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_metrica-namespace-push-tokens": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_metrica-namespace-revenue-events": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_metrica-namespace-sessions-starts": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_permission-explicit": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_permission-owner-only": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_token-input-mode-automatic": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_token-input-mode-manually": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

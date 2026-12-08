@@ -1,0 +1,84 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "action_back": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "action_cancel": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "action_next": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "action_show-all": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_charts": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_connections": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_current-entry": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_dashboards": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_datasets": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_entry-already-in-workbook": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_linked-objects": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_no-linked-objects": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_objects": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_unknown-error": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "md_label_copy-extension-warning": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "md_label_copy-warning": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "title_copy": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "title_transfer": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

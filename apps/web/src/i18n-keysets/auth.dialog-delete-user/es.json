@@ -1,0 +1,8 @@
+{
+  "action_user-profile-deletion-cancel": "Cancelar",
+  "action_user-profile-deletion-confirm": "Eliminar usuario",
+  "label_delete-user-confirmation": "¿Seguro que quieres eliminar el usuario? Tras la eliminación, no podrá usar el servicio Sumgrey Data.",
+  "label_delete-user-failure": "Se ha producido un error al eliminar el usuario",
+  "label_delete-user-success": "Usuario eliminado correctamente",
+  "title_delete-user": "Eliminar un usuario"
+}

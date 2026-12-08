@@ -1,0 +1,36 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "action_user-profile-deletion-cancel": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "action_user-profile-deletion-confirm": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_delete-user-confirmation": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_delete-user-failure": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_delete-user-success": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "title_delete-user": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

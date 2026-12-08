@@ -1,0 +1,139 @@
+.sg-report-widget {
+    &__placeholder {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        width: 100%;
+        height: 100%;
+        color: var(--g-color-text-hint);
+        border: 1px dashed var(--g-color-line-generic-accent);
+        border-radius: inherit;
+    }
+
+    &__chart {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        height: 100%;
+        padding: 8px;
+    }
+
+    &__chart-title {
+        flex: 0 0 auto;
+        padding: 2px 4px 6px;
+        font-weight: 600;
+        font-size: 14px;
+        line-height: 18px;
+        overflow: hidden;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+    }
+
+    &__chart-body {
+        position: relative;
+        flex: 1 1 auto;
+        min-height: 0;
+    }
+
+    &__title {
+        display: flex;
+        align-items: center;
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        padding: 0 4px;
+        overflow: hidden;
+        line-height: 1.2;
+
+        &_level_1 {
+            font-size: 30px;
+            font-weight: 700;
+        }
+
+        &_level_2 {
+            font-size: 22px;
+            font-weight: 600;
+        }
+
+        &_level_3 {
+            font-size: 17px;
+            font-weight: 600;
+        }
+
+        &_align_center {
+            justify-content: center;
+            text-align: center;
+        }
+
+        &_align_right {
+            justify-content: flex-end;
+            text-align: right;
+        }
+    }
+
+    &__text {
+        width: 100%;
+        height: 100%;
+        padding: 8px 12px;
+        overflow: hidden;
+        font-size: 14px;
+        line-height: 1.5;
+
+        &_align_center {
+            text-align: center;
+        }
+
+        &_align_right {
+            text-align: right;
+        }
+    }
+
+    &__empty-text {
+        color: var(--g-color-text-hint);
+    }
+
+    &__image {
+        display: block;
+        width: 100%;
+        height: 100%;
+        border-radius: inherit;
+
+        &_fit_contain {
+            object-fit: contain;
+        }
+
+        &_fit_cover {
+            object-fit: cover;
+        }
+    }
+
+    &__insight {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        width: 100%;
+        height: 100%;
+        padding: 12px 14px;
+        overflow: hidden;
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    &__insight-header {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        font-weight: 600;
+        color: var(--g-color-text-primary);
+
+        svg {
+            color: var(--g-color-text-brand);
+        }
+    }
+
+    &__insight-body {
+        overflow: hidden;
+    }
+}

@@ -1,0 +1,12 @@
+{
+  "button_clear-filters": "Restablecer filtros",
+  "label_empty-scope-all-description": "Empieza creando una conexión a una fuente de datos; después describe el dataset, crea un gráfico y monta un dashboard.",
+  "label_not-found-description": "Prueba a añadir otras condiciones a los filtros",
+  "section_empty-scope-all": "Este libro de trabajo aún no tiene objetos",
+  "section_empty-scope-connection": "Este libro de trabajo aún no tiene conexiones",
+  "section_empty-scope-dashboard": "Este libro de trabajo aún no tiene dashboards",
+  "section_empty-scope-dataset": "Este libro de trabajo aún no tiene datasets",
+  "section_empty-scope-report": "Este libro de trabajo aún no tiene informes",
+  "section_empty-scope-widget": "Este libro de trabajo aún no tiene gráficos",
+  "section_not-found": "No se ha encontrado nada"
+}

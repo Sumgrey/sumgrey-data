@@ -1,0 +1,84 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "toast_copy-error": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "toast_copy-id-success": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "toast_copy-link-success": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_access": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_add-favorites-alias": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_copy": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_copy-id": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_copy-link": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_copy-success": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_delete": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_duplicate": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_edit-favorites-alias": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_migrate-to-workbook": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_move": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_rename": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_revisions": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_share": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_show-related-entities": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

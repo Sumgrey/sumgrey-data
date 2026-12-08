@@ -1,0 +1,16 @@
+{
+  "toast_create-dataset-msgs-failure": "Error: no se ha podido crear el dataset",
+  "toast_create-dataset-msgs-success": "Dataset creado",
+  "toast_dataset-fetch-preview-msgs-failure": "Error: no se han podido cargar los datos para la vista previa",
+  "toast_dataset-save-msgs-failure": "Error: no se ha podido guardar el dataset",
+  "toast_dataset-save-msgs-success": "Dataset guardado",
+  "toast_dataset-validation-msgs-failure": "Error: no se ha podido validar el dataset",
+  "toast_default-error": "Error",
+  "toast_error-action-label": "Más información",
+  "toast_fetch-types-msgs-failure": "Error: no se han podido cargar los tipos de datos",
+  "toast_field-duplicated-msgs-success": "Campo duplicado",
+  "toast_field-remove-msgs-success": "Campo eliminado",
+  "toast_preview-not-supported": "La vista previa no está disponible para este tipo de fuente",
+  "toast_replace-connection-failure": "Error: no se ha podido sustituir la conexión",
+  "toast_select-connection-failure": "Error: no se ha podido añadir la conexión"
+}

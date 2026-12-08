@@ -1,0 +1,14 @@
+{
+  "button_cancel": "Cerrar",
+  "button_choose": "Seleccionar",
+  "button_ok": "Aceptar",
+  "button_open": "Abrir",
+  "button_use-link": "Indicar enlace",
+  "context_fill-link": "Enlace",
+  "toast_error": "Error",
+  "toast_incorrect-source": "Tipo de fuente no válido",
+  "toast_incorrect-url": "URL no válida",
+  "toast_not-found": "Fuente no encontrada",
+  "toast_not-selector": "La fuente no es un selector",
+  "toast_wrong-workbook-id": "Selecciona una fuente del libro de trabajo actual"
+}

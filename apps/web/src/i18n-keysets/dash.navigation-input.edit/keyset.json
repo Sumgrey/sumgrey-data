@@ -1,0 +1,60 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "button_cancel": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_choose": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_ok": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_open": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_use-link": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "context_fill-link": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "toast_error": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "toast_incorrect-source": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "toast_incorrect-url": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "toast_not-found": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "toast_not-selector": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "toast_wrong-workbook-id": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

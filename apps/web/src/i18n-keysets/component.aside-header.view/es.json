@@ -1,0 +1,15 @@
+{
+  "label_about": "Acerca de",
+  "label_account": "Cuenta",
+  "label_app-version": "Versión",
+  "label_collections": "Colecciones y libros de trabajo",
+  "label_docs": "Documentación",
+  "label_gallery": "Galería de Sumgrey Data",
+  "label_github": "Código fuente",
+  "label_logout": "Cerrar sesión",
+  "label_main": "Ayuda",
+  "label_profile-settings": "Ajustes del perfil",
+  "label_settings": "Ajustes",
+  "switch_collections": "Colecciones y libros de trabajo",
+  "switch_service-settings": "Ajustes del servicio"
+}

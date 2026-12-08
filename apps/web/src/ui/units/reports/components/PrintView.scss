@@ -1,0 +1,79 @@
+.sg-report-print {
+    // laid out at real size (charts need it) but out of sight on screen
+    position: absolute;
+    top: 0;
+    left: -100000px;
+    pointer-events: none;
+
+    &__sheet {
+        position: relative;
+        overflow: hidden;
+    }
+
+    &__overlay {
+        position: fixed;
+        inset: 0;
+        z-index: 2100;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: rgba(0, 0, 0, 0.35);
+    }
+
+    &__card {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        max-width: 360px;
+        padding: 28px 32px;
+        border-radius: var(--g-border-radius-xl);
+        background: var(--g-color-base-float);
+        box-shadow: 0 8px 32px var(--g-color-sfx-shadow);
+        text-align: center;
+    }
+}
+
+@media print {
+    // the app keeps html and body at the window's height: let the sheets flow onto every page
+    html:has(> body.sg-report-printing) {
+        height: auto !important;
+        overflow: visible !important;
+    }
+
+    body.sg-report-printing {
+        height: auto !important;
+        min-height: 0 !important;
+        overflow: visible !important;
+        margin: 0;
+        background: #fff;
+
+        > *:not(.sg-report-print) {
+            display: none !important;
+        }
+
+        .sg-report-print {
+            position: static;
+            left: auto;
+
+            &__sheet {
+                break-after: page;
+                print-color-adjust: exact;
+                -webkit-print-color-adjust: exact;
+
+                &:last-child {
+                    break-after: auto;
+                }
+            }
+
+            &__overlay {
+                display: none;
+            }
+        }
+
+        // no shadow around the page on paper
+        .sg-report-page {
+            box-shadow: none;
+        }
+    }
+}

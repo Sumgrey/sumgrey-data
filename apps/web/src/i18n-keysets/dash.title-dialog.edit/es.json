@@ -1,0 +1,12 @@
+{
+  "button_add": "Añadir",
+  "button_cancel": "Cancelar",
+  "button_save": "Guardar",
+  "context_fill-title": "Introduce un título",
+  "field_show-in-toc": "Mostrar en el contenido",
+  "label_size": "Tamaño",
+  "label_text-color": "Color del texto",
+  "label_title": "Título",
+  "toast_required-field": "El campo no puede estar vacío",
+  "value_default": "Título"
+}

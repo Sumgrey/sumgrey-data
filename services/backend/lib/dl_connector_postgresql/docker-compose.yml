@@ -1,0 +1,69 @@
+services:
+  db-postgres-9-3:
+    build:
+      context: docker-compose
+      dockerfile: Dockerfile.db-postgres-9.3
+    environment:
+      POSTGRES_DB: "test_data"
+      POSTGRES_USER: "datalens"
+      POSTGRES_PASSWORD: "qwerty"
+    ports:
+     - "52300:5432"
+
+  db-postgres-13:
+    build:
+      context: docker-compose
+      dockerfile: Dockerfile.db-postgres-13
+    environment:
+      POSTGRES_DB: "test_data"
+      POSTGRES_USER: "datalens"
+      POSTGRES_PASSWORD: "qwerty"
+    ports:
+     - "52302:5432"
+
+  db-postgres-9-4-ssl:
+    build:
+      context: docker-compose
+      dockerfile: Dockerfile.db-postgres-9.4-ssl
+    depends_on:
+      - ssl-provider
+    environment:
+      POSTGRES_DB: "test_data"
+      POSTGRES_USER: "datalens"
+      POSTGRES_PASSWORD: "qwerty"
+      CERT_SERVER_URL: "http://ssl-provider"
+    ports:
+      - "52303:5432"
+
+  # INFRA
+  ssl-provider:
+    extends:
+      file: ../testenv-common/docker-compose.common.yml
+      service: ssl-provider
+    build:
+      args:
+        CERTIFIED_DOMAIN: "db-postgres-9-4-ssl"
+    ports:
+      - "52313:80"
+
+  pg-us:
+    extends:
+      file: ../testenv-common/docker-compose.common.yml
+      service: pg-us
+    ports:
+     - "52310:5432"
+
+  us:
+    extends:
+      file: ../testenv-common/docker-compose.common.yml
+      service: us
+    ports:
+     - "52311:8080"
+
+  redis-caches:
+    # image: "bitnami/redis:5.0.8"
+    image: "bitnami/redis:5.0.8@sha256:3127620da977815556439a9dc347fff89432a79b6bb6e93a16f20ac4a34ce337"
+    environment:
+      ALLOW_EMPTY_PASSWORD: "yes"
+    ports:
+     - "52312:6379"

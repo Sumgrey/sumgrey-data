@@ -1,0 +1,16 @@
+{
+  "button_cancel": "Cancelar",
+  "button_colors": "Establecer colores",
+  "button_reset": "Restablecer",
+  "button_save": "Guardar",
+  "label_colors": "Colores",
+  "label_field-other-colors": [
+    "{{count}} color más",
+    "{{count}} colores más",
+    "{{count}} colores más",
+    "",
+    "",
+    ""
+  ],
+  "label_title": "Ajustes de visualización"
+}

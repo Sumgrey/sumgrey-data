@@ -1,0 +1,21 @@
+{
+  "alert-message-info": "La eliminación no afectará a los gráficos del asistente, pero puede afectar a los gráficos del editor",
+  "alert-message-warning": "Antes de eliminar, asegúrate de que no afectará a los enlaces de los objetos. Si tienes gráficos en el editor, tendrás que comprobarlos manualmente.",
+  "alert-title-info": "{{entry}} no se usa en ningún sitio",
+  "alert-title-warning": "{{entry}} se usa en varios {{relation}}",
+  "apply-text": "Eliminar",
+  "cancel-text": "Cancelar",
+  "dialog-error": "Se ha producido un error",
+  "dialog-title": "Objetos vinculados en el libro de trabajo",
+  "label-current-entry": "Objeto seleccionado",
+  "label-shared-connection": "Conexión",
+  "label-shared-dataset": "Dataset",
+  "refresh-btn": "Actualizar",
+  "related-entities-list-empty": "No hay objetos vinculados en el libro de trabajo",
+  "relation-chart": "gráficos",
+  "relation-dash": "dashboards",
+  "relation-dataset": "datasets",
+  "relations": "objetos vinculados",
+  "retry-btn": "Reintentar",
+  "title-dialog-delete": "¿Eliminar {{entry}}?"
+}

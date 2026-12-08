@@ -1,0 +1,332 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "button_apply": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_cancel": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_close": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_continue-anyway": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_create": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_create-connection": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_create-dashboard": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_create-dataset": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_create-folder": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_create-widget": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_delete": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_details": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_done": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_goto-folder": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_move": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_request-rights": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_retry": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label-description_empty-connections": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label-description_empty-dashboards": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label-description_empty-datasets": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label-description_empty-reports": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label-description_empty-widgets": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_access-denied-folder": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_batch-move-access-error-description": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_batch-move-success-description": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_batch-selected-entries-count": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_empty": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_empty-connections": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_empty-dashboards": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_empty-datasets": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_empty-favorites": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_empty-folder": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_empty-reports": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_empty-widgets": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_failed-load-navigation": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_mobile-navigation-filters-all": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_mobile-navigation-filters-favorites": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_mobile-navigation-filters-mine": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_not-found": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_original-name": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_placeholder-filter-by-name": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_placeholder-search": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_quick-access": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_table-column-author": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_table-column-date": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_table-column-entry-name": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_batch-move-access-error": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_batch-move-error": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_batch-move-progress": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_batch-move-select-destination": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_sidebar-title": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "switch_connections": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "switch_dashboards": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "switch_datasets": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "switch_favorites": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "switch_latest": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "switch_personal-folder": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "switch_root": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "switch_widgets": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "toast_failed-add-favorite": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "toast_failed-remove-favorite": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "tooltip_table-move-denied": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_create-connection": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_create-dashboard": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_create-dashboard-new": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_create-dataset": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_create-editor": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_create-folder": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_create-monitoringql": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_create-promql": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_create-ql": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_create-sql": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_create-widget": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_create-wizard": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_date-ascending": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_date-descending": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_name-ascending": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_name-descending": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_ownership-all": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_ownership-only-mine": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

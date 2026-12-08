@@ -1,0 +1,88 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "export_failed": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "export_limit_error": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "export_success": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "format_csv": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "format_image": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "format_markdown": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "format_wiki": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "format_xlsx": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_data-export-forbidden": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_export-forbidden.DISABLED_EXPORT_CONNECTION": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_export-forbidden.DISABLED_EXPORT_DATASET": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_export-forbidden.DISABLED_EXPORT_TENANT": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_export-forbidden.PROHIBITED_EXPORT_CONNECTION": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_export-forbidden.PROHIBITED_EXPORT_PIVOT_TABLE": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_export-forbidden.PROHIBITED_EXPORT_QL_CHART": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_export-forbidden.PROHIBITED_EXPORT_TENANT": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_export-forbidden.PROHIBITED_EXPORT_TYPED_QUERY": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "menu-export": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "menu-screenshot": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

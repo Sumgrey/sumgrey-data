@@ -1,0 +1,10 @@
+{
+  "button_generate-password": "Generar contraseña",
+  "label_email": "Correo electrónico",
+  "label_first-name": "Nombre",
+  "label_last-name": "Apellidos",
+  "label_login": "Nombre de usuario",
+  "label_password": "Contraseña",
+  "label_repeat-password": "Repetir contraseña",
+  "label_roles": "Rol"
+}

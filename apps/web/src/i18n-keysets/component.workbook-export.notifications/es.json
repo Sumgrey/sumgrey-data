@@ -1,0 +1,23 @@
+{
+  "button_show-details": "Mostrar detalles",
+  "label_bad-connection-type": "Estos tipos de conexión no se admiten en la versión actual del servicio",
+  "label_error-export-connection": "No se ha podido exportar la conexión",
+  "label_error-export-dataset": "No se ha podido exportar el dataset",
+  "label_error-import-connection": "No se ha podido importar la conexión",
+  "label_error-import-dataset": "No se ha podido importar el dataset",
+  "label_export-check-connection-credentials": "En las conexiones no se exportan los valores de los campos con contraseñas y tokens. Revísalos y, si es necesario, sustitúyelos después de importar",
+  "label_export-rls": "No se garantiza que RLS funcione correctamente en los datasets exportados",
+  "label_import-check-connections-credentials": "Revisa los ajustes de la conexión y vuelve a introducir las contraseñas y los tokens si es necesario",
+  "label_import-check-delegation": "La configuración de la conexión está incompleta, cambia o guarda de nuevo los ajustes de la conexión",
+  "label_import-rls": "Comprueba el funcionamiento de RLS en los datasets",
+  "label_info-documentation-notifications": "Descripciones de errores y advertencias",
+  "label_invalid-entry-data": "La configuración del libro de trabajo está dañada",
+  "label_invalid-entry-scope": "El libro de trabajo contiene entidades con un tipo incorrecto",
+  "label_invalid-error": "Error desconocido",
+  "label_invalid-version": "La instalación de Sumgrey Data no admite la configuración del libro de trabajo",
+  "label_missing-linked-entry": "El libro de trabajo contiene entidades vinculadas a entidades inexistentes",
+  "label_scope-not-available-for-installation": "El libro de trabajo contiene entidades que no admite tu instalación de Sumgrey Data",
+  "label_unexpected-workflow-error": "Error inesperado durante la operación",
+  "label_unsupported-objects": "Los objetos de este tipo no están disponibles para exportar e importar",
+  "title_error-details": "Detalles del error"
+}

@@ -1,0 +1,7 @@
+{
+  "label_empty-state-not-found-description": "Comprueba que la búsqueda no tenga errores tipográficos",
+  "label_empty-state-not-found-title": "No se ha encontrado nada",
+  "label_empty-state-template-description": "Busca usuarios por nombre o login",
+  "label_empty-state-template-title": "Aún no hay nada",
+  "label_filter-placeholder": "Buscar"
+}

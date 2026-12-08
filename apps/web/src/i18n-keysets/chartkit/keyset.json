@@ -1,0 +1,28 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "categories": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "date": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "smoothing": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "trend": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

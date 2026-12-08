@@ -1,0 +1,11 @@
+{
+  "apply_button_text": "Aplicar",
+  "date_and_time_input_error": "Introduce la fecha y la hora con el formato \"{{format}}\"",
+  "date_input_error": "Introduce la fecha con el formato \"{{format}}\"",
+  "default_date_placeholder": "AAAA-MM-DD",
+  "default_ru_date_placeholder": "DD.MM.AAAA",
+  "relative_input_error": "Introduce la fecha en un formato especial o con el formato \"{{format}}\"",
+  "time_input_error": "Introduce la hora con el formato \"{{format}}\"",
+  "time_placeholder": "HH:MM",
+  "time_with_sec_placeholder": "HH:MM:SS"
+}

@@ -1,0 +1,40 @@
+.sg-ai-settings {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 560px;
+
+    &__description,
+    &__status {
+        margin: 0;
+    }
+
+    &__form {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        margin-top: 8px;
+    }
+
+    &__field {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    &__key-saved {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+    }
+
+    &__actions {
+        display: flex;
+        gap: 8px;
+    }
+
+    &__message {
+        margin-top: 8px;
+    }
+}

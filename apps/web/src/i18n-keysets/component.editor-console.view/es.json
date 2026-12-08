@@ -1,0 +1,4 @@
+{
+  "label_failed-loading-logs": "No se han podido cargar los registros.",
+  "label_max-length-array": "El objeto está recortado. La longitud máxima del array es {{length}}."
+}

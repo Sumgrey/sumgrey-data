@@ -1,0 +1,11 @@
+{
+  "button_edit": "Editar",
+  "label_empty-dash": "Este dashboard aún está vacío",
+  "label_empty-fixed-content": "Esta área se puede contraer y expandir. Para rellenarla, arrastra los bloques necesarios desde el panel de la parte inferior de la página.",
+  "label_empty-fixed-header": "Esta área queda fija al desplazar la página. Para rellenarla, arrastra los bloques necesarios desde el panel de la parte inferior de la página.",
+  "label_empty-tab": "Esta pestaña aún está vacía",
+  "label_mobile-dash": "Aún no has añadido nada",
+  "label_mobile-tab": "Aún no has añadido nada",
+  "label_with-edit-rights": "Arrastra y suelta bloques desde el panel inferior para añadir gráficos, selectores y explicaciones",
+  "label_without-edit-rights": "El propietario del dashboard aún no ha añadido nada"
+}

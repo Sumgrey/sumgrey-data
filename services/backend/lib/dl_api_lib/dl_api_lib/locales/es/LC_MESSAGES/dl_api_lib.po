@@ -1,0 +1,15 @@
+# Spanish translation of Sumgrey Data.
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: 2023-09-22 08:16+0000\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "warning-publication-not-allowed"
+msgstr ""
+"No se permite publicar este objeto o alguna de sus dependencias. Las "
+"conexiones de tipo {conn_type} no se pueden publicar (ID de conexión: "
+"{conn_id})"

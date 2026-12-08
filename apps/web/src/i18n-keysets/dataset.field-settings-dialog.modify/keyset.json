@@ -1,0 +1,40 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "button_cancel": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_colors": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_reset": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_save": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_colors": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_field-other-colors": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_title": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

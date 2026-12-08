@@ -1,0 +1,6 @@
+{
+  "button_edit": "Editar la versión actual",
+  "button_show-in-history": "Mostrar en el historial",
+  "label_dash-warning-text": "El historial de cambios contiene versiones no actuales del dashboard <b>{{name}}</b> guardadas después de la versión actual.",
+  "label_dash-warning-title": "Hay versiones posteriores del dashboard"
+}

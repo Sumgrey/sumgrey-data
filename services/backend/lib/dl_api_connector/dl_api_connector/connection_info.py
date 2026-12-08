@@ -1,0 +1,47 @@
+import base64
+from importlib.abc import Traversable
+from importlib.resources import as_file
+import logging
+from typing import (
+    ClassVar,
+    final,
+)
+
+import attr
+
+from dl_i18n.localizer_base import (
+    Localizer,
+    Translatable,
+)
+
+LOGGER = logging.getLogger(__name__)
+
+
+@attr.s
+class ConnectionInfoProvider:
+    title_translatable: ClassVar[Translatable]
+    alias: ClassVar[str | None] = None
+    history: ClassVar[bool] = True
+    icon_data_standard: str | None = attr.ib(default=None)
+    icon_data_nav: str | None = attr.ib(default=None)
+    icon_data_standard_filepath: Traversable | None = attr.ib(default=None)
+    icon_data_nav_filepath: Traversable | None = attr.ib(default=None)
+
+    @classmethod
+    @final
+    def get_title(cls, localizer: Localizer) -> str:
+        return localizer.translate(cls.title_translatable)
+
+    def __attrs_post_init__(self) -> None:
+        self.icon_data_standard = self.get_icon_file(self.icon_data_standard_filepath)
+        self.icon_data_nav = self.get_icon_file(self.icon_data_nav_filepath)
+
+    def get_icon_file(self, filepath: Traversable | None) -> str | None:
+        if not filepath:
+            return None
+        try:
+            with as_file(filepath) as file, open(file, "rb") as icon_file:
+                return (base64.b64encode(icon_file.read())).decode("ascii")
+        except Exception:
+            LOGGER.info("Connector icon reading by path %s failed", filepath)
+            return None

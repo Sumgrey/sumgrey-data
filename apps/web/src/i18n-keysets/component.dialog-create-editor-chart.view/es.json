@@ -1,0 +1,9 @@
+{
+  "button_apply": "Guardar",
+  "button_cancel": "Cancelar",
+  "label_default-name": "Nuevo gráfico",
+  "label_entry-name-already-exists": "Ese nombre ya está en uso, prueba con otro",
+  "label_placeholder": "Nuevo gráfico",
+  "section_caption": "Guardar gráfico",
+  "toast_create-editor-chart-failed": "No se ha podido guardar el gráfico"
+}

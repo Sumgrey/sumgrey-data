@@ -1,0 +1,13 @@
+{
+  "label_error-email-invalid": "Formato de correo electrónico incorrecto",
+  "label_error-first-name-max": "El nombre puede tener hasta {{max}} caracteres",
+  "label_error-last-name-max": "Los apellidos pueden tener hasta {{max}} caracteres",
+  "label_error-login-email-invalid": "Formato de dirección de correo electrónico incorrecto en el inicio de sesión",
+  "label_error-login-invalid": "El login puede constar de letras latinas, números y los símbolos - y _. Debe empezar por una letra y terminar con una letra o un número. También puede tener un formato de correo electrónico válido.",
+  "label_error-login-max": "El login puede tener hasta {{max}} caracteres",
+  "label_error-login-min": "El login debe tener al menos {{min}} caracteres",
+  "label_error-password-invalid": "Crea una contraseña segura:<br></br>– longitud mínima: {{min}} caracteres<br></br>– contiene al menos una letra mayúscula, una minúscula y un número<br></br>– contiene al menos un carácter especial: !@#$%^&*-_",
+  "label_error-password-max": "La contraseña puede tener hasta {{max}} caracteres",
+  "label_error-password-not-match": "Las contraseñas no coinciden",
+  "label_error-required-fields": "Rellena todos los campos obligatorios"
+}

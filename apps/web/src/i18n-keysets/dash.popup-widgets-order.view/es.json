@@ -1,0 +1,13 @@
+{
+  "button_apply": "Aplicar",
+  "button_cancel": "Cancelar",
+  "button_make-default": "Predeterminado",
+  "label_control": "Selector",
+  "label_group_control": "Selector de grupo",
+  "label_image": "Imagen",
+  "label_info": "Orden de los widgets en la versión móvil",
+  "label_no-items": "Aún no se ha añadido ningún widget",
+  "label_text": "Texto",
+  "label_title": "Título",
+  "label_widget": "Gráfico"
+}

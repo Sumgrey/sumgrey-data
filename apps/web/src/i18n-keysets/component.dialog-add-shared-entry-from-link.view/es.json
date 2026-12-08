@@ -1,0 +1,12 @@
+{
+  "apply-btn": "Siguiente",
+  "cancel-btn": "Cancelar",
+  "dialog-title": "Introduce el enlace a la conexión",
+  "documentation-link-text": "documentación",
+  "entry-error": "Objeto no válido",
+  "info-message": "La conexión y el libro de trabajo deben estar en la misma organización, y debes tener permisos para vincular la conexión indicada. Más información en la",
+  "input-label": "Enlace:",
+  "link-error": "Enlace no válido",
+  "no-access-for-binding-create": "Permisos insuficientes para vincular el objeto",
+  "required-error": "Añade un enlace"
+}

@@ -1,0 +1,17 @@
+{
+  "button_add-user": "Añadir usuario",
+  "button_load-more": "Cargar más",
+  "label_field-email": "Correo electrónico",
+  "label_field-first-name": "Nombre",
+  "label_field-id": "ID",
+  "label_field-last-name": "Apellidos",
+  "label_field-login": "Nombre de usuario",
+  "label_field-roles": "Rol",
+  "label_menu-change-password": "Cambiar contraseña",
+  "label_menu-change-role": "Asignar rol",
+  "label_menu-delete": "Eliminar usuario",
+  "label_menu-edit-profile": "Editar perfil",
+  "label_search-placeholder": "Buscar",
+  "label_user": "Usuario",
+  "label_users-empty-message": "No se han encontrado usuarios"
+}

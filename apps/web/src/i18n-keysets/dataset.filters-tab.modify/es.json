@@ -1,0 +1,10 @@
+{
+  "empty-filters-readonly-alert-message": "Para añadir filtros, ve al dataset original",
+  "filters-readonly-alert-message": "Para editar o añadir filtros, ve al dataset original",
+  "filters-readonly-alert-title": "Sin filtros",
+  "label_filter-list-field-th": "Campo",
+  "label_filter-list-value-th": "Valor",
+  "label_obligatory-filter-add": "Añadir",
+  "label_obligatory-filter-description": "Los valores se aplicarán a todos los gráficos nuevos creados con el dataset. Esto reducirá el tiempo de renderizado del gráfico al trabajar con grandes volúmenes de datos.<br></br>Los filtros predeterminados de los gráficos nuevos no afectan a la visualización en la vista previa del dataset.",
+  "label_obligatory-filter-title": "Filtros predeterminados para gráficos nuevos"
+}

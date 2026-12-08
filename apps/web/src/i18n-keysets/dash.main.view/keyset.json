@@ -1,0 +1,148 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "button_apply-remove-global-item": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_cancel": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_close": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_create-new": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_edit-panel-chart": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_edit-panel-editor-selector": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_edit-panel-image": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_edit-panel-paste": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_edit-panel-selector": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_edit-panel-text": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_edit-panel-title": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_link": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_links": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_details": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_failed-copy-global-item": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_fixed-collapsed-default": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_link-group-selector-to-tab": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_link-selector-to-tab": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_loading": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_pin": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_remove-global-selector": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_unpin": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_unpin-all": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_updating": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "title_failed-copy-global-item": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "title_link-selector-to-tab": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "title_remove-global-selector": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "toast_paste-invalid-workbook-entry": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "toast_unsaved": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "tooltip_collapse-fixed-group": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "tooltip_expand-fixed-group": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_state-limit-error": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_state-limit-error-message": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "warning_paste-invalid-workbook-entry": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

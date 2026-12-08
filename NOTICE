@@ -1,0 +1,38 @@
+Sumgrey Data
+Copyright 2026 Sumgrey OÜ
+
+Sumgrey Data is free software: you can redistribute it and/or modify it under the terms
+of the GNU Affero General Public License version 3 (see LICENSE).
+
+-------------------------------------------------------------------------------
+Third-party code
+-------------------------------------------------------------------------------
+
+This product is derived from the open-source DataLens BI platform:
+
+    Copyright 2023 YANDEX LLC
+    Licensed under the Apache License, Version 2.0 (see LICENSES/Apache-2.0.txt)
+
+The following parts of this repository are based on that code and keep their original
+license, with modifications made by Sumgrey Data contributors:
+
+    apps/web            <- datalens-tech/datalens-ui            @ 11fd5ebe9fbd513f8fc4a2bfd3367a1a8d7a96a3
+    services/backend    <- datalens-tech/datalens-backend       @ 5fea476a399aa5c52740cd1e915caf060dfcd9c2
+    services/meta       <- datalens-tech/datalens-us            @ 55105285b95a689efb86146743168796399b1756
+    services/auth       <- datalens-tech/datalens-auth          @ ca8f0a15ce116ae21291ec627aea861def28ff5a
+    services/exporter   <- datalens-tech/datalens-meta-manager  @ 8dd3321954977527db2b1e7519facde95270aa5d
+    deploy/postgres, deploy/temporal <- datalens-tech/datalens  @ 4c239a9731b23862847caff6242d6073313ef8d5
+
+"DataLens" and "Yandex" are trademarks of their respective owners. Sumgrey Data is an
+independent project and is not affiliated with, endorsed by or sponsored by them.
+
+Fonts
+    Inter, Copyright 2016 The Inter Project Authors, SIL Open Font License 1.1
+    (apps/web/src/ui/assets/fonts/OFL-Inter.txt, design/fonts/OFL-Inter.txt)
+
+Data
+    Province boundaries of the demo workbook (deploy/postgres/demo-data/provincias.json):
+    © Instituto Geográfico Nacional, CC BY 4.0, via es-atlas (MIT).
+
+Other dependencies are listed with their licenses in each component's package manifest
+(package.json, pyproject.toml).

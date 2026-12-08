@@ -1,0 +1,96 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "button_show-details": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_bad-connection-type": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_error-export-connection": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_error-export-dataset": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_error-import-connection": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_error-import-dataset": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_export-check-connection-credentials": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_export-rls": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_import-check-connections-credentials": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_import-check-delegation": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_import-rls": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_info-documentation-notifications": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_invalid-entry-data": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_invalid-entry-scope": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_invalid-error": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_invalid-version": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_missing-linked-entry": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_scope-not-available-for-installation": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_unexpected-workflow-error": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_unsupported-objects": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "title_error-details": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

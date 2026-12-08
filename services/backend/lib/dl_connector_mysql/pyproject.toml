@@ -1,0 +1,103 @@
+[tool.poetry]
+authors = ["Sumgrey"]
+description = ""
+license = "Apache 2.0"
+name = "dl-connector-mysql"
+packages = [{include = "dl_connector_mysql"}]
+readme = "README.md"
+version = "0.0.1"
+
+[tool.poetry.dependencies]
+aiomysql = "*"
+attrs = "*"
+dl-api-commons = {path = "../dl_api_commons"}
+dl-api-connector = {path = "../dl_api_connector"}
+dl-app-tools = {path = "../dl_app_tools"}
+dl-configs = {path = "../dl_configs"}
+dl-constants = {path = "../dl_constants"}
+dl-core = {path = "../dl_core"}
+dl-db-testing = {path = "../dl_db_testing"}
+dl-formula = {path = "../dl_formula"}
+dl-formula-ref = {path = "../dl_formula_ref"}
+dl-i18n = {path = "../dl_i18n"}
+dl-query-processing = {path = "../dl_query_processing"}
+dl-sqlalchemy-mysql = {path = "../dl_sqlalchemy_mysql"}
+dl-type-transformer = {path = "../dl_type_transformer"}
+frozendict = "*"
+marshmallow = "*"
+pymysql = "*"
+python = ">=3.12, <3.13"
+sqlalchemy = "*"
+
+[tool.poetry.group.tests.dependencies]
+aiohttp = "*"
+dl-api-client = {path = "../dl_api_client"}
+dl-api-lib-testing = {path = "../dl_api_lib_testing"}
+dl-core-testing = {path = "../dl_core_testing"}
+dl-formula-testing = {path = "../dl_formula_testing"}
+dl-testing = {path = "../dl_testing"}
+pytest = "*"
+requests = "*"
+
+[tool.poetry.plugins]
+
+[tool.poetry.plugins."dl_api_lib.connectors"]
+mysql = "dl_connector_mysql.api.connector:MySQLApiConnector"
+
+[tool.poetry.plugins."dl_core.connectors"]
+mysql = "dl_connector_mysql.core.connector:MySQLCoreConnector"
+
+[tool.poetry.plugins."dl_db_testing.connectors"]
+mysql = "dl_connector_mysql.db_testing.connector:MySQLDbTestingConnector"
+
+[tool.poetry.plugins."dl_formula.connectors"]
+mysql = "dl_connector_mysql.formula.connector:MySQLFormulaConnector"
+
+[tool.poetry.plugins."dl_formula_ref.plugins"]
+mysql = "dl_connector_mysql.formula_ref.plugin:MySQLFormulaRefPlugin"
+
+[tool.mypy]
+check_untyped_defs = true
+disallow_untyped_defs = true
+exclude = ["dl_connector_mysql_tests"]
+strict_optional = true
+warn_redundant_casts = true
+warn_unused_configs = true
+warn_unused_ignores = true
+
+[[tool.mypy.overrides]]
+ignore_missing_imports = true
+module = [
+  "aiomysql.*",
+  "dl_sqlalchemy_mysql.*",
+]
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+minversion = "6.0"
+testpaths = ["dl_connector_mysql_tests/db", "dl_connector_mysql_tests/unit"]
+
+[build-system]
+build-backend = "poetry.core.masonry.api"
+requires = [
+  "poetry-core",
+]
+
+[datalens.i18n.domains]
+dl_connector_mysql = [
+  {path = "dl_connector_mysql/api"},
+  {path = "dl_connector_mysql/core"},
+]
+dl_formula_ref_dl_connector_mysql = [
+  {path = "dl_connector_mysql/formula_ref"},
+]
+
+[datalens.pytest.db]
+labels = ["fat"]
+root_dir = "dl_connector_mysql_tests/"
+target_path = "db"
+
+[datalens.pytest.unit]
+root_dir = "dl_connector_mysql_tests/"
+skip_compose = "true"
+target_path = "unit"

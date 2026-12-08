@@ -1,0 +1,2 @@
+class QueryExecutorError(Exception):
+    pass

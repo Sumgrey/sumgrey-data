@@ -1,0 +1,22 @@
+{
+  "categories": "Categorías",
+  "date": "Fecha",
+  "error-authorization": "Error de autorización",
+  "error-chyt-table-access": "Sin acceso a la tabla de YT",
+  "error-data-fetching": "Error al obtener los datos",
+  "error-execution": "Error al ejecutar el gráfico",
+  "error-network": "Error de red",
+  "error-no-view-rights": "Sin permisos de visualización",
+  "error-not-found": "No encontrado",
+  "error-not-loaded": "Error al cargar el gráfico",
+  "error-oversize-segments": "El número máximo de divisiones es {{maxNumber}}",
+  "error-oversize-table": "Se ha superado el número máximo de {{type}}",
+  "error-oversize_cells": "celdas",
+  "error-oversize_columns": "columnas",
+  "error-processing": "Error al procesar el gráfico",
+  "error-runtime-timeout": "Tiempo de espera agotado al procesar la respuesta",
+  "error-secrets-access": "Sin acceso de escritura a un gráfico con secretos",
+  "error-too-many-rows": "Demasiadas series en el gráfico",
+  "error-unsupported-data-type": "Tipo de datos no admitido",
+  "error-unsupported-type": "Tipo de gráfico no admitido"
+}

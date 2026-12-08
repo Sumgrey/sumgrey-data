@@ -1,0 +1,19 @@
+{
+  "label_description-auth-denied": "Ponte en contacto con el soporte técnico",
+  "label_description-auth-failed": "Ponte en contacto con el soporte técnico",
+  "label_description-fail": "Ponte en contacto con el soporte técnico",
+  "label_page-title-auth-denied": "Autenticación denegada",
+  "label_page-title-auth-failed": "Error de autenticación",
+  "label_page-title-cloud-folder-access-denied": "Error de acceso",
+  "label_page-title-fail": "Error",
+  "label_page-title-forbidden-entry": "Prohibido",
+  "label_page-title-inaccessible-entry-folder": "Error de acceso",
+  "label_page-title-missing-entry": "No encontrado",
+  "label_title-auth-denied": "No tienes acceso",
+  "label_title-auth-failed": "Algo ha ido mal",
+  "label_title-cloud-folder-access-denied": "No tienes acceso a los objetos de Sumgrey Data de esta carpeta",
+  "label_title-fail": "Algo ha ido mal",
+  "label_title-forbidden-entry": "Acceso restringido",
+  "label_title-missing-current-cloud-folder": "Selecciona una carpeta para trabajar con Sumgrey Data",
+  "label_title-missing-entry": "No encontrado"
+}

@@ -1,0 +1,20 @@
+{
+  "toast_copy-error": "Error al copiar",
+  "toast_copy-id-success": "ID copiado al portapapeles",
+  "toast_copy-link-success": "Enlace copiado al portapapeles",
+  "value_access": "Permisos",
+  "value_add-favorites-alias": "Añadir etiqueta",
+  "value_copy": "Copiar",
+  "value_copy-id": "Copiar ID",
+  "value_copy-link": "Copiar enlace",
+  "value_copy-success": "Objeto copiado correctamente",
+  "value_delete": "Eliminar",
+  "value_duplicate": "Duplicar",
+  "value_edit-favorites-alias": "Renombrar etiqueta",
+  "value_migrate-to-workbook": "Migrar al libro de trabajo",
+  "value_move": "Mover",
+  "value_rename": "Renombrar",
+  "value_revisions": "Historial de cambios",
+  "value_share": "Compartir",
+  "value_show-related-entities": "Objetos relacionados"
+}

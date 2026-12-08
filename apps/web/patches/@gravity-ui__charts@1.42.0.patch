@@ -1,0 +1,124 @@
+diff --git a/dist/cjs/libs/format-number/i18n/es.json b/dist/cjs/libs/format-number/i18n/es.json
+new file mode 100644
+index 0000000..2714e8f
+--- /dev/null
++++ b/dist/cjs/libs/format-number/i18n/es.json
+@@ -0,0 +1,17 @@
++{
++  "units": {
++    "value_short-bytes": "B",
++    "value_short-kilobytes": "KB",
++    "value_short-megabytes": "MB",
++    "value_short-milliseconds": "ms",
++    "value_short-seconds": "s",
++    "value_short-minutes": "min",
++    "value_short-empty": "",
++    "value_short-k": "mil",
++    "value_short-m": "M",
++    "value_short-b": "mil M",
++    "value_short-t": "B",
++    "value_space-delimiter": " ",
++    "value_number-delimiter": " "
++  }
++}
+diff --git a/dist/cjs/libs/format-number/i18n/i18n.js b/dist/cjs/libs/format-number/i18n/i18n.js
+index 1c673fd..06adfd8 100644
+--- a/dist/cjs/libs/format-number/i18n/i18n.js
++++ b/dist/cjs/libs/format-number/i18n/i18n.js
+@@ -1,6 +1,9 @@
+ import { I18N } from '@gravity-ui/i18n';
+ const i18nInstance = new I18N();
+-i18nInstance.setLang('ru');
++// Sumgrey Data: follow the page language (<html lang>); English when it has no keyset.
++const pageLang = typeof document === 'undefined' ? undefined : document.documentElement.lang;
++i18nInstance.setLang(pageLang === 'es' ? 'es' : 'en');
++i18nInstance.setFallbackLang('en');
+ const makeInstance = (keysetName, keysetsData) => {
+     Object.entries(keysetsData).forEach(([key, value]) => i18nInstance.registerKeysets(key, value));
+     return i18nInstance.i18n.bind(i18nInstance, keysetName);
+diff --git a/dist/cjs/libs/format-number/index.js b/dist/cjs/libs/format-number/index.js
+index bb19189..d8552cc 100644
+--- a/dist/cjs/libs/format-number/index.js
++++ b/dist/cjs/libs/format-number/index.js
+@@ -1,7 +1,8 @@
+ import { i18nInstance, makeInstance } from './i18n/i18n';
+ import en from './i18n/en.json';
+ import ru from './i18n/ru.json';
+-const i18n = makeInstance('units', { ru, en });
++import es from './i18n/es.json';
++const i18n = makeInstance('units', { ru, en, es });
+ function getUnitRate(value, exponent, unitsI18nKeys) {
+     let resultUnitRate = 1;
+     while (Math.abs(value / Math.pow(exponent, resultUnitRate)) >= 1 &&
+@@ -29,7 +30,8 @@ const unitFormatter = ({ exponent, unitsI18nKeys, unitDelimiterI18nKey, }) => {
+         result = new Intl.NumberFormat(lang !== null && lang !== void 0 ? lang : i18nLang, {
+             minimumFractionDigits: typeof precision === 'number' ? precision : 0,
+             maximumFractionDigits: 20,
+-            useGrouping: showRankDelimiter,
++            // Sumgrey Data: 'auto' follows the locale (Spanish does not group 4-digit numbers: 2019, 20.190)
++            useGrouping: showRankDelimiter ? 'auto' : false,
+         }).format(result);
+         const unit = i18n(unitsI18nKeys[resultUnitRate]);
+         const delimiter = i18n(unitDelimiterI18nKey);
+diff --git a/dist/esm/libs/format-number/i18n/es.json b/dist/esm/libs/format-number/i18n/es.json
+new file mode 100644
+index 0000000..2714e8f
+--- /dev/null
++++ b/dist/esm/libs/format-number/i18n/es.json
+@@ -0,0 +1,17 @@
++{
++  "units": {
++    "value_short-bytes": "B",
++    "value_short-kilobytes": "KB",
++    "value_short-megabytes": "MB",
++    "value_short-milliseconds": "ms",
++    "value_short-seconds": "s",
++    "value_short-minutes": "min",
++    "value_short-empty": "",
++    "value_short-k": "mil",
++    "value_short-m": "M",
++    "value_short-b": "mil M",
++    "value_short-t": "B",
++    "value_space-delimiter": " ",
++    "value_number-delimiter": " "
++  }
++}
+diff --git a/dist/esm/libs/format-number/i18n/i18n.js b/dist/esm/libs/format-number/i18n/i18n.js
+index 1c673fd..06adfd8 100644
+--- a/dist/esm/libs/format-number/i18n/i18n.js
++++ b/dist/esm/libs/format-number/i18n/i18n.js
+@@ -1,6 +1,9 @@
+ import { I18N } from '@gravity-ui/i18n';
+ const i18nInstance = new I18N();
+-i18nInstance.setLang('ru');
++// Sumgrey Data: follow the page language (<html lang>); English when it has no keyset.
++const pageLang = typeof document === 'undefined' ? undefined : document.documentElement.lang;
++i18nInstance.setLang(pageLang === 'es' ? 'es' : 'en');
++i18nInstance.setFallbackLang('en');
+ const makeInstance = (keysetName, keysetsData) => {
+     Object.entries(keysetsData).forEach(([key, value]) => i18nInstance.registerKeysets(key, value));
+     return i18nInstance.i18n.bind(i18nInstance, keysetName);
+diff --git a/dist/esm/libs/format-number/index.js b/dist/esm/libs/format-number/index.js
+index bb19189..d8552cc 100644
+--- a/dist/esm/libs/format-number/index.js
++++ b/dist/esm/libs/format-number/index.js
+@@ -1,7 +1,8 @@
+ import { i18nInstance, makeInstance } from './i18n/i18n';
+ import en from './i18n/en.json';
+ import ru from './i18n/ru.json';
+-const i18n = makeInstance('units', { ru, en });
++import es from './i18n/es.json';
++const i18n = makeInstance('units', { ru, en, es });
+ function getUnitRate(value, exponent, unitsI18nKeys) {
+     let resultUnitRate = 1;
+     while (Math.abs(value / Math.pow(exponent, resultUnitRate)) >= 1 &&
+@@ -29,7 +30,8 @@ const unitFormatter = ({ exponent, unitsI18nKeys, unitDelimiterI18nKey, }) => {
+         result = new Intl.NumberFormat(lang !== null && lang !== void 0 ? lang : i18nLang, {
+             minimumFractionDigits: typeof precision === 'number' ? precision : 0,
+             maximumFractionDigits: 20,
+-            useGrouping: showRankDelimiter,
++            // Sumgrey Data: 'auto' follows the locale (Spanish does not group 4-digit numbers: 2019, 20.190)
++            useGrouping: showRankDelimiter ? 'auto' : false,
+         }).format(result);
+         const unit = i18n(unitsI18nKeys[resultUnitRate]);
+         const delimiter = i18n(unitDelimiterI18nKey);

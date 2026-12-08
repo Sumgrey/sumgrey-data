@@ -1,0 +1,60 @@
+[tool.poetry]
+authors = ["Sumgrey"]
+description = ""
+license = "Apache 2.0"
+name = "dl-api-lib-testing"
+packages = [{include = "dl_api_lib_testing"}]
+readme = "README.md"
+version = "0.0.1"
+
+[tool.poetry.dependencies]
+aiohttp = "*"
+attrs = "*"
+dl-api-client = {path = "../dl_api_client"}
+dl-api-commons = {path = "../dl_api_commons"}
+dl-api-connector = {path = "../dl_api_connector"}
+dl-api-lib = {path = "../dl_api_lib"}
+dl-auth = {path = "../dl_auth"}
+dl-cache-engine = {path = "../dl_cache_engine"}
+dl-configs = {path = "../dl_configs"}
+dl-constants = {path = "../dl_constants"}
+dl-core = {path = "../dl_core"}
+dl-core-testing = {path = "../dl_core_testing"}
+dl-formula-testing = {path = "../dl_formula_testing"}
+dl-i18n = {path = "../dl_i18n"}
+dl-pivot-pandas = {path = "../dl_pivot_pandas"}
+dl-query-processing = {path = "../dl_query_processing"}
+dl-retrier = {path = "../dl_retrier"}
+dl-rls = {path = "../dl_rls"}
+dl-settings = {path = "../dl_settings"}
+dl-testing = {path = "../dl_testing"}
+dl-utils = {path = "../dl_utils"}
+flask = "*"
+pydantic = "*"
+pytest = "*"
+pytest-mock = "*"
+python = ">=3.12, <3.13"
+sqlalchemy = "*"
+werkzeug = "*"
+
+[tool.mypy]
+check_untyped_defs = true
+disallow_untyped_defs = true
+strict_optional = true
+warn_redundant_casts = true
+warn_unused_configs = true
+warn_unused_ignores = true
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+minversion = "6.0"
+testpaths = []
+
+[build-system]
+build-backend = "poetry.core.masonry.api"
+requires = [
+  "poetry-core",
+]
+
+[datalens_ci]
+skip_test = true # no tests in package

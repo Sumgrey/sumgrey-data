@@ -1,0 +1,120 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "button_add-selector": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_cancel": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_join-all": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_join-selectors": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_paste-selector": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_save": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "hint_find-similiar-selectors": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_copy-invalid-control": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_default-tab": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_filtration": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_find-no-similiar-selectors": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_finding-similiar-selectors-progress": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_general": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_group-settings": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_joined-selectors": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_no-display-on-current-tab": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_representation": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_selector-group": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_selectors-list": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_similiar-selectors": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_similiar-selectors-tab": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_similiar-selectors-title": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_source": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_title-placement": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_title-hidden": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_title-placement-left": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_title-placement-top": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

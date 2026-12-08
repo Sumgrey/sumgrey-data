@@ -1,0 +1,9 @@
+{
+  "button_apply": "Aplicar",
+  "button_details": "Detalles",
+  "button_reset": "Restablecer",
+  "button_retry": "Reintentar",
+  "placeholder_empty": "Sin valores seleccionados",
+  "value_required": "Este campo es obligatorio",
+  "value_undefined": "No definido"
+}

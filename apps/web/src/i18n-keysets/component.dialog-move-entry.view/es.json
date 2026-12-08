@@ -1,0 +1,7 @@
+{
+  "button_apply": "Aplicar",
+  "button_cancel": "Cancelar",
+  "label_entry-name-already-exists": "Ese nombre ya está en uso, prueba con otro",
+  "section_caption": "¿Dónde quieres moverlo?",
+  "toast_move-failed": "No se ha podido mover"
+}

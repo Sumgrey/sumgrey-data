@@ -1,0 +1,44 @@
+[tool.poetry]
+authors = ["Sumgrey"]
+description = "BI CHYT SQLAlchemy Dialect"
+license = "Apache 2.0"
+name = "dl-sqlalchemy-chyt"
+packages = [{include = "dl_sqlalchemy_chyt"}]
+readme = "README.rst"
+version = "0.7"
+
+[tool.poetry.dependencies]
+clickhouse-sqlalchemy = {path = "../clickhouse-sqlalchemy"}
+dl-sqlalchemy-clickhouse = {path = "../dl_sqlalchemy_clickhouse"}
+dl-sqlalchemy-common = {path = "../dl_sqlalchemy_common"}
+python = ">=3.12, <3.13"
+sqlalchemy = "*"
+
+[tool.poetry.plugins."sqlalchemy.dialects"]
+bi_chyt = "dl_sqlalchemy_chyt.base:BICHYTDialect"
+
+[tool.deptry.per_rule_ignores]
+DEP002 = [
+  "dl-sqlalchemy-common",
+]
+
+[tool.mypy]
+check_untyped_defs = true
+disallow_untyped_defs = true
+ignore_errors = true # ignore mypy in entire module
+strict_optional = true
+warn_redundant_casts = true
+warn_unused_configs = true
+warn_unused_ignores = true
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+minversion = "6.0"
+testpaths = []
+
+[build-system]
+build-backend = "poetry.core.masonry.api"
+requires = ["poetry-core"]
+
+[datalens_ci]
+skip_test = true # no tests in package

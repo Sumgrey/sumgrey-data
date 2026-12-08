@@ -1,0 +1,84 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "label_additional-settings": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_auto": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_cubic": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_linear": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_link-series": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_method": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_null-data-warning": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_null-data-warning-short": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_quadratic": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_shape-and-width": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_simple-moving-average": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_smoothing": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_trend": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_window-size": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "title_modeling": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "tooltip_smoothing-method": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "tooltip_smoothing-window-size": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "tooltip_trend-method": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "button_cancel": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_confirm-deprecation": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_edit-anyway": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_make-actual": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_open-actual": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_open-draft": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_open-revisions": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "context-menu_copy-id": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_already-editing-entry": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_by": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_chart": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_connection": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_dash": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_dataset": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_draft-version": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_editor": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_entry-is-editing": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_entry-is-editing-by": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_later-warning-text": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_not-actual": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_of-chart": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_of-connection": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_of-dash": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_of-dataset": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_of-editor": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_unexpected-error": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "toast_copy-error": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "toast_copy-id-success": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

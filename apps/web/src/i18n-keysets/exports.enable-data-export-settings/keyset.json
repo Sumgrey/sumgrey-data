@@ -1,0 +1,20 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "label_data-export-info": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_enable-data-export": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

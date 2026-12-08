@@ -1,0 +1,44 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "action_user-roles-change-apply": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "action_user-roles-change-cancel": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_base-role": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_includes-permissions-from": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_roles-change-failure": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_roles-change-success": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_select-role": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "title_update-role": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

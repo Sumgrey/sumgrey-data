@@ -1,0 +1,98 @@
+.sg-sheets-selector {
+    display: flex;
+    gap: 16px;
+    min-width: 0;
+
+    &__list {
+        display: flex;
+        flex: 0 0 210px;
+        flex-direction: column;
+        gap: 4px;
+        overflow: auto;
+        max-height: 420px;
+    }
+
+    &__item {
+        display: flex;
+        align-items: flex-start;
+        gap: 8px;
+        padding: 6px 8px;
+        border-radius: 10px;
+        cursor: pointer;
+
+        &:hover {
+            background: var(--g-color-base-simple-hover);
+        }
+
+        &_focused {
+            background: var(--g-color-base-selection);
+
+            &:hover {
+                background: var(--g-color-base-selection-hover);
+            }
+        }
+    }
+
+    &__item-text {
+        display: flex;
+        flex-direction: column;
+        min-width: 0;
+    }
+
+    &__item-name {
+        overflow: hidden;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+    }
+
+    &__preview {
+        display: flex;
+        flex: 1;
+        flex-direction: column;
+        gap: 8px;
+        min-width: 0;
+    }
+
+    &__hint {
+        display: block;
+    }
+
+    &__table-wrapper {
+        overflow: auto;
+        max-height: 340px;
+        border: 1px solid var(--g-color-line-generic);
+        border-radius: 12px;
+    }
+
+    &__table {
+        border-collapse: collapse;
+        font-size: 13px;
+
+        th,
+        td {
+            min-width: 130px;
+            max-width: 260px;
+            padding: 6px 10px;
+            border-bottom: 1px solid var(--g-color-line-generic);
+            text-align: left;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        th {
+            position: sticky;
+            top: 0;
+            z-index: 1;
+            background: var(--g-color-base-float);
+            vertical-align: top;
+        }
+    }
+
+    &__column-name {
+        margin-bottom: 6px;
+        font-weight: 600;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+}

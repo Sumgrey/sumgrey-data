@@ -1,0 +1,11 @@
+{
+  "button_open-revision-in-new-window": "Abrir en una ventana nueva",
+  "field_split-diff": "Dividir",
+  "label_author": "Autor",
+  "label_compare-with": "comparar con",
+  "label_status": "Estado",
+  "label_without-diff": "Sin cambios",
+  "toast_fetch-initial-diff-failed": "No se han podido cargar los cambios",
+  "toast_get-revisions-failed": "No se ha podido cargar el historial de cambios",
+  "toast_get-script-failed": "No se ha podido cargar el script"
+}

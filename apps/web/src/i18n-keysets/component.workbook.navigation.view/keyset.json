@@ -1,0 +1,36 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "entries-list-title-connection": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "entries-list-title-dataset": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_no-data": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_placeholder-filter-by-name": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "shared-list-title": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "workbook-list-title": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

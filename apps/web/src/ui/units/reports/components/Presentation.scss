@@ -1,0 +1,45 @@
+.sg-report-presentation {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    display: flex;
+    flex-direction: column;
+    background: #16181c;
+
+    &__stage {
+        flex: 1;
+        min-height: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+    }
+
+    &__page {
+        box-shadow: 0 12px 48px rgba(0, 0, 0, 0.45);
+        border-radius: 4px;
+        overflow: hidden;
+    }
+
+    &__bar {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 4px;
+        padding: 8px 16px 16px;
+        color: rgba(255, 255, 255, 0.85);
+    }
+
+    &__counter {
+        min-width: 96px;
+        text-align: center;
+        font-variant-numeric: tabular-nums;
+    }
+
+    &__divider {
+        width: 1px;
+        height: 20px;
+        margin: 0 8px;
+        background: rgba(255, 255, 255, 0.2);
+    }
+}

@@ -1,0 +1,10 @@
+{
+  "action_user-roles-change-apply": "Guardar",
+  "action_user-roles-change-cancel": "Cancelar",
+  "label_base-role": "Rol base para el acceso al servicio",
+  "label_includes-permissions-from": "Incluye los permisos concedidos por el rol",
+  "label_roles-change-failure": "Se ha producido un error al editar los derechos de acceso del usuario",
+  "label_roles-change-success": "Rol asignado correctamente",
+  "label_select-role": "Seleccionar rol",
+  "title_update-role": "Configuración de los derechos de acceso"
+}

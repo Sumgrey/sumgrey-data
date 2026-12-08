@@ -1,0 +1,168 @@
+import {raw} from 'objection';
+
+import {
+    CollectionAlreadyExistsError,
+    CollectionCircularReferenceError,
+    CollectionNotExistsError,
+} from '../../../components/errors';
+import {OrganizationPermission} from '../../../components/iam';
+import {CURRENT_TIMESTAMP} from '../../../const';
+import {CollectionModel, CollectionModelColumn} from '../../../db/models/new/collection';
+import {CollectionPermission} from '../../../entities/collection';
+import {EXTRA_PERMISSIONS_ACTION} from '../../../registry/plugins/common/utils/extra-permissions/constants';
+import Utils from '../../../utils';
+import {ServiceArgs} from '../types';
+import {getPrimary} from '../utils';
+
+import {checkCollectionByTitle} from './check-collection-by-title';
+import {getCollection} from './get-collection';
+import {getParentIds} from './utils/get-parents';
+
+export interface MoveCollectionArgs {
+    collectionId: string;
+    parentId: Nullable<string>;
+    title?: string;
+}
+
+export const moveCollection = async (
+    {ctx, trx, skipCheckPermissions = false}: ServiceArgs,
+    args: MoveCollectionArgs,
+) => {
+    const {collectionId, parentId: newParentId, title: newTitle} = args;
+
+    const {accessServiceEnabled} = ctx.config;
+
+    const {
+        user: {userId},
+    } = ctx.get('info');
+    const registry = ctx.get('registry');
+
+    ctx.log('MOVE_COLLECTION_START', {
+        collectionId: Utils.encodeId(collectionId),
+        newParentId: Utils.encodeId(newParentId),
+        newTitle,
+    });
+
+    const targetTrx = getPrimary(trx);
+
+    const collection = await getCollection(
+        {ctx, trx: targetTrx, skipValidation: true, skipCheckPermissions: true},
+        {collectionId},
+    );
+
+    // eslint-disable-next-line @typescript-eslint/no-unused-vars
+    const {Collection} = registry.common.classes.get();
+    const {checkOrganizationPermission, checkExtraPermissions} = registry.common.functions.get();
+
+    let newParentCollection: Optional<InstanceType<typeof Collection>>;
+    let newParentParentIds: string[] = [];
+
+    if (newParentId) {
+        newParentCollection = await getCollection(
+            {ctx, trx: targetTrx, skipValidation: true, skipCheckPermissions: true},
+            {collectionId: newParentId},
+        );
+
+        if (newParentCollection.model.parentId !== null) {
+            newParentParentIds = await getParentIds({
+                ctx,
+                trx: targetTrx,
+                collectionId: newParentCollection.model.parentId,
+            });
+        }
+
+        if (newParentId === collectionId) {
+            throw new CollectionCircularReferenceError({
+                message: 'The collection cannot be a parent of itself',
+            });
+        }
+
+        if (newParentParentIds.includes(collectionId)) {
+            throw new CollectionCircularReferenceError({
+                message: `The new parent collection ${Utils.encodeId(
+                    newParentId,
+                )} is a child of the current one – ${Utils.encodeId(collectionId)}`,
+            });
+        }
+    }
+
+    if (accessServiceEnabled && !skipCheckPermissions) {
+        let parentIds: string[] = [];
+        if (collection.model.parentId !== null) {
+            parentIds = await getParentIds({
+                ctx,
+                trx: targetTrx,
+                collectionId: collection.model.parentId,
+            });
+        }
+
+        await collection.checkPermission({
+            parentIds,
+            permission: CollectionPermission.Move,
+        });
+
+        if (newParentCollection) {
+            await newParentCollection.checkPermission({
+                parentIds: newParentParentIds,
+                permission: CollectionPermission.CreateCollection,
+            });
+        } else {
+            await checkOrganizationPermission({
+                ctx,
+                permission: OrganizationPermission.CreateCollectionInRoot,
+            });
+        }
+
+        await checkExtraPermissions({
+            ctx,
+            action: EXTRA_PERMISSIONS_ACTION.MOVE_COLLECTION,
+            collectionId,
+            parentIds,
+            newParentParentIds,
+        });
+    }
+
+    const titleForPatch = newTitle ?? collection.model.title;
+
+    const checkCollectionByTitleResult = await checkCollectionByTitle(
+        {
+            ctx,
+            trx: targetTrx,
+            skipValidation: true,
+            skipCheckPermissions,
+        },
+        {
+            title: titleForPatch,
+            parentId: newParentId,
+        },
+    );
+
+    if (checkCollectionByTitleResult === true) {
+        throw new CollectionAlreadyExistsError();
+    }
+
+    const patchedCollection = await CollectionModel.query(targetTrx)
+        .patch({
+            [CollectionModelColumn.Title]: titleForPatch,
+            [CollectionModelColumn.TitleLower]: titleForPatch.toLowerCase(),
+            [CollectionModelColumn.ParentId]: newParentId,
+            [CollectionModelColumn.UpdatedBy]: userId,
+            [CollectionModelColumn.UpdatedAt]: raw(CURRENT_TIMESTAMP),
+        })
+        .where({
+            [CollectionModelColumn.CollectionId]: collectionId,
+        })
+        .returning('*')
+        .first()
+        .timeout(CollectionModel.DEFAULT_QUERY_TIMEOUT);
+
+    if (!patchedCollection) {
+        throw new CollectionNotExistsError();
+    }
+
+    ctx.log('MOVE_COLLECTION_FINISH', {
+        collectionId: Utils.encodeId(patchedCollection.collectionId),
+    });
+
+    return patchedCollection;
+};

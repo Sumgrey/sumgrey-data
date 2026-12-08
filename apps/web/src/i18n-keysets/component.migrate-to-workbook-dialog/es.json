@@ -1,0 +1,27 @@
+{
+  "action_back": "Atrás",
+  "action_cancel": "Cancelar",
+  "action_next": "Siguiente",
+  "action_show-all": "Mostrar todo",
+  "label_charts": "Gráficos",
+  "label_connections": "Conexiones",
+  "label_current-entry": "Objeto seleccionado",
+  "label_dashboards": "Dashboards",
+  "label_datasets": "Datasets",
+  "label_entry-already-in-workbook": "Migrado con otros objetos",
+  "label_linked-objects": "Objetos vinculados",
+  "label_no-linked-objects": "Vacío",
+  "label_objects": [
+    "{{count}} objeto",
+    "{{count}} objetos",
+    "{{count}} objetos",
+    "0 objetos",
+    "",
+    ""
+  ],
+  "label_unknown-error": "Se ha producido un error durante la migración. Inténtalo de nuevo más tarde.",
+  "md_label_copy-extension-warning": "Se han detectado objetos que no admiten la copia: conexión a Google Sheets o a un archivo (CSV). Usa una transferencia",
+  "md_label_copy-warning": "El objeto y todos los objetos relacionados se moverán de las carpetas al libro de trabajo. No es posible devolverlos del libro de trabajo a las carpetas. Tras la transferencia, serás el administrador del libro de trabajo y podrás asignar derechos de acceso a otros usuarios y grupos de usuarios",
+  "title_copy": "Copiar en un libro de trabajo",
+  "title_transfer": "Transferir a un libro de trabajo"
+}

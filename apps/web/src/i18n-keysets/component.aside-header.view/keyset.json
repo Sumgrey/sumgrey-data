@@ -1,0 +1,64 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "label_about": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_account": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_app-version": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_collections": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_docs": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_gallery": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_github": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_logout": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_main": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_profile-settings": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_settings": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "switch_collections": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "switch_service-settings": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

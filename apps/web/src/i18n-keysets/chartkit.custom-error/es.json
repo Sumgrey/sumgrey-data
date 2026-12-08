@@ -1,0 +1,14 @@
+{
+  "close": "Cerrar",
+  "copy": "Copiar",
+  "draw-anyway": "Dibujar de todos modos",
+  "error": "Error",
+  "error-data-provider": "Error al obtener los datos",
+  "error-no-data": "Sin datos",
+  "error-timeout": "Se ha superado el tiempo de espera de la respuesta del servidor",
+  "error-too-many-lines": "Demasiadas series en el gráfico",
+  "error-ui-sandbox-timeout": "Se ha superado el tiempo de ejecución permitido del gráfico",
+  "error-unknown-extension": "Tipo de gráfico desconocido",
+  "more": "Más",
+  "retry": "Reintentar"
+}

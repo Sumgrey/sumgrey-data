@@ -1,0 +1,78 @@
+@import '../../styles/mixins.scss';
+
+.dl-aside-header {
+    &__item-link {
+        @include link-reset;
+        & {
+            display: flex;
+            height: 40px;
+            width: 100%;
+            align-items: center;
+        }
+    }
+
+    &__item-wrap {
+        display: flex;
+        width: 100%;
+        height: 100%;
+        align-items: center;
+    }
+
+    &__logo {
+        @include link-reset;
+    }
+
+    &__docs-link,
+    &__info-btn {
+        align-items: center;
+        box-sizing: border-box;
+        display: flex;
+        flex-grow: 1;
+        height: 100%;
+        padding: 8px 16px;
+        text-decoration: none;
+        color: var(--g-color-text-primary);
+    }
+
+    &_hidden .gn-aside-header__aside {
+        display: none;
+    }
+
+    &_hidden .gn-aside-header__pane-container {
+        height: 100%;
+    }
+
+    &_hidden .gn-aside-header__content {
+        width: 100%;
+    }
+
+    // section drawers (workbooks, connections, datasets…): a rounded sheet next to the menu
+    &__section-drawer {
+        max-width: calc(100vw - var(--gn-aside-header-size, 56px) - 16px);
+        border-radius: 0 var(--sg-page-radius, 16px) var(--sg-page-radius, 16px) 0;
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+        overflow: hidden;
+    }
+
+    // Grey: the highlighted button at the top of the footer
+    .gn-composite-bar-item_type_action.gn-footer-item {
+        --gn-aside-header-item-icon-color: var(--g-color-text-brand-contrast);
+        background: var(--g-color-base-brand);
+        color: var(--g-color-text-brand-contrast);
+        margin-top: 4px;
+
+        &:hover {
+            background: var(--g-color-base-brand-hover);
+        }
+
+        .gn-composite-bar-item__title-text {
+            color: inherit;
+            font-weight: var(--g-text-accent-font-weight);
+        }
+    }
+
+    // TODO: Support css api in gravity-ui/navigation and use it
+    .gn-settings-menu__item-icon {
+        color: var(--gn-aside-header-item-icon-color);
+    }
+}

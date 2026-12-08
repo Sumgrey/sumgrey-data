@@ -1,0 +1,9 @@
+// Inter (SIL Open Font License 1.1, see assets/fonts/OFL-Inter.txt) is bundled with the app,
+// so the browser never requests fonts from a third party (GDPR-friendly).
+@font-face {
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+    src: url('../assets/fonts/InterVariable.woff2') format('woff2');
+}

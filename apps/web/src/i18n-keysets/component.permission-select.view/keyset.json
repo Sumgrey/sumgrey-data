@@ -1,0 +1,32 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "field_admin": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_execute": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_none": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_read": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_write": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

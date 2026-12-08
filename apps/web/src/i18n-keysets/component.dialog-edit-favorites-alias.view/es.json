@@ -1,0 +1,9 @@
+{
+  "button_apply": "Listo",
+  "button_cancel": "Cancelar",
+  "button_delete": "Eliminar etiqueta",
+  "caption_add": "Añadir etiqueta",
+  "caption_rename": "Renombrar etiqueta",
+  "label_placeholder": "Nuevo nombre",
+  "toast_rename-favorites-alias-failed": "No se ha podido renombrar la etiqueta"
+}

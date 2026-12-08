@@ -1,0 +1,17 @@
+{
+  "context_apply-button": "Esta opción activa un botón para aplicar los selectores",
+  "context_reset-button": "Esta opción activa un botón para restablecer los selectores",
+  "context_update-controls-on-change": "Al activar esta opción, los selectores dependientes se influirán entre sí antes de que hagas clic en Aplicar.",
+  "label_apply-button-checkbox": "Botón Aplicar",
+  "label_autoheight-checkbox": "Altura automática",
+  "label_field-validation": "Valor de ancho no válido",
+  "label_group-display": "Visualización",
+  "label_group-name": "Nombre",
+  "label_note": "Los selectores cuyo ancho no quepa por completo dentro del widget que agrupa los selectores pasarán a la línea siguiente",
+  "label_reset-button-checkbox": "Botón Restablecer",
+  "label_selectors-representation": "Orden y ancho de los selectores",
+  "label_update-controls-on-change": "Actualización automática de selectores dependientes",
+  "value_auto": "Automático",
+  "value_percent": "%",
+  "value_pixels": "px"
+}

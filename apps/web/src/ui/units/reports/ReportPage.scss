@@ -1,0 +1,113 @@
+// While a report is open the window itself never scrolls (printing lifts this: see PrintView).
+// The pages, the canvas and the side panels scroll on their own.
+html.sg-report-open {
+    overflow: hidden;
+}
+
+.sg-report {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    min-height: 0;
+
+    &_state_loading,
+    &_state_error {
+        align-items: center;
+        justify-content: center;
+    }
+
+    &__new-title {
+        flex: 1;
+        min-width: 0;
+        overflow: hidden;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+    }
+
+    &__actions {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        margin-left: auto;
+        padding-left: 12px;
+    }
+
+    // --- view mode: the pages one under another ---
+
+    &__document {
+        flex: 1;
+        min-height: 0;
+        overflow: auto;
+        overscroll-behavior: contain;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 32px;
+        padding: 32px 0 64px;
+        background: var(--g-color-base-generic-ultralight);
+    }
+
+    &__document-page {
+        border-radius: 4px;
+    }
+
+    // --- edit mode: pages | canvas | inspector ---
+
+    &__editor {
+        flex: 1;
+        min-height: 0;
+        display: flex;
+    }
+
+    &__workspace {
+        flex: 1;
+        min-width: 0;
+        display: flex;
+        flex-direction: column;
+    }
+
+    &__toolbar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        padding: 6px 12px;
+        border-bottom: 1px solid var(--g-color-line-generic);
+        background: var(--g-color-base-background);
+    }
+
+    &__toolbar-group {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 2px;
+    }
+
+    &__separator {
+        width: 1px;
+        height: 20px;
+        margin: 0 6px;
+        background: var(--g-color-line-generic);
+    }
+
+    &__zoom {
+        min-width: 64px;
+        font-variant-numeric: tabular-nums;
+    }
+
+    &__canvas {
+        flex: 1;
+        min-height: 0;
+        overflow: auto;
+        overscroll-behavior: contain;
+        display: flex;
+        padding: 40px;
+        background: var(--g-color-base-generic-ultralight);
+    }
+
+    // margin: auto centres the page without cutting it when it is bigger than the canvas
+    &__canvas-page {
+        margin: auto;
+    }
+}

@@ -1,0 +1,44 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "button_cancel": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_save": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "caption": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_already_exists": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "help_tooltip": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "name-placeholder": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "new_hierarchy": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "selector_title": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

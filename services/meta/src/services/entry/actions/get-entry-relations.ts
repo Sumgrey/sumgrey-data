@@ -1,0 +1,173 @@
+import {NotExistEntryError} from '../../../components/errors';
+import {Entry, EntryColumn} from '../../../db/models/new/entry';
+import {EntryScope} from '../../../db/models/new/entry/types';
+import {UsPermissions} from '../../../types/models';
+import Utils from '../../../utils';
+import {
+    CollectionEntryPermissions,
+    checkCollectionEntryPermission,
+} from '../../new/entry/collection-entry';
+import {EntryWithPermissions} from '../../new/entry/types';
+import {
+    checkCollectionEntriesByPermission,
+    checkFolderEntriesByPermission,
+    checkWorkbookEntriesByPermission,
+} from '../../new/entry/utils/check-entries-by-permission';
+import {ServiceArgs} from '../../new/types';
+import {getReplica} from '../../new/utils';
+import {getWorkbook} from '../../new/workbook/get-workbook';
+import {getEntryPermissionsByWorkbook} from '../../new/workbook/utils';
+
+import {GetRelatedEntriesResult, RelationDirection, getRelatedEntries} from './get-related-entries';
+
+export type GetEntryRelationsArgs = {
+    entryId: string;
+    direction?: RelationDirection;
+    includePermissionsInfo?: boolean;
+    scope?: EntryScope;
+    page?: number;
+    pageSize?: number;
+};
+
+export type RelationItem = EntryWithPermissions<GetRelatedEntriesResult>;
+
+export type GetEntryRelationsResult = {
+    relations: RelationItem[];
+    nextPageToken?: string;
+};
+
+export async function getEntryRelations(
+    {ctx, trx}: ServiceArgs,
+    args: GetEntryRelationsArgs,
+): Promise<GetEntryRelationsResult> {
+    const {tenantId, isPrivateRoute} = ctx.get('info');
+
+    const {
+        entryId,
+        scope,
+        page,
+        pageSize,
+        direction = RelationDirection.Parent,
+        includePermissionsInfo = false,
+    } = args;
+
+    ctx.log('GET_ENTRY_RELATIONS_REQUEST', {
+        entryId: Utils.encodeId(entryId),
+        direction,
+        scope,
+        page,
+        pageSize,
+        includePermissionsInfo,
+    });
+
+    const entry = await Entry.query(getReplica(trx))
+        .where({
+            [EntryColumn.EntryId]: entryId,
+            [EntryColumn.IsDeleted]: false,
+            ...(isPrivateRoute ? {} : {[EntryColumn.TenantId]: tenantId}),
+        })
+        .first()
+        .timeout(Entry.DEFAULT_QUERY_TIMEOUT);
+
+    if (!entry) {
+        throw new NotExistEntryError();
+    }
+
+    const relatedEntries = await getRelatedEntries(
+        {ctx, trx: getReplica(trx)},
+        {
+            entryIds: [entryId],
+            direction,
+            scope,
+            page,
+            pageSize,
+        },
+    );
+
+    const isPagination = typeof page !== 'undefined' && typeof pageSize !== 'undefined';
+
+    let nextPageToken;
+
+    if (isPagination) {
+        nextPageToken = Utils.getOptimisticNextPageToken({
+            page: page,
+            pageSize: pageSize,
+            curPage: relatedEntries,
+        });
+    }
+
+    let relations: RelationItem[] = relatedEntries.filter(
+        (item) => item.tenantId === entry.tenantId,
+    );
+
+    if (entry.workbookId) {
+        const workbook = await getWorkbook(
+            {
+                ctx,
+                trx: getReplica(trx),
+            },
+            {workbookId: entry.workbookId, includePermissionsInfo},
+        );
+
+        let workbookRelations: RelationItem[] = relations
+            .filter((item) => item.workbookId === entry.workbookId)
+            .map((item) => ({...item, isLocked: false}));
+
+        if (includePermissionsInfo) {
+            workbookRelations = workbookRelations.map((item) => {
+                return {
+                    ...item,
+                    permissions: getEntryPermissionsByWorkbook({
+                        workbook,
+                        scope: item.scope,
+                    }),
+                };
+            });
+        }
+
+        const sharedEntriesRelations = await checkCollectionEntriesByPermission(
+            {ctx},
+            {
+                entries: relations.filter((item) => item.collectionId),
+                includePermissionsInfo,
+            },
+        );
+
+        relations = [...workbookRelations, ...sharedEntriesRelations];
+    } else if (entry.collectionId) {
+        await checkCollectionEntryPermission(
+            {ctx},
+            {entry, permission: CollectionEntryPermissions.Read},
+        );
+
+        const workbookRelations = await checkWorkbookEntriesByPermission(
+            {ctx},
+            {
+                entries: relations.filter((item) => item.workbookId),
+                includePermissionsInfo,
+                permission: UsPermissions.Execute,
+            },
+        );
+
+        const sharedEntriesRelations = await checkCollectionEntriesByPermission(
+            {ctx},
+            {
+                entries: relations.filter((item) => item.collectionId),
+                includePermissionsInfo,
+            },
+        );
+        relations = [...workbookRelations, ...sharedEntriesRelations];
+    } else {
+        relations = await checkFolderEntriesByPermission(
+            {ctx},
+            {entries: relations, includePermissionsInfo},
+        );
+    }
+
+    ctx.log('GET_ENTRY_RELATIONS_SUCCESS', {count: relations.length});
+
+    return {
+        relations,
+        nextPageToken,
+    };
+}

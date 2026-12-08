@@ -1,0 +1,18 @@
+{
+  "apply_button_text": "Aplicar",
+  "empty_string": "Cadena vacía",
+  "error_details_button_text": "Detalles",
+  "item_except": "Excepto",
+  "item_only": "Solo",
+  "items_add_new": "Añadir nueva entrada",
+  "items_fetch_error": "Algo ha salido mal",
+  "items_not_found": "No hay coincidencias para la cadena de búsqueda «{{inputValue}}»",
+  "items_prompt": "Introduce una cadena de búsqueda...",
+  "items_show_more": "Mostrar más",
+  "null": "null",
+  "refresh_button_text": "Reintentar",
+  "search_clear": "Borrar",
+  "search_placeholder": "Buscar",
+  "search_select_all": "Seleccionar todo",
+  "selected_popup_title": "Seleccionados"
+}

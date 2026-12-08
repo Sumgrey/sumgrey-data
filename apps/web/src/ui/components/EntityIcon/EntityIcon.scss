@@ -1,0 +1,99 @@
+$entityIconClassName: '.entity-icon';
+
+#{$entityIconClassName} {
+    &__container {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+
+        &_size_s {
+            height: 24px;
+            width: 24px;
+
+            #{$entityIconClassName}__color-box {
+                height: 18px;
+                width: 18px;
+            }
+        }
+
+        &_size_m {
+            width: 28px;
+            height: 28px;
+
+            #{$entityIconClassName}__color-box {
+                height: 20px;
+                width: 20px;
+            }
+        }
+
+        &_size_l {
+            width: 32px;
+            height: 32px;
+
+            #{$entityIconClassName}__color-box {
+                height: 22px;
+                width: 22px;
+            }
+        }
+
+        &_size_xl {
+            width: 36px;
+            height: 36px;
+
+            #{$entityIconClassName}__color-box {
+                height: 28px;
+                width: 28px;
+                border-radius: 6px;
+            }
+        }
+
+        &_view_round {
+            #{$entityIconClassName}__color-box {
+                height: 100%;
+                width: 100%;
+                border-radius: 50%;
+            }
+        }
+    }
+
+    &__color-box {
+        display: flex;
+        align-items: center;
+        border-radius: 4px;
+        justify-content: center;
+        color: var(--g-color-text-light-primary);
+
+        &_type_dataset {
+            background-color: var(--dl-color-entity-dataset);
+        }
+
+        &_type_chart-wizard {
+            background-color: var(--dl-color-entity-chart-wizard);
+        }
+
+        &_type_chart-ql {
+            background-color: var(--dl-color-entity-chart-ql);
+        }
+
+        &_type_editor {
+            background-color: var(--dl-color-entity-chart-editor);
+        }
+
+        &_type_dashboard {
+            background-color: var(--dl-color-entity-dashboard);
+        }
+
+        &_type_connection {
+            background-color: var(--dl-color-entity-connection);
+        }
+
+        &_type_report {
+            background-color: var(--dl-color-entity-report);
+        }
+
+        &_type_broken {
+            background-color: var(--g-color-base-misc-heavy);
+        }
+    }
+}

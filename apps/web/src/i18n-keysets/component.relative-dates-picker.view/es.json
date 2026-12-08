@@ -1,0 +1,104 @@
+{
+  "label_absolute-date": "Fecha exacta",
+  "label_end-control-title": "Fin",
+  "label_include-current-day": "Incluido el día actual",
+  "label_invalid-date": "Fecha no válida",
+  "label_invalid-range": "La fecha de fin es anterior a la de inicio",
+  "label_preset": "Preajuste",
+  "label_preset-last_-0_days": "Hoy",
+  "label_preset-last_-0_days-range": "Hoy",
+  "label_preset-last_-13_days": "Hace 14 días",
+  "label_preset-last_-13_days-range": "Últimos 14 días",
+  "label_preset-last_-179_days": "Hace 180 días",
+  "label_preset-last_-179_days-range": "Últimos 180 días",
+  "label_preset-last_-1_days": "Ayer",
+  "label_preset-last_-1_days-range": "Ayer",
+  "label_preset-last_-27_days": "Hace 28 días",
+  "label_preset-last_-27_days-range": "Últimos 28 días",
+  "label_preset-last_-2_days": "Hace 3 días",
+  "label_preset-last_-2_days-range": "Últimos 3 días",
+  "label_preset-last_-364_days": "Hace 365 días",
+  "label_preset-last_-364_days-range": "Últimos 365 días",
+  "label_preset-last_-6_days": "Hace 7 días",
+  "label_preset-last_-6_days-range": "Últimos 7 días",
+  "label_preset-last_-89_days": "Hace 90 días",
+  "label_preset-last_-89_days-range": "Últimos 90 días",
+  "label_relative-date": "Desplazamiento respecto a la fecha actual",
+  "label_scale-M": [
+    "Mes",
+    "Meses",
+    "Meses",
+    "Meses",
+    "",
+    ""
+  ],
+  "label_scale-Q": [
+    "Trimestre",
+    "Trimestres",
+    "Trimestres",
+    "Trimestres",
+    "",
+    ""
+  ],
+  "label_scale-d": [
+    "Día",
+    "Días",
+    "Días",
+    "Días",
+    "",
+    ""
+  ],
+  "label_scale-h": [
+    "Hora",
+    "Horas",
+    "Horas",
+    "Horas",
+    "",
+    ""
+  ],
+  "label_scale-m": [
+    "Minuto",
+    "Minutos",
+    "Minutos",
+    "Minutos",
+    "",
+    ""
+  ],
+  "label_scale-ms": [
+    "Milisegundo",
+    "Milisegundos",
+    "Milisegundos",
+    "Milisegundos",
+    "",
+    ""
+  ],
+  "label_scale-s": [
+    "Segundo",
+    "Segundos",
+    "Segundos",
+    "Segundos",
+    "",
+    ""
+  ],
+  "label_scale-w": [
+    "Semana",
+    "Semanas",
+    "Semanas",
+    "Semanas",
+    "",
+    ""
+  ],
+  "label_scale-y": [
+    "Año",
+    "Años",
+    "Años",
+    "Años",
+    "",
+    ""
+  ],
+  "label_sign+": "Más",
+  "label_sign-": "Menos",
+  "label_single-control-title": "Valor",
+  "label_start-control-title": "Inicio",
+  "label_tooltip-utc": "La fecha se especifica en UTC"
+}

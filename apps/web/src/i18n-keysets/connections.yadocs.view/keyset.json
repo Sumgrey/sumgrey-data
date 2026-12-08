@@ -1,0 +1,120 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "button_add": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_apply": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_auth": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_auth-dialog": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_cancel": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_logout": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_update": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_403-not-authotized-description": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_access-type": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_add-file": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_add-input-private-help": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_add-input-private-note": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_add-input-public-help": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_add-input-public-note": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_alert-authorized": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_alert-not-authorized": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_auto-update": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_auto-update-help": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_form-tile": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_logout": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_logout-dialog-description": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_logout-dialog-title": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_private-path": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_public-path": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_radio-value-private": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_radio-value-public": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_workspace-placeholder": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

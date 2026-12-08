@@ -1,0 +1,88 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "alert-message-info": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "alert-message-warning": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "alert-title-info": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "alert-title-warning": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "apply-text": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "cancel-text": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "dialog-error": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "dialog-title": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label-current-entry": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label-shared-connection": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label-shared-dataset": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "refresh-btn": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "related-entities-list-empty": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "relation-chart": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "relation-dash": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "relation-dataset": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "relations": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "retry-btn": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "title-dialog-delete": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

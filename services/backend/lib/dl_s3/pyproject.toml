@@ -1,0 +1,47 @@
+[tool.poetry]
+authors = ["Sumgrey"]
+description = ""
+license = "Apache 2.0"
+name = "dl-s3"
+packages = [{include = "dl_s3"}]
+readme = "README.md"
+version = "0.0.1"
+
+[tool.poetry.dependencies]
+aiobotocore = "*"
+aiohttp = "*"
+attrs = "*"
+boto3 = "*"
+botocore = "*"
+dl-constants = {path = "../dl_constants"}
+dl-settings = {path = "../dl_settings"}
+pydantic = "*"
+python = ">=3.12, <3.13"
+typing_extensions = "*"
+ujson = "*"
+
+[tool.mypy]
+check_untyped_defs = true
+disallow_untyped_defs = true
+strict_optional = true
+warn_redundant_casts = true
+warn_unused_configs = true
+warn_unused_ignores = true
+
+[[tool.mypy.overrides]]
+ignore_missing_imports = true
+module = ["mypy_boto3_s3.*", "types_aiobotocore_s3.*"]
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+minversion = "6.0"
+testpaths = []
+
+[build-system]
+build-backend = "poetry.core.masonry.api"
+requires = [
+  "poetry-core",
+]
+
+[datalens_ci]
+skip_test = true # no tests in package

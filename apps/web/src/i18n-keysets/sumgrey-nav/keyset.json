@@ -1,0 +1,228 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "button_close": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_create": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_expand": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_load-more": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_retry": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "column_author": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "column_collection": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "column_created": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "column_name": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "column_type": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "column_workbook": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "create_connection": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "create_connection-database": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "create_dashboard": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "create_dataset": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "create_open-data": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "create_ql-chart": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "create_report": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "create_upload": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "create_wizard-chart": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "create_workbook": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "filter_all": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "kind_chart": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "kind_connection": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "kind_dashboard": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "kind_dataset": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "kind_report": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "kind_workbook": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_empty": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_empty-search": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_error": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_favorites-empty": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_favorites-hint": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_sort-name": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_sort-newest": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_sort-oldest": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "menu_copy-link": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "menu_open-new-tab": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "menu_open-workbook": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "placeholder_search": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_charts": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_connections": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_dashboards": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_datasets": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_favorites": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_home": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_reports": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_workbooks": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "switch_all": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "switch_mine": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "toast_favorite-error": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "toast_link-copied": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "tooltip_add-favorite": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "tooltip_remove-favorite": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

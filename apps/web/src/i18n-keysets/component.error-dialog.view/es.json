@@ -1,0 +1,18 @@
+{
+  "button_close": "Cerrar",
+  "button_copy": "Copiar",
+  "button_report": "Informar de un problema",
+  "button_retry": "Reintentar",
+  "label_db-request": "Consulta enviada:",
+  "label_db-response": "Respuesta de la base de datos:",
+  "label_error": "Error",
+  "label_export-id": "ID de exportación:",
+  "label_full-backend-response": "Información de depuración:",
+  "label_import-id": "ID de importación:",
+  "label_request-id": "ID de solicitud:",
+  "label_trace-id": "ID de traza:",
+  "tab_db-request": "Consulta enviada",
+  "tab_db-response": "Respuesta de la base de datos",
+  "tab_debug": "Información de depuración",
+  "tab_doc": "Documentación"
+}

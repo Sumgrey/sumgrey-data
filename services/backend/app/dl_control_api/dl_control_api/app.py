@@ -1,0 +1,69 @@
+from __future__ import annotations
+
+import flask
+
+from dl_api_commons.sentry_config import (
+    SentryConfig,
+    hook_configure_configure_sentry_for_flask,
+)
+from dl_api_lib.app_settings import (
+    ControlApiAppSettingsOS,
+    ControlApiAppTestingsSettings,
+    DeprecatedControlApiAppSettingsOS,
+)
+from dl_api_lib.loader import load_api_lib_with_settings
+from dl_configs.env_var_definitions import (
+    jaeger_service_name_env_aware,
+    use_jaeger_tracer,
+)
+from dl_configs.settings_loaders.loader_env import load_settings_from_env_with_fallback
+from dl_control_api import app_version
+from dl_control_api.app_factory import StandaloneControlApiAppFactory
+from dl_core.connectors.settings.base import ConnectorSettings
+from dl_core.connectors.settings.registry import CONNECTORS_SETTINGS_ROOT_FALLBACK_ENV_KEYS
+from dl_core.logging_config import hook_configure_logging
+
+
+def create_app(
+    app_settings: ControlApiAppSettingsOS,
+    connectors_settings: dict[str, ConnectorSettings],
+    testing_app_settings: ControlApiAppTestingsSettings | None = None,
+    close_loop_after_request: bool = True,
+) -> flask.Flask:
+    mng_app_factory = StandaloneControlApiAppFactory(settings=app_settings)
+    return mng_app_factory.create_app(
+        connectors_settings=connectors_settings,
+        testing_app_settings=testing_app_settings,
+        close_loop_after_request=close_loop_after_request,
+    )
+
+
+def create_uwsgi_app() -> flask.Flask:
+    load_api_lib_with_settings()
+    deprecated_settings = load_settings_from_env_with_fallback(DeprecatedControlApiAppSettingsOS)
+    settings = ControlApiAppSettingsOS(
+        fallback=deprecated_settings,
+        extra_fallback_env_keys=CONNECTORS_SETTINGS_ROOT_FALLBACK_ENV_KEYS,
+    )
+    connectors_settings = settings.CONNECTORS
+    uwsgi_app = create_app(settings, connectors_settings)
+
+    actual_sentry_dsn: str | None = settings.SENTRY_DSN if settings.SENTRY_ENABLED else None
+
+    hook_configure_logging(
+        uwsgi_app,
+        app_name="dl_api_app",
+        app_prefix="a",
+        use_jaeger_tracer=use_jaeger_tracer(),
+        jaeger_service_name=jaeger_service_name_env_aware("dl-api-app"),
+    )
+    if actual_sentry_dsn is not None:
+        hook_configure_configure_sentry_for_flask(
+            uwsgi_app,
+            SentryConfig(dsn=actual_sentry_dsn, release=app_version),
+        )
+
+    return uwsgi_app
+
+
+app = create_uwsgi_app()

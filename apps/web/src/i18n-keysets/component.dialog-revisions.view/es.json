@@ -1,0 +1,22 @@
+{
+  "button_actions": "Acciones",
+  "button_show-revisions-diff": "Ver diferencias entre versiones",
+  "label_current-changes": "Cambios actuales",
+  "label_no-changes": "Aún no hay cambios",
+  "label_progress-open": "Abriendo",
+  "label_progress-publishing": "Publicando",
+  "label_status-current": "Actual",
+  "label_status-draft": "Borrador",
+  "label_status-published": "Vigente",
+  "label_status-tooltip-current": "Actual",
+  "label_status-tooltip-disable": "No disponible para visualización",
+  "label_status-tooltip-draft": "Borrador",
+  "label_status-tooltip-not-actual": "No vigente",
+  "label_status-tooltip-published": "Vigente",
+  "label_tooltip-published": "Publicado",
+  "section_title": "Historial de cambios",
+  "toast_get-revisions-failed": "No se ha podido cargar el historial de cambios",
+  "toast_warning-has-no-saved-changes": "Se perderán los cambios sin guardar.",
+  "value_open-revision": "Abrir",
+  "value_publish-revision": "Hacer vigente"
+}

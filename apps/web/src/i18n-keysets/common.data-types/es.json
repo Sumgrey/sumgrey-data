@@ -1,0 +1,14 @@
+{
+  "label_array_float": "Matriz de números fraccionarios",
+  "label_array_int": "Matriz de enteros",
+  "label_array_str": "Matriz de cadenas",
+  "label_date": "Fecha",
+  "label_float": "Número fraccionario",
+  "label_genericdatetime": "Fecha y hora",
+  "label_geopoint": "Geopunto",
+  "label_geopolygon": "Geopolígono",
+  "label_integer": "Entero",
+  "label_markup": "Marcado",
+  "label_string": "Cadena",
+  "label_unsupported": "Tipo no admitido"
+}

@@ -1,0 +1,9 @@
+{
+  "button_apply": "Aplicar",
+  "button_cancel": "Cancelar",
+  "error_invalid-typed-query-response": "El selector no admite respuestas de la base de datos con 2 o más columnas.",
+  "title_database-response": "Respuesta de la base de datos",
+  "title_edit-query": "Editar consulta",
+  "title_invalid-sql-query": "Consulta SQL no válida a la base de datos",
+  "title_sent-query": "Consulta enviada"
+}

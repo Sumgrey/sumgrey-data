@@ -1,0 +1,99 @@
+[tool.poetry]
+authors = ["Sumgrey"]
+description = ""
+license = "Apache 2.0"
+name = "dl-connector-trino"
+packages = [{include = "dl_connector_trino"}]
+readme = "README.md"
+version = "0.0.1"
+
+[tool.poetry.dependencies]
+attrs = "*"
+dl-api-commons = {path = "../dl_api_commons"}
+dl-api-connector = {path = "../dl_api_connector"}
+dl-configs = {path = "../dl_configs"}
+dl-constants = {path = "../dl_constants"}
+dl-core = {path = "../dl_core"}
+dl-db-testing = {path = "../dl_db_testing"}
+dl-dynamic-enum = {path = "../dl_dynamic_enum"}
+dl-formula = {path = "../dl_formula"}
+dl-formula-ref = {path = "../dl_formula_ref"}
+dl-i18n = {path = "../dl_i18n"}
+dl-model-tools = {path = "../dl_model_tools"}
+dl-query-processing = {path = "../dl_query_processing"}
+dl-type-transformer = {path = "../dl_type_transformer"}
+frozendict = "*"
+marshmallow = "*"
+python = ">=3.12, <3.13"
+requests = "*"
+sqlalchemy = "*"
+trino = {extras = ["sqlalchemy"], version = "*"}
+
+[tool.poetry.group.tests.dependencies]
+aiohttp = "*"
+dl-api-client = {path = "../dl_api_client"}
+dl-api-lib-testing = {path = "../dl_api_lib_testing"}
+dl-core-testing = {path = "../dl_core_testing"}
+dl-formula-testing = {path = "../dl_formula_testing"}
+dl-testing = {path = "../dl_testing"}
+dl-utils = {path = "../dl_utils"}
+pytest = "*"
+pytz = "*"
+
+[tool.poetry.plugins]
+
+[tool.poetry.plugins."dl_api_lib.connectors"]
+trino = "dl_connector_trino.api.connector:TrinoApiConnector"
+
+[tool.poetry.plugins."dl_core.connectors"]
+trino = "dl_connector_trino.core.connector:TrinoCoreConnector"
+
+[tool.poetry.plugins."dl_db_testing.connectors"]
+trino = "dl_connector_trino.db_testing.connector:TrinoDbTestingConnector"
+
+[tool.poetry.plugins."dl_formula.connectors"]
+trino = "dl_connector_trino.formula.connector:TrinoFormulaConnector"
+
+[tool.poetry.plugins."dl_formula_ref.plugins"]
+trino = "dl_connector_trino.formula_ref.plugin:TrinoFormulaRefPlugin"
+
+[tool.mypy]
+check_untyped_defs = true
+disallow_untyped_defs = true
+exclude = ["dl_connector_trino_tests"]
+strict_optional = true
+warn_redundant_casts = true
+warn_unused_configs = true
+warn_unused_ignores = true
+
+[[tool.mypy.overrides]]
+ignore_missing_imports = true
+module = "trino.*"
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+minversion = "6.0"
+testpaths = ["dl_connector_trino_tests/db", "dl_connector_trino_tests/unit"]
+
+[build-system]
+build-backend = "poetry.core.masonry.api"
+requires = ["poetry-core"]
+
+[datalens.i18n.domains]
+dl_connector_trino = [
+  {path = "dl_connector_trino/api"},
+  {path = "dl_connector_trino/core"},
+]
+dl_formula_ref_dl_connector_trino = [
+  {path = "dl_connector_trino/formula_ref"},
+]
+
+[datalens.pytest.db]
+labels = ["fat"]
+root_dir = "dl_connector_trino_tests/"
+target_path = "db"
+
+[datalens.pytest.unit]
+root_dir = "dl_connector_trino_tests/"
+skip_compose = "true"
+target_path = "unit"

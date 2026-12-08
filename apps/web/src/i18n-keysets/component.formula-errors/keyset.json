@@ -1,0 +1,228 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "label_bfb-unknown-field": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_clause-grouping": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_clause-lod": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_clause-not-supported": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_clause-not-supported-window": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_double-aggregation": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_empty-formula": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_field-recursion": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_filter-unknown-field": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_function-not-implemented": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_inconsistent-aggregation": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_inconsistent-select-aggregation": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_invalid-arg-count": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_invalid-arg-types-details": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_invalid-arg-types-function": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_invalid-arg-types-none": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_invalid-arg-types-operator": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_invalid-arg-types-other-databases": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_invalid-arg-types-window-function": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_invalid-arg-types-window-operator": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_invalid-date": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_invalid-datetime": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_invalid-direction": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_invalid-interval-type": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_invalid-literal": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_invalid-lod-dimension": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_join-over-aggregation": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_native-type-not-supported": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_nested-window": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_no-data-source": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_no-data-sources": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_null-comparison": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_parameter-invalid-constraint": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_parameter-invalid-type": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_parameter-no-value": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_parameter-unsupported-type": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_quantile-greater-than-zero": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_quantile-less-than-one": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_recursion-depth": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_relation-without-condition": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_type-conflict": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_type-inference-unknown-field": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_type-not-supported": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_unexpected-end": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_unexpected-token": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_unknown-column-type": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_unknown-field": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_unknown-function-one": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_unknown-function-other": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_unknown-source-column": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_unknown-time-unit": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_unknown-window-dimension": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_window-bfb-unselected": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_window-without-aggregation": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

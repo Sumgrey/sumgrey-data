@@ -1,0 +1,60 @@
+from __future__ import annotations
+
+import abc
+
+import attr
+
+from dl_cache_engine.primitives import CacheTTLConfig
+from dl_compeng_pg.compeng_pg_base.exec_adapter_base import PostgreSQLExecAdapterAsync
+from dl_compeng_pg.compeng_pg_base.pool_base import BasePgPoolWrapper
+from dl_constants import UserDataType
+from dl_core.data_processing.cache.utils import (
+    CompengOptionsBuilder,
+    DatasetOptionsBuilder,
+)
+from dl_core.data_processing.processing.context import OpExecutionContext
+from dl_core.data_processing.processing.db_base.exec_adapter_base import ProcessorDbExecAdapterBase
+from dl_core.data_processing.processing.db_base.processor_base import ExecutorBasedOperationProcessor
+
+
+@attr.s
+class PostgreSQLOperationProcessor[POOL_TV: BasePgPoolWrapper, CONN_TV](
+    ExecutorBasedOperationProcessor, metaclass=abc.ABCMeta
+):
+    _pg_pool: POOL_TV = attr.ib()
+    _task_timeout: int | None = attr.ib(default=None)
+    _pg_conn: CONN_TV | None = attr.ib(init=False, default=None)
+    _default_cache_ttl_config: CacheTTLConfig = attr.ib(factory=CacheTTLConfig)
+
+    def _make_cache_options_builder(self) -> DatasetOptionsBuilder:
+        assert self._default_cache_ttl_config is not None
+        return CompengOptionsBuilder(default_ttl_config=self._default_cache_ttl_config)
+
+    def _make_db_ex_adapter(self) -> ProcessorDbExecAdapterBase | None:
+        # The adapter has to be initialized asynchronously, so don't create it here yet
+        return None
+
+    @property
+    def db_ex_adapter(self) -> PostgreSQLExecAdapterAsync:
+        assert self._db_ex_adapter is not None
+        # Add the sub-type condition because it needs to support DDL actions
+        assert isinstance(self._db_ex_adapter, PostgreSQLExecAdapterAsync)
+        return self._db_ex_adapter
+
+    @abc.abstractmethod
+    async def start(self) -> None:
+        """Prepare for work."""
+
+    @abc.abstractmethod
+    async def end(self) -> None:
+        """Cleanup."""
+
+    async def ping(self) -> int | None:
+        ctx = OpExecutionContext(processing_id="", streams=[], operations=[])
+        result = await self.db_ex_adapter.scalar(
+            "select 1",
+            user_type=UserDataType.integer,
+            ctx=ctx,
+        )
+        assert result is None or isinstance(result, int)
+        return result

@@ -1,0 +1,19 @@
+{
+  "button_setup-ai": "Configurar Grey",
+  "chip_dashboard": "Crear un dashboard",
+  "chip_history": "Historial de chats",
+  "chip_insights": "Buscar insights",
+  "chip_open-data": "Importar datos abiertos",
+  "label_ai-off": "Grey aún no está disponible. Pide a un administrador que lo configure.",
+  "label_ai-off-admin": "Grey, el asistente de IA, aún no está configurado. Elige un proveedor y añade su clave de API para empezar.",
+  "label_recent-empty": "Aún no hay nada. Crea tu primer elemento o abre un libro de trabajo.",
+  "placeholder_ask": "Pregunta a Grey por tus datos o dile qué quieres crear…",
+  "prompt_dashboard": "Crea un dashboard con los indicadores clave de ",
+  "prompt_insights": "Busca tendencias y valores atípicos interesantes en ",
+  "prompt_open-data": "Importa datos abiertos sobre ",
+  "title_greeting": "¿Por dónde empezamos hoy, {{name}}?",
+  "title_greeting-anonymous": "¿Por dónde empezamos hoy?",
+  "title_latest": "Lo último",
+  "title_page": "Inicio",
+  "title_recent": "Recientes"
+}

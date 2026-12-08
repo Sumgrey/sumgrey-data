@@ -1,0 +1,15 @@
+{
+  "button_back-to-users": "All users",
+  "group_account": "Your account",
+  "group_service": "Service",
+  "item_ai": "AI",
+  "item_appearance": "Appearance",
+  "item_integrations": "Integrations",
+  "item_language": "Language",
+  "item_palettes": "Color palettes",
+  "item_profile": "Profile",
+  "item_users": "Users",
+  "label_appearance-description": "How Sumgrey Data looks on this browser for your account.",
+  "label_language-description": "Language of the interface. The page reloads when you change it.",
+  "label_title": "Settings"
+}

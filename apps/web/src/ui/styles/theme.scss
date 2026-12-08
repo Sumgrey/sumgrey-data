@@ -1,0 +1,200 @@
+@import './variables.scss';
+
+// Sumgrey Data theme: electric lime (#D5FF45) on near-black ink (#141413).
+// Lime is only used as a fill (buttons, selection, accents); text and thin lines
+// that sit on light backgrounds use a darker olive so they stay readable (WCAG AA).
+
+.g-root:not(#{$customThemeRoot}) {
+    --dl-color-export-loading-toast: var(--g-color-private-brand-100-solid);
+    --gn-aside-header-item-icon-color: var(--g-color-text-primary);
+
+    // rounder corners everywhere (buttons, inputs, menus, dialogs inherit these)
+    --g-border-radius-xs: 6px;
+    --g-border-radius-s: 8px;
+    --g-border-radius-m: 10px;
+    --g-border-radius-l: 14px;
+    --g-border-radius-xl: 20px;
+}
+
+.g-root {
+    --gn-aside-header-item-current-background-color: var(--g-color-base-selection);
+
+    // Side menu on a soft grey; the page sits on it as a rounded white sheet.
+    --sg-page-radius: 16px;
+    --gn-aside-header-background-color: var(--sg-aside-bg);
+    --gn-aside-header-divider-vertical-color: transparent;
+    --gn-aside-header-item-expanded-radius: 10px;
+    --gn-aside-header-item-collapsed-radius: 10px;
+
+    &_theme_light,
+    &_theme_light-hc {
+        --sg-aside-bg: #eff2f5;
+    }
+
+    &_theme_dark,
+    &_theme_dark-hc {
+        --sg-aside-bg: #0a0a0a;
+    }
+}
+
+.g-root .gn-aside-header {
+    background-color: var(--sg-aside-bg);
+}
+
+// menu items as pills with some air around them
+.g-root
+    .gn-composite-bar-item:not(.gn-composite-bar-item_compact).gn-composite-bar-item_type_regular {
+    margin: 0 8px;
+    width: calc(100% - 16px);
+}
+
+.g-root .gn-aside-header__content {
+    background-color: var(--g-color-base-background);
+    border-radius: var(--sg-page-radius) 0 0 var(--sg-page-radius);
+
+    // The window scrolls the whole page, so the sheet's corners are drawn by two fixed
+    // masks in the menu colour at the visible top and bottom of its left edge.
+    &::before,
+    &::after {
+        content: '';
+        position: fixed;
+        left: var(--gn-aside-header-size);
+        z-index: 99;
+        width: var(--sg-page-radius);
+        height: var(--sg-page-radius);
+        pointer-events: none;
+    }
+
+    &::before {
+        top: 0;
+        background: radial-gradient(
+            circle at 100% 100%,
+            transparent calc(var(--sg-page-radius) - 0.5px),
+            var(--sg-aside-bg) var(--sg-page-radius)
+        );
+    }
+
+    &::after {
+        bottom: 0;
+        background: radial-gradient(
+            circle at 100% 0,
+            transparent calc(var(--sg-page-radius) - 0.5px),
+            var(--sg-aside-bg) var(--sg-page-radius)
+        );
+    }
+
+    @media print {
+        &::before,
+        &::after {
+            display: none;
+        }
+    }
+}
+
+.g-root .dl-aside-header_hidden .gn-aside-header__content {
+    border-radius: 0;
+
+    &::before,
+    &::after {
+        display: none;
+    }
+}
+
+.g-root_theme_light:not(#{$customThemeRoot}),
+.g-root_theme_light-hc:not(#{$customThemeRoot}) {
+    --g-color-private-brand-50: rgba(182, 240, 31, 0.1);
+    --g-color-private-brand-100: rgba(182, 240, 31, 0.15);
+    --g-color-private-brand-150: rgba(182, 240, 31, 0.2);
+    --g-color-private-brand-200: rgba(182, 240, 31, 0.3);
+    --g-color-private-brand-250: rgba(182, 240, 31, 0.4);
+    --g-color-private-brand-300: rgba(182, 240, 31, 0.5);
+    --g-color-private-brand-350: rgba(182, 240, 31, 0.6);
+    --g-color-private-brand-400: rgba(182, 240, 31, 0.7);
+    --g-color-private-brand-450: rgba(182, 240, 31, 0.8);
+    --g-color-private-brand-500: rgba(182, 240, 31, 0.9);
+    --g-color-private-brand-550-solid: rgb(213, 255, 69);
+    --g-color-private-brand-1000-solid: rgb(58, 75, 10);
+    --g-color-private-brand-950-solid: rgb(75, 95, 17);
+    --g-color-private-brand-900-solid: rgb(93, 115, 23);
+    --g-color-private-brand-850-solid: rgb(110, 135, 30);
+    --g-color-private-brand-800-solid: rgb(127, 155, 36);
+    --g-color-private-brand-750-solid: rgb(144, 175, 43);
+    --g-color-private-brand-700-solid: rgb(161, 195, 49);
+    --g-color-private-brand-650-solid: rgb(179, 215, 56);
+    --g-color-private-brand-600-solid: rgb(196, 235, 62);
+    --g-color-private-brand-500-solid: rgb(217, 255, 86);
+    --g-color-private-brand-450-solid: rgb(221, 255, 103);
+    --g-color-private-brand-400-solid: rgb(224, 255, 120);
+    --g-color-private-brand-350-solid: rgb(228, 255, 137);
+    --g-color-private-brand-300-solid: rgb(232, 255, 154);
+    --g-color-private-brand-250-solid: rgb(236, 255, 170);
+    --g-color-private-brand-200-solid: rgb(240, 255, 187);
+    --g-color-private-brand-150-solid: rgb(244, 255, 204);
+    --g-color-private-brand-100-solid: rgb(247, 255, 221);
+    --g-color-private-brand-50-solid: rgb(251, 255, 238);
+
+    --g-color-base-brand: var(--g-color-private-brand-550-solid);
+    --g-color-base-brand-hover: rgb(198, 255, 51);
+    --g-color-base-selection: rgba(182, 240, 31, 0.28);
+    --g-color-base-selection-hover: rgba(182, 240, 31, 0.4);
+
+    --g-color-line-brand: rgb(90, 127, 0);
+    --g-color-line-focus: rgba(90, 127, 0, 0.6);
+    --g-color-text-brand: rgb(74, 106, 0);
+    --g-color-text-brand-heavy: rgb(63, 92, 0);
+    --g-color-text-brand-contrast: rgb(20, 20, 19);
+
+    --g-color-text-link: rgb(74, 106, 0);
+    --g-color-text-link-hover: rgb(63, 92, 0);
+}
+
+.g-root_theme_dark:not(#{$customThemeRoot}),
+.g-root_theme_dark-hc:not(#{$customThemeRoot}) {
+    --g-color-private-brand-50: rgba(213, 255, 69, 0.1);
+    --g-color-private-brand-100: rgba(213, 255, 69, 0.15);
+    --g-color-private-brand-150: rgba(213, 255, 69, 0.2);
+    --g-color-private-brand-200: rgba(213, 255, 69, 0.3);
+    --g-color-private-brand-250: rgba(213, 255, 69, 0.4);
+    --g-color-private-brand-300: rgba(213, 255, 69, 0.5);
+    --g-color-private-brand-350: rgba(213, 255, 69, 0.6);
+    --g-color-private-brand-400: rgba(213, 255, 69, 0.7);
+    --g-color-private-brand-450: rgba(213, 255, 69, 0.8);
+    --g-color-private-brand-500: rgba(213, 255, 69, 0.9);
+    --g-color-private-brand-550-solid: rgb(213, 255, 69);
+    --g-color-private-brand-1000-solid: rgb(247, 255, 218);
+    --g-color-private-brand-950-solid: rgb(243, 255, 201);
+    --g-color-private-brand-900-solid: rgb(239, 255, 185);
+    --g-color-private-brand-850-solid: rgb(235, 255, 168);
+    --g-color-private-brand-800-solid: rgb(232, 255, 152);
+    --g-color-private-brand-750-solid: rgb(228, 255, 135);
+    --g-color-private-brand-700-solid: rgb(224, 255, 119);
+    --g-color-private-brand-650-solid: rgb(220, 255, 102);
+    --g-color-private-brand-600-solid: rgb(217, 255, 86);
+    --g-color-private-brand-500-solid: rgb(196, 234, 65);
+    --g-color-private-brand-450-solid: rgb(179, 214, 61);
+    --g-color-private-brand-400-solid: rgb(163, 193, 57);
+    --g-color-private-brand-350-solid: rgb(146, 173, 53);
+    --g-color-private-brand-300-solid: rgb(129, 152, 49);
+    --g-color-private-brand-250-solid: rgb(112, 132, 44);
+    --g-color-private-brand-200-solid: rgb(95, 111, 40);
+    --g-color-private-brand-150-solid: rgb(78, 91, 36);
+    --g-color-private-brand-100-solid: rgb(62, 70, 32);
+    --g-color-private-brand-50-solid: rgb(45, 50, 28);
+
+    --g-color-base-brand: var(--g-color-private-brand-550-solid);
+    --g-color-base-brand-hover: rgb(198, 255, 51);
+    --g-color-base-selection: rgba(213, 255, 69, 0.18);
+    --g-color-base-selection-hover: rgba(213, 255, 69, 0.28);
+
+    --g-color-line-brand: var(--g-color-private-brand-550-solid);
+    --g-color-line-focus: rgba(213, 255, 69, 0.6);
+    --g-color-text-brand: var(--g-color-private-brand-550-solid);
+    --g-color-text-brand-heavy: rgb(226, 255, 128);
+    --g-color-text-brand-contrast: rgb(20, 20, 19);
+
+    --g-color-text-link: var(--g-color-private-brand-550-solid);
+    --g-color-text-link-hover: rgb(226, 255, 128);
+
+    // Header logo disc: a step lighter than the dark background so the symbol keeps its shape.
+    --sg-logo-bg: #2e2e2b;
+}

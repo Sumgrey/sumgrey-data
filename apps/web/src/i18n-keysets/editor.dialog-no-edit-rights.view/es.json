@@ -1,0 +1,6 @@
+{
+  "button_access-rights": "Solicitar permisos",
+  "button_save-as": "Guardar como copia",
+  "label_no-rights-text": "Este gráfico es de solo lectura. Solicita permisos de escritura o guarda los cambios como un gráfico nuevo",
+  "section_no-rights-title": "Sin permisos de escritura"
+}

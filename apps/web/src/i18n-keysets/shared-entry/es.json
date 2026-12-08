@@ -1,0 +1,11 @@
+{
+  "add-entry-workbook-toast-message": "Nombre: {{name}}",
+  "add-entry-workbook-toast-title-connection": "Conexión vinculada al libro de trabajo",
+  "add-entry-workbook-toast-title-dataset": "Dataset vinculado al libro de trabajo",
+  "label-shared-connection": "Conexión",
+  "label-shared-dataset": "Dataset",
+  "shared-entry-bindings-dropdown-menu-title": "Gestionar vinculaciones",
+  "title-select-shared-entry-dialog-connection": "Seleccionar conexión",
+  "title-select-shared-entry-dialog-dataset": "Seleccionar dataset",
+  "workbook-shared-entry-original-link": "Abrir original"
+}

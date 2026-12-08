@@ -1,0 +1,24 @@
+{
+  "action_cancel": "Cancelar",
+  "action_copy": "Copiar",
+  "action_show-all": "Mostrar todo",
+  "label_charts": "Gráficos",
+  "label_connections": "Conexiones",
+  "label_copy-warning": "El objeto y todos los objetos relacionados se copiarán en el libro de trabajo.",
+  "label_current-entry": "Objeto seleccionado",
+  "label_dashboards": "Dashboards",
+  "label_datasets": "Datasets",
+  "label_file-connection-warning": "Por ahora no se admite copiar conexiones de archivos.",
+  "label_linked-objects": "Objetos vinculados",
+  "label_no-linked-objects": "Vacío",
+  "label_objects": [
+    "{{count}} objeto",
+    "{{count}} objetos",
+    "{{count}} objetos",
+    "0 objetos",
+    "",
+    ""
+  ],
+  "label_unknown-error": "Se ha producido un error durante la copia. Inténtalo de nuevo más tarde.",
+  "title": "Copiar objetos en libros de trabajo"
+}

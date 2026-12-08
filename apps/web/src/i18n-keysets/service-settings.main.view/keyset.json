@@ -1,0 +1,36 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "label_header": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_ai": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_appearance": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_color-palettes": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_general": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_users": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

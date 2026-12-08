@@ -1,0 +1,9 @@
+{
+  "button_apply": "Hecho",
+  "button_cancel": "Cancelar",
+  "label_default-name": "Nueva carpeta",
+  "label_folder-already-exists": "Ya existe una carpeta con este nombre, prueba con otro",
+  "label_placeholder": "Nombre de la carpeta",
+  "section_caption": "Crear carpeta",
+  "toast_create-folder-failed": "No se ha podido crear la carpeta"
+}

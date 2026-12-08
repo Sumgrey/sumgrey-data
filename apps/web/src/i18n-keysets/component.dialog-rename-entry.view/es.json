@@ -1,0 +1,8 @@
+{
+  "button_apply": "Hecho",
+  "button_cancel": "Cancelar",
+  "label_entry-name-already-exists": "Ese nombre ya está en uso, prueba con otro",
+  "label_placeholder": "Nuevo nombre",
+  "section_caption": "Cambiar nombre",
+  "toast_rename-failed": "No se ha podido cambiar el nombre"
+}

@@ -1,0 +1,11 @@
+{
+  "button_add": "Añadir",
+  "button_cancel": "Cancelar",
+  "button_save": "Guardar",
+  "label_alt-text": "Texto alternativo",
+  "label_alt-text-description": "El texto alternativo se muestra en la página si la imagen no se puede cargar por algún motivo, por ejemplo, errores de red, bloqueo de contenido o enlaces rotos.",
+  "label_aspect-ratio": "Mantener la relación de aspecto",
+  "label_link": "Enlace",
+  "label_required-field": "Este campo no puede estar vacío",
+  "label_title": "Imagen"
+}

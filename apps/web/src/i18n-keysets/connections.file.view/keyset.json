@@ -1,0 +1,132 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "button_add-file": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_add-file-hint": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_retry-download": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_action-delete": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_action-rename": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_action-replace": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_columns-header": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_delimiter": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_delimiter-comma": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_delimiter-semicolon": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_delimiter-tab": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_downloaded-files": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_encoding": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_encoding-utf-8": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_encoding-utf-8-sig": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_encoding-windows-1251": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_file-download-failure": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_file-promo": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_file-size-error": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_filter-by-column": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_header-disabled": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_header-enabled": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_list-item-downloading": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_list-item-no-data": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_new-files": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_no-preview-data": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_settings-update-failure": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_source-download-failure": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_source-name": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_source-replacing": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

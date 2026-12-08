@@ -1,0 +1,18 @@
+{
+  "field_format": "Formato",
+  "field_postfix": "Posfijo",
+  "field_precision": "Precisión",
+  "field_prefix": "Prefijo",
+  "field_rank-delimiter": "Mostrar separador de millares",
+  "field_units": "Unidades",
+  "value_format-number": "Número",
+  "value_format-percent": "Porcentaje",
+  "value_rank-delimiter-hide": "Ocultar",
+  "value_rank-delimiter-show": "Mostrar",
+  "value_unit-auto": "Auto",
+  "value_unit-b": "Miles de millones, B",
+  "value_unit-k": "Miles, K",
+  "value_unit-m": "Millones, M",
+  "value_unit-null": "Null",
+  "value_unit-t": "Billones, T"
+}

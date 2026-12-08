@@ -1,0 +1,112 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "label_operation-all-values": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_operation-contains": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_operation-contains-case": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_operation-date-in": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_operation-endswith": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_operation-endswith-case": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_operation-equals": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_operation-gt": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_operation-gte": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_operation-in": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_operation-is-not-null": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_operation-is-null": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_operation-leneq": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_operation-lengt": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_operation-lengte": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_operation-lenlt": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_operation-lenlte": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_operation-lt": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_operation-lte": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_operation-nequals": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_operation-nin": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_operation-notcontains": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_operation-notcontains-case": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_operation-startswith": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_operation-startswith-case": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

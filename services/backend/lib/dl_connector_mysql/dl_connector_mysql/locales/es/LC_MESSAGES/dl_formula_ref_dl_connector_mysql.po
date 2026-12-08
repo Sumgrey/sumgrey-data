@@ -1,0 +1,15 @@
+# Spanish translation of Sumgrey Data.
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: 2023-09-22 08:16+0000\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "`MySQL` version `5.7`"
+msgstr "`MySQL` versión `5.7`"
+
+msgid "`MySQL` version `8.0.12`"
+msgstr "`MySQL` versión `8.0.12`"

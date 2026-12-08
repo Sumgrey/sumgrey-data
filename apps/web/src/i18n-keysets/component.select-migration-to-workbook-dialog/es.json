@@ -1,0 +1,19 @@
+{
+  "action_cancel": "Cancelar",
+  "action_сhoose": "Elegir",
+  "description_copy": "Copia todos los objetos con sus enlaces. Los objetos originales permanecen en las carpetas.",
+  "description_transfer": "Transfiere todos los objetos vinculados de forma recursiva a un único libro de trabajo común.",
+  "label": "NUEVO",
+  "list_first_item_copy": "Busca enlaces solo para el objeto actual",
+  "list_first_item_transfer": "Búsqueda recursiva de todos los enlaces",
+  "list_first_item_transfer_help_text": "Búsqueda recursiva de enlaces del objeto actual y de todos los objetos vinculados: «hacia abajo» hasta la conexión y «hacia arriba» hasta el dashboard",
+  "list_fourth_item_copy": "Actualmente no disponible para CSV y Google Sheets",
+  "list_fourth_item_transfer": "Disponible para CSV y Google Sheets",
+  "list_second_item_copy": "Los objetos de las carpetas se conservan",
+  "list_second_item_transfer": "Los objetos de las carpetas no se conservarán",
+  "list_third_item_copy": "Los enlaces a objetos no cambian",
+  "list_third_item_transfer": "Los enlaces a objetos apuntan a libros de trabajo",
+  "title": "Elige un método de migración al libro de trabajo",
+  "title_copy": "Copiar",
+  "title_transfer": "Transferir"
+}

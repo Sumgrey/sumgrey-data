@@ -1,0 +1,15 @@
+{
+  "label_button-retry": "Reintentar",
+  "label_current-object": "Objeto actual",
+  "label_entities-count": "Número de objetos relacionados:",
+  "label_no-relatives": "No hay objetos relacionados",
+  "label_request-error": "Error en la solicitud de datos",
+  "label_scope-chart": "Gráficos",
+  "label_scope-connection": "Conexiones",
+  "label_scope-dash": "Dashboards",
+  "label_scope-dataset": "Datasets",
+  "label_scope-other": "Otros",
+  "label_title": "Objetos relacionados",
+  "value_includes": "Contiene objetos",
+  "value_where-contained": "Se usa en los objetos"
+}

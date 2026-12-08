@@ -1,0 +1,10 @@
+{
+  "button_retry": "Reintentar",
+  "label_connector-ch_over_yt": "CHYT con autenticación mediante token OAuth",
+  "label_connector-ch_over_yt_user_auth": "CHYT con autenticación como usuario",
+  "label_connector-file": "Archivos",
+  "label_connector-gsheets": "Google Sheets",
+  "label_connector-gsheets_v2": "Google Sheets",
+  "label_error-500-schema": "No se ha podido cargar el formulario. Recarga la página.",
+  "label_error-500-title": "No se ha podido cargar la lista de conectores"
+}

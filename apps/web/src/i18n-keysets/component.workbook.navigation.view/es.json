@@ -1,0 +1,8 @@
+{
+  "entries-list-title-connection": "Conexiones",
+  "entries-list-title-dataset": "Datasets",
+  "label_no-data": "Sin datos",
+  "label_placeholder-filter-by-name": "Filtrar por nombre",
+  "shared-list-title": "{{entry}} vinculados",
+  "workbook-list-title": "{{entry}} en el libro de trabajo"
+}

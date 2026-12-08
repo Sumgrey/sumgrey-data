@@ -1,0 +1,41 @@
+# Spanish translation of Sumgrey Data.
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: 2023-09-22 08:16+0000\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "label_connector-clickhouse"
+msgstr "ClickHouse"
+
+msgid "field_readonly-mode"
+msgstr "Solo lectura"
+
+msgid "label_experimental-features"
+msgstr "Funciones experimentales"
+
+msgid "value_experimental-features-off"
+msgstr "Desactivado"
+
+msgid "value_experimental-features-on"
+msgstr "Activado"
+
+msgid "label_clickhouse-ssl-ca-verify"
+msgstr "Verificación de la CA de SSL"
+
+msgid "value_ssl-ca-verify-off"
+msgstr "Desactivado"
+
+msgid "value_ssl-ca-verify-on"
+msgstr "Activado"
+
+msgid "field_click-house-port"
+msgstr "Puerto de la interfaz HTTP"
+
+msgid "label_clickhouse-ssl-enabled-tooltip"
+msgstr ""
+"Si la opción está activada, se usa el protocolo HTTPS para comunicarse con "
+"la base de datos; si está desactivada, HTTP"

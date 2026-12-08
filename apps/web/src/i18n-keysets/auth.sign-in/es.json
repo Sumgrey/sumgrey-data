@@ -1,0 +1,9 @@
+{
+  "button_sign-in": "Iniciar sesión",
+  "label_error-incorrect-fields": "Usuario o contraseña incorrectos. Comprueba que todo es correcto e inténtalo de nuevo.",
+  "label_error-required-fields": "Introduce el usuario y la contraseña",
+  "label_login-placeholder": "Usuario",
+  "label_password-placeholder": "Contraseña",
+  "label_sign-up-hint": "¿No tienes una cuenta?",
+  "label_sing-up-link": "Regístrate"
+}

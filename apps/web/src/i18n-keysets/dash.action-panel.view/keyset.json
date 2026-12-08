@@ -1,0 +1,172 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "button_add-favorite": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_back": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_cancel": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_connections": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_continue": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_edit": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_mailing": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_menu": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_ready": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_remove-favorite": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_request-rights": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_save": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_save-as-draft": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_settings": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_tabs": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "dialog_deprecation-apply-label": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "dialog_deprecation-cancel-label": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "dialog_deprecation-confirm-header": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "dialog_deprecation-confirm-text": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "dialog_deprecation-copy-text": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_as_draft": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_dash-info": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_deprecation-warning": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_mailing": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_save_and_publish": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_save_as_new": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_unsaved-changes-title": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_unsaved-changes-warning": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "toast_error": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "toast_failed-add-favorite": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "toast_failed-remove-favorite": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_copy": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_delete": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_fullscreen": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_mailings": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_move": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_rename": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_table-of-content": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_widget-ql": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_widget-wizard": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

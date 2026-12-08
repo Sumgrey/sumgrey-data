@@ -1,0 +1,41 @@
+[tool.poetry]
+authors = ["Sumgrey"]
+description = "BI ClickHouse SQLAlchemy Dialect Customizations"
+license = "Apache 2.0"
+name = "dl-sqlalchemy-clickhouse"
+packages = [{include = "dl_sqlalchemy_clickhouse"}]
+readme = "README.rst"
+version = "0.3"
+
+[tool.poetry.dependencies]
+clickhouse-sqlalchemy = {path = "../clickhouse-sqlalchemy"}
+dl-sqlalchemy-common = {path = "../dl_sqlalchemy_common"}
+python = ">=3.12, <3.13"
+sqlalchemy = "*"
+
+[tool.poetry.group.tests.dependencies]
+pytest = "*"
+
+[tool.poetry.plugins."sqlalchemy.dialects"]
+bi_clickhouse = "dl_sqlalchemy_clickhouse.base:BIClickHouseDialect"
+bi_clickhouse_basic = "dl_sqlalchemy_clickhouse.base:BIClickHouseDialectBasic"
+
+[tool.mypy]
+check_untyped_defs = true
+disallow_untyped_defs = true
+ignore_errors = true # ignore mypy in entire module
+strict_optional = true
+warn_redundant_casts = true
+warn_unused_configs = true
+warn_unused_ignores = true
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+minversion = "6.0"
+testpaths = ["dl_sqlalchemy_clickhouse_tests/unit"]
+
+[build-system]
+build-backend = "poetry.core.masonry.api"
+requires = [
+  "poetry-core",
+]

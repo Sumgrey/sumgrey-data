@@ -1,0 +1,72 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "field_interface-theme": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_interface-theme-contrast": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_language": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_language-en": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_language-es": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_not-found": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_placeholder-search": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_title": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_appearance": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_language": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_theme-contrast-enhanced": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_theme-contrast-normal": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_theme-dark": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_theme-light": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_theme-system": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

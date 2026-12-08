@@ -1,0 +1,56 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "label_color": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_decrease": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_increase": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_line": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_new-layer": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_null-sorting-disabled-info": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_order": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_point": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_segment": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_total": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_total-value": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

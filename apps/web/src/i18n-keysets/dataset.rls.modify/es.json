@@ -1,0 +1,6 @@
+{
+  "button_cancel": "Cancelar",
+  "button_save": "Guardar",
+  "field_placeholder-row-level-security": "Formato de entrada: 'Valor del campo': login1, login2, etc.",
+  "label_row-level-security": "Ajustes de permisos del campo"
+}

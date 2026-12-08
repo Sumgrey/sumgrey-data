@@ -1,0 +1,15 @@
+{
+  "button_apply": "Aplicar",
+  "button_cancel": "Cancelar",
+  "dialog_dash-deprecation-copy-text": "Es posible que el comportamiento de los selectores en los dashboards que creaste anteriormente sea distinto del de los nuevos dashboards. Para mantener la coherencia, quizá quieras actualizar la configuración de tu dashboard.",
+  "label_copy": "copia",
+  "label_default-name": "Nuevo dataset",
+  "label_entry-name-already-exists": "Ese nombre ya está en uso, prueba con otro",
+  "label_error-on-template-apply": "Se ha producido un error al desplegar la plantilla",
+  "label_placeholder": "Nombre",
+  "section_caption": "¿Dónde copiar?",
+  "section_caption-dashboard": "Duplicar dashboard",
+  "section_caption-dataset": "Duplicar dataset",
+  "section_caption-widget": "Duplicar gráfico",
+  "toast_copy-failed": "No se ha podido copiar"
+}

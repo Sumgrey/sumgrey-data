@@ -1,0 +1,48 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "apply_button_text": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "date_and_time_input_error": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "date_input_error": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "default_date_placeholder": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "default_ru_date_placeholder": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "relative_input_error": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "time_input_error": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "time_placeholder": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "time_with_sec_placeholder": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

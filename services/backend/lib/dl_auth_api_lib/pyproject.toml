@@ -1,0 +1,62 @@
+[tool.poetry]
+authors = ["Sumgrey"]
+description = ""
+license = "Apache 2.0"
+name = "dl-auth-api-lib"
+packages = [{include = "dl_auth_api_lib"}]
+readme = "README.md"
+version = "0.0.1"
+
+[tool.poetry.dependencies]
+aiohttp = "*"
+attrs = "*"
+dl-api-commons = {path = "../dl_api_commons"}
+dl-constants = {path = "../dl_constants"}
+dl-core = {path = "../dl_core"}
+dl-obfuscator = {path = "../dl_obfuscator"}
+dl-settings = {path = "../dl_settings"}
+marshmallow = "*"
+pydantic = "*"
+pydantic-settings = "*"
+python = ">=3.12, <3.13"
+
+[tool.poetry.group.tests.dependencies]
+dl-auth = {path = "../dl_auth"}
+dl-testing = {path = "../dl_testing"}
+pytest = "*"
+pytest-asyncio = "*"
+
+[tool.mypy]
+check_untyped_defs = true
+disallow_untyped_defs = true
+exclude = ["dl_auth_api_lib_tests/"]
+strict_optional = true
+warn_redundant_casts = true
+warn_unused_configs = true
+warn_unused_ignores = true
+
+[[tool.mypy.overrides]]
+ignore_missing_imports = true
+module = [
+  "pydantic_settings",
+]
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+minversion = "6.0"
+testpaths = ["dl_auth_api_lib_tests/ext", "dl_auth_api_lib_tests/unit"]
+
+[build-system]
+build-backend = "poetry.core.masonry.api"
+requires = [
+  "poetry-core",
+]
+
+[datalens.pytest.ext]
+labels = ["ext_public"]
+root_dir = "dl_auth_api_lib_tests/"
+target_path = "ext"
+
+[datalens.pytest.unit]
+root_dir = "dl_auth_api_lib_tests/"
+target_path = "unit"

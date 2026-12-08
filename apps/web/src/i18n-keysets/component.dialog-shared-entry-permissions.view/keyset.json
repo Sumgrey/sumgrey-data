@@ -1,0 +1,56 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "apply-text": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "cancel-text": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "delegate-message": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "delegate-title": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "documentation-link-text": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label-current-entry": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label-relation-entity": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "not-delegate-message": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "not-delegate-title": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "notice-text": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "title-dialog": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

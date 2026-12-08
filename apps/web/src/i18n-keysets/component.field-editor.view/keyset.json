@@ -1,0 +1,208 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "button_add-description": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_cancel": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_create": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_manual": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_no": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_save": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_yes": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_aggregation": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_data-type": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_description": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_field-name": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_field-type": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_not-display-in-wizard": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_source": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_source-data": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_source-field": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_confirm-question-on-error": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_data-will-be-lost": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_field-already-exist": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_information-about-syntax-on-wiki": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_placeholder-field": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_source-is-empty": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_title-is-empty": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "section_title": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_array_float": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_array_int": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_array_str": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_auto": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_avg": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_boolean": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_count": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_countunique": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_date": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_float": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_formula": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_function": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_genericdatetime": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_geopoint": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_geopolygon": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_integer": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_max": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_min": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_none": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_source-from-field": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_string": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_sum": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_tree_float": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_tree_int": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_tree_str": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

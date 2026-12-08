@@ -1,0 +1,103 @@
+[tool.poetry]
+authors = ["Sumgrey"]
+description = ""
+license = "Apache 2.0"
+name = "dl-connector-snowflake"
+packages = [{include = "dl_connector_snowflake"}]
+readme = "README.md"
+version = "0.0.1"
+
+[tool.poetry.dependencies]
+attrs = "*"
+dl-api-commons = {path = "../dl_api_commons"}
+dl-api-connector = {path = "../dl_api_connector"}
+dl-configs = {path = "../dl_configs"}
+dl-constants = {path = "../dl_constants"}
+dl-core = {path = "../dl_core"}
+dl-db-testing = {path = "../dl_db_testing"}
+dl-formula = {path = "../dl_formula"}
+dl-i18n = {path = "../dl_i18n"}
+dl-model-tools = {path = "../dl_model_tools"}
+dl-type-transformer = {path = "../dl_type_transformer"}
+dl-utils = {path = "../dl_utils"}
+frozendict = "*"
+marshmallow = "*"
+python = ">=3.12, <3.13"
+requests = "*"
+snowflake-connector-python = "*"
+snowflake-sqlalchemy = "*"
+sqlalchemy = "*"
+
+[tool.poetry.group.tests.dependencies]
+dl-api-client = {path = "../dl_api_client"}
+dl-api-lib-testing = {path = "../dl_api_lib_testing"}
+dl-core-testing = {path = "../dl_core_testing"}
+dl-formula-testing = {path = "../dl_formula_testing"}
+dl-testing = {path = "../dl_testing"}
+pytest = "*"
+
+[tool.poetry.plugins]
+
+[tool.poetry.plugins."dl_api_lib.connectors"]
+snowflake = "dl_connector_snowflake.api.connector:SnowFlakeApiConnector"
+
+[tool.poetry.plugins."dl_core.connectors"]
+snowflake = "dl_connector_snowflake.core.connector:SnowFlakeCoreConnector"
+
+[tool.poetry.plugins."dl_db_testing.connectors"]
+snowflake = "dl_connector_snowflake.db_testing.connector:SnowFlakeDbTestingConnector"
+
+[tool.poetry.plugins."dl_formula.connectors"]
+snowflake = "dl_connector_snowflake.formula.connector:SnowFlakeFormulaConnector"
+
+[tool.deptry.per_rule_ignores]
+DEP001 = ["snowflake"]
+
+[tool.mypy]
+check_untyped_defs = true
+disallow_untyped_defs = true
+exclude = ["dl_connector_snowflake_tests"]
+strict_optional = true
+warn_redundant_casts = true
+warn_unused_configs = true
+warn_unused_ignores = true
+
+[[tool.mypy.overrides]]
+follow_imports = "skip"
+ignore_missing_imports = true
+module = "snowflake.*"
+
+[[tool.mypy.overrides]]
+ignore_missing_imports = true
+module = "pytest.*"
+
+[[tool.mypy.overrides]]
+ignore_missing_imports = true
+module = "pytz.tzinfo.*"
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+minversion = "6.0"
+testpaths = ["dl_connector_snowflake_tests/ext", "dl_connector_snowflake_tests/unit"]
+
+[build-system]
+build-backend = "poetry.core.masonry.api"
+requires = [
+  "poetry-core",
+]
+
+[datalens.i18n.domains]
+dl_connector_snowflake = [
+  {path = "dl_connector_snowflake/api"},
+  {path = "dl_connector_snowflake/core"},
+]
+
+[datalens.pytest.ext]
+labels = ["ext_public"]
+root_dir = "dl_connector_snowflake_tests/ext"
+skip_tests = true
+
+[datalens.pytest.unit]
+root_dir = "dl_connector_snowflake_tests/"
+skip_compose = "true"
+target_path = "unit"

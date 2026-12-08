@@ -1,0 +1,15 @@
+{
+  "button_cancel": "Cancelar",
+  "button_download": "Guardar",
+  "label_decimal-delimiter": "Separador decimal",
+  "label_encoding": "Codificación",
+  "label_hint": "Puedes omitir este diálogo haciendo clic en el elemento del menú mientras mantienes pulsado CMD/CTRL",
+  "label_title-csv": "Guardar como CSV",
+  "label_title-xlsx": "Guardar como XLSX",
+  "label_values-delimiter": "Delimitador",
+  "value_comma": "coma",
+  "value_dot": "punto",
+  "value_semicolon": "punto y coma",
+  "value_space": "espacio",
+  "value_tab": "tabulación"
+}

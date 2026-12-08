@@ -1,0 +1,16 @@
+.sg-personal-settings {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 560px;
+
+    &__description {
+        margin: 0;
+    }
+
+    &__field {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+}

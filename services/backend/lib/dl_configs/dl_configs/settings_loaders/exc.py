@@ -1,0 +1,2 @@
+class SettingsLoadingError(Exception):
+    pass

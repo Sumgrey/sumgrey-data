@@ -1,0 +1,64 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "button_back-to-users": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "group_account": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "group_service": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "item_ai": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "item_appearance": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "item_integrations": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "item_language": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "item_palettes": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "item_profile": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "item_users": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_appearance-description": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_language-description": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_title": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

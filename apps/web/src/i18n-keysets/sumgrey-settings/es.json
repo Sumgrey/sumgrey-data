@@ -1,0 +1,15 @@
+{
+  "button_back-to-users": "Todos los usuarios",
+  "group_account": "Tu cuenta",
+  "group_service": "Servicio",
+  "item_ai": "IA",
+  "item_appearance": "Apariencia",
+  "item_integrations": "Integraciones",
+  "item_language": "Idioma",
+  "item_palettes": "Paletas de colores",
+  "item_profile": "Perfil",
+  "item_users": "Usuarios",
+  "label_appearance-description": "Cómo se ve Sumgrey Data con tu cuenta.",
+  "label_language-description": "Idioma de la interfaz. La página se recarga al cambiarlo.",
+  "label_title": "Ajustes"
+}

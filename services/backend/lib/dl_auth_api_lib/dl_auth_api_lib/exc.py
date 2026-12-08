@@ -1,0 +1,21 @@
+from __future__ import annotations
+
+from dl_api_commons.aio.middlewares.error_handling_outer import ErrorLevel
+from dl_constants.exc import (
+    GLOBAL_ERR_PREFIX,
+    DLBaseError,
+)
+
+
+def make_err_code(exc: type[DLAuthAPIBaseError] | DLAuthAPIBaseError) -> str:
+    return ".".join([GLOBAL_ERR_PREFIX, *exc.err_code])
+
+
+class DLAuthAPIBaseError(DLBaseError):
+    err_code = (*DLBaseError.err_code, "AUTH_API")
+    default_level = ErrorLevel.error
+
+
+class UnexpectedResponseError(DLAuthAPIBaseError):
+    err_code = (*DLAuthAPIBaseError.err_code, "UNEXPECTED_RESPONSE")
+    default_message = "Got an unexpected response from an external API"

@@ -1,0 +1,48 @@
+# Spanish translation of Sumgrey Data.
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: 2023-09-22 08:17+0000\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "label_connector-snowflake"
+msgstr "Snowflake"
+
+msgid "label_snowflake-doc-help"
+msgstr "Más información en la [documentación]({LINK})"
+
+msgid "label_account-name"
+msgstr "ACCOUNT_NAME"
+
+msgid "label_client-id"
+msgstr "CLIENT_ID"
+
+msgid "label_client-secret"
+msgstr "CLIENT_SECRET"
+
+msgid "button_get-new-token"
+msgstr "Obtener un token nuevo"
+
+msgid "label_user-name"
+msgstr "Nombre de usuario"
+
+msgid "label_database"
+msgstr "Nombre de la base de datos"
+
+msgid "label_database-schema"
+msgstr "Esquema de la base de datos"
+
+msgid "label_warehouse"
+msgstr "Almacén (warehouse)"
+
+msgid "label_user-role"
+msgstr "Rol de usuario"
+
+msgid "label_showflake-auth-section-title"
+msgstr "Autenticación"
+
+msgid "label_showflake-db-details-section-title"
+msgstr "Datos de la base de datos"

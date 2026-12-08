@@ -1,0 +1,220 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "apply_button_text": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "error_date": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "error_dates_range": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "month_long_1": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "month_long_10": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "month_long_11": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "month_long_12": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "month_long_2": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "month_long_3": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "month_long_4": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "month_long_5": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "month_long_6": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "month_long_7": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "month_long_8": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "month_long_9": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "month_short_1": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "month_short_10": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "month_short_11": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "month_short_12": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "month_short_2": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "month_short_3": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "month_short_4": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "month_short_5": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "month_short_6": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "month_short_7": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "month_short_8": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "month_short_9": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "placeholder_letter_H": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "placeholder_letter_M": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "placeholder_letter_S": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "placeholder_letter_d": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "placeholder_letter_h": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "placeholder_letter_m": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "placeholder_letter_s": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "placeholder_letter_y": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "preset_current": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "preset_day_30": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "preset_day_365": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "preset_day_7": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "preset_day_90": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "preset_day_today": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "preset_day_two_days_ago": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "preset_day_yesterday": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "preset_past": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "preset_week_current": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "preset_week_past": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "tab_day": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "tab_month": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "tab_quarter": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "tab_week": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "tab_year": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_required": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

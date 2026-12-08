@@ -1,0 +1,14 @@
+{
+  "empty-parameters-readonly-alert-message": "Para añadir parámetros, ve al dataset original",
+  "label_parameter-name-column": "Nombre",
+  "label_parameter-name-column-description": "Restricciones del nombre del parámetro: \n* Se admiten letras latinas minúsculas, dígitos, guiones y guiones bajos. El primer carácter no puede ser un guion bajo: `_name`. \n* El nombre del parámetro distingue entre mayúsculas y minúsculas: `Test` y `test` son parámetros distintos. \n* La longitud del nombre del parámetro no debe superar los 36 caracteres. \n* Nombres de parámetro reservados que no se pueden usar: `tab`, `state`, `mode`, `focus`, `grid`, `tz`, `from`, `to`.",
+  "label_parameter-type-column": "Tipo",
+  "label_parameter-validation-column": "Usar en la configuración de la fuente",
+  "label_parameter-value-column": "Valor predeterminado",
+  "label_parameter-value-column-description": "El valor predeterminado es obligatorio. Se usa cuando el valor del parámetro no está definido en el dashboard, en la URL del gráfico o en los ajustes del gráfico.",
+  "parameters-readonly-alert-message": "Para editar o añadir parámetros, ve al dataset original",
+  "parameters-readonly-alert-title": "Sin parámetros",
+  "tab-parameters_add-button": "Añadir",
+  "tab-parameters_description": "Un parámetro es una variable de un dataset o de un gráfico que puede sustituir valores constantes en campos calculados. El parámetro puede ser un número, una cadena, una fecha o un valor booleano. Los parámetros del dataset están disponibles en todos los gráficos basados en ese dataset. El valor predeterminado de un parámetro se puede sobrescribir a nivel de gráfico.",
+  "tab-parameters_title": "Parámetros"
+}

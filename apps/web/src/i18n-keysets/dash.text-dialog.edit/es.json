@@ -1,0 +1,10 @@
+{
+  "button_add": "Añadir",
+  "button_cancel": "Cancelar",
+  "button_save": "Guardar",
+  "context_fill-text": "Introduce el texto",
+  "label_domain": "Dominio",
+  "label_image-hint": "El enlace a la imagen debe estar en el dominio {{domain}}, <link>más información</link>",
+  "label_syntax": "Compatible con Markdown",
+  "label_text": "Texto"
+}

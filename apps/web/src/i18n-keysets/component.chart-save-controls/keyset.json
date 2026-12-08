@@ -1,0 +1,36 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "button_apply": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_save": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_save-as-draft": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_save-as-new": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_save-as-published": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_saved": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

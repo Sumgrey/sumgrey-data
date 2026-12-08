@@ -1,0 +1,172 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "button_add": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_add-table": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_apply": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_cancel": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_google-login": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_google-logout": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_update": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_403-not-authotized-description": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_403-title": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_add-table-placeholder": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_auth-failure": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_auth-success": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_auto-update": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_auto-update-help": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_columns-header": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_empty-file": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_file-limit-exceeded": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_file-not-found": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_google-auth-help": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_google-oauth-page-failure": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_gsheet-failed": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_gsheet-ready": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_gsheet-sources-dialog-title-batch": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_gsheet-sources-dialog-title-single": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_gsheet-uploading-failure": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_invalid-link": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_lists": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_logout-dialog-description": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_logout-dialog-title": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_no": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_replace-name": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_replace-source": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_source-failed": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_source-info-failed": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_too-many-columns": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_unsupported-document": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_update-failure": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_uploading": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_workspace-placeholder": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_yes": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

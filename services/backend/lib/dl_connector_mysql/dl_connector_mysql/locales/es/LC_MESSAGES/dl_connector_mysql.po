@@ -1,0 +1,27 @@
+# Spanish translation of Sumgrey Data.
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: 2023-09-22 08:16+0000\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "label_connector-mysql"
+msgstr "MySQL"
+
+msgid "field_enforce-collate"
+msgstr "Especificar collate en la solicitud"
+
+msgid "value_enforce-collate-auto"
+msgstr "Auto"
+
+msgid "value_enforce-collate-off"
+msgstr "Desactivado"
+
+msgid "value_enforce-collate-on"
+msgstr "Activado"
+
+msgid "label_mysql-ssl-enabled-tooltip"
+msgstr "Si la opción está activada, se exige el uso de SSL en la conexión."

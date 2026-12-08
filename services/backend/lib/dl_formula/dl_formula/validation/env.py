@@ -1,0 +1,20 @@
+from __future__ import annotations
+
+from collections import defaultdict
+
+import attr
+
+from dl_formula.collections import NodeValueMap
+import dl_formula.core.exc as exc
+
+
+@attr.s
+class ErrInfo:
+    is_error: bool = attr.ib(default=False)
+    exception: exc.ValidationError | None = attr.ib(default=None)
+
+
+@attr.s
+class ValidationEnvironment:
+    cache_dim_bound: NodeValueMap[bool] = attr.ib(factory=NodeValueMap)
+    generic_cache_valid: dict[type, NodeValueMap[ErrInfo]] = attr.ib(factory=lambda: defaultdict(NodeValueMap))

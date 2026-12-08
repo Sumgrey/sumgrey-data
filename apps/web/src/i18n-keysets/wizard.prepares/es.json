@@ -1,0 +1,13 @@
+{
+  "label_color": "Color: {{value}}",
+  "label_decrease": "Disminución",
+  "label_increase": "Aumento",
+  "label_line": "Línea: {{value}}",
+  "label_new-layer": "Capa 1",
+  "label_null-sorting-disabled-info": "No se admite la ordenación de valores null",
+  "label_order": "Orden: {{value}}",
+  "label_point": "Punto: {{value}}",
+  "label_segment": "Segmento: {{value}}",
+  "label_total": "Total",
+  "label_total-value": "Total: {{value}}"
+}

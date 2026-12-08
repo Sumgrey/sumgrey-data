@@ -1,0 +1,7 @@
+FROM ydbplatform/local-ydb:24.4@sha256:54935e8a34efc93a7688cb59338e1e5d141bdbcdc0a00f0239fac8a3b0912d8c
+
+RUN apt update && apt install -y python3
+
+COPY db-ydb/ydb-custom-entrypoint.sh /ydb-custom-entrypoint.sh
+
+ENTRYPOINT ["bash", "ydb-custom-entrypoint.sh"]

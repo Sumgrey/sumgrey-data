@@ -1,0 +1,43 @@
+[tool.poetry]
+authors = ["Sumgrey"]
+description = "BI PromQL SQLAlchemy Dialect"
+license = "Apache 2.0"
+name = "dl-sqlalchemy-promql"
+packages = [{include = "dl_sqlalchemy_promql"}]
+readme = "README.rst"
+version = "0.1"
+
+[tool.poetry.dependencies]
+certifi = ">=2026.10.18"
+python = ">=3.12, <3.13"
+requests = "*"
+sqlalchemy = "*"
+
+[tool.poetry.group.tests.dependencies]
+pytest = "*"
+
+[tool.poetry.plugins."sqlalchemy.dialects"]
+bi_promql = "dl_sqlalchemy_promql.base:PromQLDialect"
+
+[tool.deptry.per_rule_ignores]
+DEP002 = ["certifi"] # Security floor for requests.
+
+[tool.mypy]
+check_untyped_defs = true
+disallow_untyped_defs = true
+ignore_errors = true # ignore mypy in entire module
+strict_optional = true
+warn_redundant_casts = true
+warn_unused_configs = true
+warn_unused_ignores = true
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+minversion = "6.0"
+testpaths = ["dl_sqlalchemy_promql_tests/unit"]
+
+[build-system]
+build-backend = "poetry.core.masonry.api"
+requires = [
+  "poetry-core",
+]

@@ -1,0 +1,32 @@
+[tool.poetry]
+authors = ["Sumgrey"]
+description = ""
+license = "Apache 2.0"
+name = "dl-constants"
+packages = [{include = "dl_constants"}]
+version = "0.0.1"
+
+[tool.poetry.dependencies]
+dl-dynamic-enum = {path = "../dl_dynamic_enum"}
+python = ">=3.12, <3.13"
+
+[tool.poetry.group.tests.dependencies]
+
+[tool.mypy]
+check_untyped_defs = true
+disallow_untyped_defs = true
+strict_optional = true
+warn_redundant_casts = true
+warn_unused_configs = true
+warn_unused_ignores = true
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+minversion = "6.0"
+testpaths = ["dl_constants_tests/unit"]
+
+[build-system]
+build-backend = "poetry.core.masonry.api"
+requires = [
+  "poetry-core",
+]

@@ -1,0 +1,202 @@
+import abc
+from collections.abc import (
+    Mapping,
+    Sequence,
+)
+import logging
+from typing import (
+    Any,
+    ClassVar,
+    TypeVar,
+)
+from urllib.parse import (
+    quote,
+    urlencode,
+)
+
+import attr
+import sqlalchemy as sa
+from sqlalchemy.engine.base import Engine
+
+from dl_core.connection_executors.adapters.adapters_base_sa import BaseSAAdapter
+from dl_core.connection_executors.adapters.common_base import get_dialect_string
+from dl_core.connection_executors.adapters.mixins import WithMinimalCursorInfo
+from dl_core.connection_executors.models.connection_target_dto_base import (
+    BaseSQLConnTargetDTO,
+    ConnTargetDTO,
+)
+from dl_core.connection_executors.models.db_adapter_data import (
+    DBAdapterQuery,
+    ExecutionStepCursorInfo,
+    RawColumnInfo,
+    RawSchemaInfo,
+)
+from dl_core.connection_models import SATextTableDefinition
+from dl_type_transformer.native_type import CommonNativeType
+
+LOGGER = logging.getLogger(__name__)
+
+CONN_DTO_TV = TypeVar("CONN_DTO_TV", bound=ConnTargetDTO)
+
+
+@attr.s(cmp=False)
+class BaseConnLineConstructor[CONN_DTO_TV: ConnTargetDTO](abc.ABC):
+    _target_dto: CONN_DTO_TV = attr.ib()
+    _dsn_template: str = attr.ib()
+    _dialect_name: str = attr.ib()
+
+    @abc.abstractmethod
+    def _get_dsn_params(
+        self,
+        safe_db_symbols: tuple[str, ...] = (),
+        db_name: str | None = None,
+        standard_auth: bool | None = True,
+    ) -> dict:
+        raise NotImplementedError
+
+    def _get_dsn_query_params(self) -> dict:
+        return {}
+
+    def make_conn_line(self, db_name: str | None = None, params: dict[str, Any] | None = None) -> str:
+        # TODO?: replace with `get_conn_line`, delete `dsn_template`.
+        conn_line = self._dsn_template.format(**self._get_dsn_params(db_name=db_name))
+
+        params = (params or {}).copy()
+        params.update(self._get_dsn_query_params())
+
+        if params:
+            params = {key: val for key, val in params.items() if val is not None}
+            conn_line += "?" + urlencode(params)
+
+        return conn_line
+
+
+@attr.s(cmp=False)
+class ClassicSQLConnLineConstructor[DBA_CLASSIC_SA_DTO_TV: "BaseSQLConnTargetDTO"](
+    BaseConnLineConstructor[DBA_CLASSIC_SA_DTO_TV],
+):
+    def _get_dsn_params(
+        self,
+        safe_db_symbols: tuple[str, ...] = (),
+        db_name: str | None = None,
+        standard_auth: bool | None = True,
+    ) -> dict:
+        return {
+            "dialect": self._dialect_name,
+            "user": quote(self._target_dto.username, safe="") if standard_auth else None,
+            "passwd": quote(self._target_dto.password, safe="") if standard_auth else None,
+            "host": quote(self._target_dto.host, safe=""),
+            "port": quote(str(self._target_dto.port), safe=""),
+            "db_name": quote(db_name or (self._target_dto.db_name or ""), safe="".join(safe_db_symbols)),
+        }
+
+
+@attr.s(cmp=False)
+class BaseClassicAdapter(WithMinimalCursorInfo, BaseSAAdapter[CONN_DTO_TV]):
+    dsn_template: ClassVar[str] = "{dialect}://{user}:{passwd}@{host}:{port}/{db_name}"
+    execution_options: ClassVar[Mapping[str, Any]] = {}
+    conn_line_constructor_type: ClassVar[type[BaseConnLineConstructor]] = ClassicSQLConnLineConstructor
+
+    # Instance attributes
+    _target_dto: CONN_DTO_TV = attr.ib()
+
+    def get_connect_args(self) -> dict:
+        return {}
+
+    def get_engine_kwargs(self) -> dict:
+        return {}
+
+    def get_default_db_name(self) -> str | None:
+        if isinstance(self._target_dto, BaseSQLConnTargetDTO):
+            return self._target_dto.db_name
+        raise NotImplementedError
+
+    def _get_dsn_query_params(self) -> dict:
+        return {}
+
+    def get_conn_line(self, db_name: str | None = None, params: dict[str, Any] | None = None) -> str:
+        return self.conn_line_constructor_type(
+            dsn_template=self.dsn_template,
+            dialect_name=get_dialect_string(self.conn_type),
+            target_dto=self._target_dto,
+        ).make_conn_line(db_name=db_name, params=params)
+
+    def _get_db_engine(self, db_name: str, disable_streaming: bool = False) -> Engine:
+        conn_line = self.get_conn_line(db_name=db_name)
+
+        execution_options = dict(self.execution_options)
+        if disable_streaming:
+            execution_options.pop("stream_results", None)
+
+        engine = sa.create_engine(
+            conn_line,
+            connect_args=self.get_connect_args(),
+            execution_options=execution_options,
+            # Apparently, this is the only way to pass something to the dialect's `__init__`.
+            **self.get_engine_kwargs(),
+        )
+        return engine.execution_options(compiled_cache=None)
+
+    _subselect_cursor_info_where_false: ClassVar[bool] = True
+
+    def _get_subselect_raw_cursor_info_and_data(
+        self,
+        subselect: sa.sql.elements.TextClause,
+        limit: int | None = 1,
+        where_false: bool | None = None,
+    ) -> tuple[ExecutionStepCursorInfo, list[Sequence]]:
+        """
+        Run a `select * limit 1` query, return cursor info.
+
+        Primarily meant for getting schema of subselects.
+
+        NOTE: `subselect` must be already aliased (in most cases).
+        """
+        sa_query = sa.select([sa.literal_column("*")]).select_from(subselect)
+        if where_false is None:
+            where_false = self._subselect_cursor_info_where_false
+        if where_false:
+            sa_query = sa_query.where(False)
+        if limit is not None:
+            sa_query = sa_query.limit(limit)
+        dba_query = DBAdapterQuery(query=sa_query)
+        query_res = self.execute(dba_query)
+
+        assert query_res.raw_cursor_info
+        data = list(query_res.data_chunks)
+        return query_res.raw_cursor_info, data
+
+    def _get_subselect_table_info(self, subquery: SATextTableDefinition) -> RawSchemaInfo:
+        """Will not work without non-empty `self._type_code_to_sa`"""
+        raw_cursor_info, _ = self._get_subselect_raw_cursor_info_and_data(subquery.text)
+        return self._raw_cursor_info_to_schema(raw_cursor_info)
+
+    def _raw_cursor_info_to_schema(self, raw_cursor_info: ExecutionStepCursorInfo) -> RawSchemaInfo:
+        """
+        See also: `_get_raw_columns_info`, `_get_sa_table_columns`,
+        `create_schema_info_from_raw_schema_info`.
+        """
+        description = raw_cursor_info.raw_cursor_description
+        dialect = None
+        if raw_cursor_info.raw_engine is not None:
+            dialect = raw_cursor_info.raw_engine.dialect
+
+        columns = []
+        for cursor_col in description:
+            name = self._cursor_column_to_name(cursor_col, dialect=dialect)
+            native_type = self._cursor_column_to_native_type(cursor_col, require=False)
+            if native_type is None:
+                native_type = CommonNativeType.normalize_name_and_create(
+                    name=self.normalize_sa_col_type(sa.sql.sqltypes.NullType()),
+                    nullable=True,
+                )
+            columns.append(
+                RawColumnInfo(
+                    name=name,
+                    title=name,
+                    nullable=native_type.nullable,
+                    native_type=native_type,
+                )
+            )
+
+        return RawSchemaInfo(columns=tuple(columns))

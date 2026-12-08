@@ -1,0 +1,4 @@
+{
+  "context_invalid-format": "Formato incorrecto. La clave no se guardará.",
+  "context_restricted-param": "Nombre reservado. La clave no se guardará."
+}

@@ -1,0 +1,12 @@
+{
+  "button_cancel": "Cancelar",
+  "button_edit-anyway": "Editar de todos modos",
+  "button_reload-page": "Recargar página",
+  "label_copied-widget-postfix": "copia",
+  "label_dash-is-editing": "El dashboard se está editando",
+  "label_obsolete-dash": "El dashboard está obsoleto",
+  "label_obsolete-version": "La versión actual del dashboard está obsoleta. Recarga la página para obtener la nueva versión.",
+  "label_selector-dialog": "Selector 1",
+  "label_tab-default-name": "Pestaña 1",
+  "label_unexpected-error": "Error"
+}

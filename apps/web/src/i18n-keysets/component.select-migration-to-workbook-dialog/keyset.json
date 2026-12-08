@@ -1,0 +1,80 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "action_cancel": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "action_сhoose": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "description_copy": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "description_transfer": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "list_first_item_copy": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "list_first_item_transfer": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "list_first_item_transfer_help_text": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "list_fourth_item_copy": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "list_fourth_item_transfer": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "list_second_item_copy": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "list_second_item_transfer": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "list_third_item_copy": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "list_third_item_transfer": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "title": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "title_copy": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "title_transfer": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

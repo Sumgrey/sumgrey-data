@@ -1,0 +1,260 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "button_add-condition": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_add-connection": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_add-source": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_apply": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_cancel": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_create": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_create-param": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_details": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_insert-param": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_retry": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_placeholder-title": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "hint_optimize-join": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_chydb-database-example": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_chydb-table-example": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_chydb-table-path": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_cluster": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_data-source-error-db-request": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_data-source-error-db-response": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_db-name": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_deleted-connection": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_menu-popup-delete-connection": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_menu-popup-delete-source": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_menu-popup-modify-source": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_menu-popup-open-connection": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_menu-popup-replace-connection": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_optimize-join": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_param-select-empty-placeholder-description": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_param-select-empty-placeholder-title": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_param-select-option-disabled": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_param-select-option-edit": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_source-editor-header": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_source-relation": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_sources": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_sources-loading-error": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_sources-map-placeholder": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_subselect-form-comment": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_subselect-form-tooltip-chyt": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_subselect-form-tooltip-common": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_subselect-form-tooltip-mssql": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_subselect-form-tooltip-pg": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_tables": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_title": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_tooltip-choveryt-path-restriction": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_yc-chyt-subselect-subsql": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_yc-chyt-table-list-title-body": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_yc-chyt-table-name-body": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_yc-chyt-table-range-title-body": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_yt-function-tables": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_yt-function-tables-example": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_yt-function-tables-range": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_yt-function-tables-range-example": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_yt-subsql-example": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_yt-table-example": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_yt-table-example-directory-path": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_yt-table-example-path": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_yt-table-example-paths": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_binary-join-operator-eq": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_binary-join-operator-gt": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_binary-join-operator-gte": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_binary-join-operator-lt": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_binary-join-operator-lte": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "value_binary-join-operator-ne": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

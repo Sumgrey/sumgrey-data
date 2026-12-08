@@ -1,0 +1,341 @@
+.sg-ai-panel {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 900;
+    display: flex;
+    flex-direction: column;
+    background: var(--g-color-base-background);
+
+    // pinned: a column beside the page
+    &_docked {
+        border-left: 1px solid var(--g-color-line-generic);
+    }
+
+    // floating over the page
+    &_floating {
+        top: 8px;
+        right: 8px;
+        bottom: 8px;
+        max-width: calc(100vw - 16px);
+        border-radius: var(--g-border-radius-xl);
+        box-shadow: 0 12px 40px rgba(0, 0, 0, 0.18);
+        overflow: hidden;
+    }
+
+    &_resizing {
+        user-select: none;
+    }
+
+    &__resizer {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: -3px;
+        z-index: 1;
+        width: 6px;
+        cursor: col-resize;
+
+        &:hover,
+        &:focus-visible {
+            background: var(--g-color-line-brand);
+            outline: none;
+        }
+    }
+
+    &_resizing &__resizer {
+        background: var(--g-color-line-brand);
+    }
+
+    &__header {
+        display: flex;
+        align-items: center;
+        gap: 2px;
+        height: 52px;
+        padding: 0 8px 0 14px;
+        border-bottom: 1px solid var(--g-color-line-generic);
+        flex-shrink: 0;
+    }
+
+    &__logo {
+        flex-shrink: 0;
+        margin-right: 4px;
+        color: var(--g-color-text-brand);
+    }
+
+    &__title-button {
+        display: flex;
+        flex: 1;
+        align-items: center;
+        gap: 4px;
+        min-width: 0;
+        height: 32px;
+        padding: 0 8px;
+        border: none;
+        border-radius: var(--g-border-radius-m);
+        background: transparent;
+        color: var(--g-color-text-primary);
+        font: inherit;
+        cursor: pointer;
+
+        &:hover:not(:disabled) {
+            background: var(--g-color-base-simple-hover);
+        }
+
+        &:disabled {
+            cursor: default;
+        }
+
+        &:disabled .sg-ai-panel__title-chevron {
+            display: none;
+        }
+    }
+
+    &__title {
+        overflow: hidden;
+        white-space: nowrap;
+        text-overflow: ellipsis;
+        font-size: var(--g-text-subheader-2-font-size);
+        line-height: var(--g-text-subheader-2-line-height);
+        font-weight: var(--g-text-subheader-font-weight);
+    }
+
+    &__title-chevron {
+        flex-shrink: 0;
+        color: var(--g-color-text-secondary);
+    }
+
+    &__turn-attachments {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        gap: 4px;
+        max-width: 85%;
+    }
+
+    &__messages {
+        flex: 1;
+        overflow-y: auto;
+        padding: 16px;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    &__loader {
+        margin: auto;
+    }
+
+    &__empty {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        margin-top: 8px;
+    }
+
+    &__suggestions {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    &__suggestion {
+        justify-content: flex-start;
+        text-align: left;
+        white-space: normal;
+        height: auto;
+        min-height: 36px;
+        padding-top: 6px;
+        padding-bottom: 6px;
+
+        .g-button__text {
+            white-space: normal;
+            text-align: left;
+        }
+    }
+
+    &__turn {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+
+        &_role_user {
+            align-items: flex-end;
+        }
+    }
+
+    &__bubble {
+        max-width: 85%;
+        padding: 8px 12px;
+        border-radius: 14px 14px 4px 14px;
+        background: var(--g-color-base-brand);
+        color: var(--g-color-text-brand-contrast);
+        white-space: pre-wrap;
+        word-break: break-word;
+    }
+
+    &__steps {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        padding: 8px 10px;
+        border-radius: 8px;
+        background: var(--g-color-base-generic);
+    }
+
+    &__step {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+
+        &_status_ok {
+            color: var(--g-color-text-positive);
+        }
+
+        &_status_error {
+            color: var(--g-color-text-danger);
+        }
+    }
+
+    &__step-icon {
+        display: inline-flex;
+        width: 16px;
+        justify-content: center;
+
+        .g-loader {
+            transform: scale(0.6);
+        }
+    }
+
+    &__thinking {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+
+        .g-loader {
+            transform: scale(0.6);
+        }
+    }
+
+    &__entry {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 10px 12px;
+        border: 1px solid var(--g-color-line-generic);
+        border-radius: 12px;
+        color: inherit;
+        text-decoration: none;
+
+        &:hover {
+            background: var(--g-color-base-simple-hover);
+        }
+    }
+
+    &__entry-text {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        min-width: 0;
+    }
+
+    &__error {
+        font-size: 13px;
+    }
+
+    &__footer {
+        flex-shrink: 0;
+        padding: 4px 12px 12px;
+    }
+
+    &__note {
+        display: block;
+        margin-top: 6px;
+    }
+}
+
+.sg-ai-markdown {
+    line-height: 1.5;
+    word-break: break-word;
+
+    & > * + * {
+        margin-top: 8px;
+    }
+
+    &__paragraph {
+        margin: 0;
+    }
+
+    &__heading {
+        font-weight: 600;
+
+        &_level_1,
+        &_level_2 {
+            font-size: 16px;
+        }
+    }
+
+    &__list {
+        margin: 0;
+        padding-left: 20px;
+
+        li + li {
+            margin-top: 2px;
+        }
+    }
+
+    code {
+        padding: 1px 4px;
+        border-radius: 4px;
+        background: var(--g-color-base-generic);
+        font-family: var(--g-font-family-monospace);
+        font-size: 12px;
+    }
+
+    &__code {
+        margin: 0;
+        padding: 8px 10px;
+        border-radius: 8px;
+        background: var(--g-color-base-generic);
+        font-family: var(--g-font-family-monospace);
+        font-size: 12px;
+        overflow-x: auto;
+    }
+
+    &__table-wrap {
+        overflow-x: auto;
+    }
+
+    &__table {
+        border-collapse: collapse;
+        font-size: 13px;
+        min-width: 100%;
+
+        th,
+        td {
+            padding: 4px 8px;
+            border-bottom: 1px solid var(--g-color-line-generic);
+            white-space: nowrap;
+        }
+
+        th {
+            font-weight: 600;
+            color: var(--g-color-text-secondary);
+        }
+    }
+
+    a {
+        color: var(--g-color-text-link);
+    }
+}
+
+// pinned, the page makes room for the panel (its width is set on the root element)
+body.sg-ai-docked .gn-aside-header__content {
+    width: calc(100% - var(--gn-aside-header-size) - var(--sg-ai-panel-width, 400px));
+}
+
+// fixed bars that span to the right edge stop where the panel starts
+body.sg-ai-docked .action-panel__container {
+    right: var(--sg-ai-panel-width, 400px);
+}

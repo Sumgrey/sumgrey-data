@@ -1,0 +1,127 @@
+from __future__ import annotations
+
+from collections.abc import (
+    Iterable,
+    Sequence,
+    Sized,
+)
+import json
+
+from aiohttp import web
+import attr
+from marshmallow import (
+    Schema,
+    fields,
+)
+
+from dl_constants.types import TJSONLike
+
+
+@attr.s
+class SC:
+    name: str = attr.ib()
+    type: str = attr.ib(
+        validator=attr.validators.in_(
+            [
+                "string",
+                "integer",
+                "float",
+                "boolean",
+                "date",
+                "datetime",
+            ]
+        )
+    )
+    nullable: bool = attr.ib(default=False)
+    title: str | None = attr.ib(default=None)
+
+
+@attr.s
+class Table:
+    name: str = attr.ib()
+    schema: list[SC] = attr.ib()
+    partition_key: list[str] = attr.ib(factory=list)
+    meta: dict[str, str] = attr.ib(factory=dict)
+    data: Iterable[Sequence[TJSONLike]] = attr.ib(factory=list)
+    _data_length: int | None = attr.ib(default=None)
+
+    @property
+    def data_length(self) -> int:
+        if self._data_length is not None:
+            return self._data_length
+
+        if isinstance(self.data, Sized):
+            return len(self.data)
+
+        raise ValueError("Data length is unknown")
+
+
+@attr.s
+class TablesRegistry:
+    tbl_list: list[Table] = attr.ib(factory=list)
+
+    def get_table(self, table_name: str) -> Table | None:
+        return next((t for t in self.tbl_list if t.name == table_name), None)
+
+
+#
+# Schemas
+#
+class ColumnSchema(Schema):
+    name = fields.String()
+    type = fields.String()
+    nullable = fields.Bool()
+    title = fields.String()
+
+
+class TablePropertiesSchema(Schema):
+    name = fields.String()
+    schema = fields.Nested(ColumnSchema, many=True)
+    partition_key = fields.List(fields.String())
+    meta = fields.Dict(keys=fields.String(), values=fields.String())
+
+
+def create_app(table_registry: TablesRegistry) -> web.Application:
+    app = web.Application()
+    app["TABLE_REGISTRY"] = table_registry
+
+    def get_table_registry() -> TablesRegistry:
+        return app["TABLE_REGISTRY"]
+
+    def get_table_for_request(request: web.Request) -> Table:
+        tbl = get_table_registry().get_table(request.match_info["table_name"])
+        if tbl is None:
+            raise web.HTTPNotFound()
+        return tbl
+
+    async def rq_table_data(request: web.Request) -> web.StreamResponse:
+        table = get_table_for_request(request)
+        resp = web.StreamResponse(status=200)
+        resp.headers["X-DL-Row-Count"] = str(table.data_length)
+        resp.headers["X-DL-Table-Definition"] = TablePropertiesSchema().dumps(table)
+        resp.enable_chunked_encoding()
+        await resp.prepare(request)
+
+        for idx, data_line in enumerate(table.data):
+            bytes_line = json.dumps(data_line, ensure_ascii=True).encode()
+            if idx != 0:
+                bytes_line = b"\n" + bytes_line
+
+            await resp.write(bytes_line)
+
+        await resp.write_eof()
+        return resp
+
+    async def rq_list_tables(_: web.Request) -> web.Response:
+        tr = get_table_registry()
+
+        return web.json_response({"tables": [t.name for t in tr.tbl_list]})
+
+    async def rq_table_properties(request: web.Request) -> web.Response:
+        table = get_table_for_request(request)
+        return web.json_response(TablePropertiesSchema().dump(table))
+
+    app.router.add_post("/list_tables", rq_list_tables)
+    app.router.add_post("/table_data/{table_name}", rq_table_data)
+    app.router.add_post("/table_properties/{table_name}", rq_table_properties)
+    return app

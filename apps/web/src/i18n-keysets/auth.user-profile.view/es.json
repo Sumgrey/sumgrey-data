@@ -1,0 +1,16 @@
+{
+  "action_assign-role": "Asignar rol",
+  "action_change-password": "Cambiar contraseña",
+  "action_delete-user": "Eliminar usuario",
+  "action_edit-profile": "Editar cuenta",
+  "label_email": "Correo electrónico",
+  "label_failed-to-load-user": "Se ha producido un error al cargar la cuenta. Es posible que el usuario se haya eliminado",
+  "label_first-name": "Nombre",
+  "label_last-name": "Apellidos",
+  "label_login": "Nombre de usuario",
+  "label_role": "Rol",
+  "label_user-id": "ID",
+  "title_administration": "Administración",
+  "title_permissions": "Permisos",
+  "title_profile": "Cuenta"
+}

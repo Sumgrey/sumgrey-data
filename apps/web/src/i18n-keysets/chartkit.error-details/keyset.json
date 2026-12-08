@@ -1,0 +1,24 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "close": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "copy": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "more": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

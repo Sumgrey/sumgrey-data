@@ -1,0 +1,92 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "categories": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "date": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "error-authorization": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "error-chyt-table-access": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "error-data-fetching": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "error-execution": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "error-network": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "error-no-view-rights": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "error-not-found": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "error-not-loaded": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "error-oversize-segments": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "error-oversize-table": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "error-oversize_cells": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "error-oversize_columns": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "error-processing": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "error-runtime-timeout": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "error-secrets-access": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "error-too-many-rows": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "error-unsupported-data-type": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "error-unsupported-type": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

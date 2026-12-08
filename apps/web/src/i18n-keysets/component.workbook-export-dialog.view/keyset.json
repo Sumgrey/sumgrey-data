@@ -1,0 +1,92 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "button_back-to-export": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_begin-export": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_cancel": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_cancel-export": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_close": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_close-export": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_download": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_cancel-export-description": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_close-export-description": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_info-documentation": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_info-file": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_info-secrets": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_info-time": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_info-versions": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_success-export": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "title_cancel-export": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "title_close-export": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "title_export": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "title_export-success": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "title_fatal-error": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

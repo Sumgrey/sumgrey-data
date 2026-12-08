@@ -1,0 +1,9 @@
+{
+  "button_apply": "Crear",
+  "button_cancel": "Cancelar",
+  "label_default-name": "Nuevo dashboard",
+  "label_entry-name-already-exists": "Ese nombre ya está en uso, prueba con otro",
+  "label_placeholder": "Nombre",
+  "section_caption": "Crear dashboard",
+  "toast_create-dashboard-failed": "No se ha podido crear el dashboard"
+}

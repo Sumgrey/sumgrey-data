@@ -1,0 +1,7 @@
+{
+  "button_retry": "Reintentar",
+  "label_error": "Error",
+  "label_error-timeout": "Se ha superado el tiempo de espera de la respuesta del servidor",
+  "label_field-error-text": "El tipo de campo indicado para el selector no es compatible.  Cambia el tipo de campo.",
+  "label_field-error-title": "Error de tipo de campo"
+}

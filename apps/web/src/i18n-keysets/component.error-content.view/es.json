@@ -1,0 +1,7 @@
+{
+  "button_access-rights": "Solicitar permisos",
+  "button_console": "Abrir consola",
+  "button_copy": "Copiar {{subject}}",
+  "label_error-general": "Algo ha salido mal",
+  "toast_copied": "Copiado"
+}

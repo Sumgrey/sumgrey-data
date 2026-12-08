@@ -1,0 +1,36 @@
+# Spanish translation of Sumgrey Data.
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: 2023-09-22 08:16+0000\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "`PostgreSQL` version `9.3`"
+msgstr "`PostgreSQL` versión `9.3`"
+
+msgid "`PostgreSQL` version `9.4`"
+msgstr "`PostgreSQL` versión `9.4`"
+
+msgid "Alias: `char`"
+msgstr "Alias: `char`"
+
+msgid "Alias: `varchar`"
+msgstr "Alias: `varchar`"
+
+msgid "Alias for `character`"
+msgstr "Alias de `character`"
+
+msgid "Alias for `character varying`"
+msgstr "Alias de `character varying`"
+
+msgid ""
+"{dialects: POSTGRESQL} doesn't allow filtering fields containing the UNNEST "
+"function. If the data source is {dialects: POSTGRESQL}, do not use such "
+"fields in selectors."
+msgstr ""
+"{dialects: POSTGRESQL} no permite filtrar campos que contengan la función "
+"UNNEST. Si la fuente de datos es {dialects: POSTGRESQL}, no uses esos "
+"campos en los selectores."

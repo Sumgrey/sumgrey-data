@@ -1,0 +1,20 @@
+{
+  "label_additional-settings": "Ajustes adicionales",
+  "label_auto": "Automático",
+  "label_cubic": "Cúbica",
+  "label_linear": "Lineal",
+  "label_link-series": "Agrupar líneas",
+  "label_method": "Función",
+  "label_null-data-warning": "El modelado es impreciso, ya que faltan datos parcial o totalmente",
+  "label_null-data-warning-short": "Imprecisión del modelo",
+  "label_quadratic": "Cuadrática",
+  "label_shape-and-width": "Forma y grosor de la línea",
+  "label_simple-moving-average": "Media móvil simple",
+  "label_smoothing": "Suavizado",
+  "label_trend": "Tendencia",
+  "label_window-size": "Ventana (número de puntos)",
+  "title_modeling": "Modelado",
+  "tooltip_smoothing-method": "Una media móvil simple es la media aritmética en el punto t sobre el intervalo indicado en el campo Ventana. La ventana incluye los puntos hasta el punto t, inclusive.",
+  "tooltip_smoothing-window-size": "El número de puntos para calcular la media aritmética, incluido el propio punto t.",
+  "tooltip_trend-method": "**Lineal**: una regresión lineal, una línea recta, ayuda a evaluar en general el crecimiento o el descenso en un intervalo seleccionado.\n**Cuadrática**: úsala si los datos de origen muestran claramente una dependencia no lineal.\n**Cúbica**: úsala si en los datos de origen se aprecia claramente más de una inflexión.\n\nAl tomar decisiones, usa las funciones cuadrática y cúbica con cuidado. Sigue las recomendaciones anteriores."
+}

@@ -1,0 +1,13 @@
+{
+  "apply-text": "Aplicar",
+  "cancel-text": "Cancelar",
+  "delegate-message": "Los permisos de la conexión no se comprobarán dentro de un libro de trabajo",
+  "delegate-title": "Delegar permisos de acceso",
+  "documentation-link-text": "documentación",
+  "label-current-entry": "Objeto seleccionado",
+  "label-relation-entity": "Dónde se usa",
+  "not-delegate-message": "Para ver los datos, debes conceder los permisos sobre la conexión original",
+  "not-delegate-title": "No delegar permisos de acceso",
+  "notice-text": "Una configuración incorrecta puede provocar resultados inesperados. Más información en la",
+  "title-dialog": "Configuración de acceso"
+}

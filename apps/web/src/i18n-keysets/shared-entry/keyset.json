@@ -1,0 +1,48 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "add-entry-workbook-toast-message": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "add-entry-workbook-toast-title-connection": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "add-entry-workbook-toast-title-dataset": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label-shared-connection": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label-shared-dataset": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "shared-entry-bindings-dropdown-menu-title": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "title-select-shared-entry-dialog-connection": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "title-select-shared-entry-dialog-dataset": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "workbook-shared-entry-original-link": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

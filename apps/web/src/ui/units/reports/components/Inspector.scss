@@ -1,0 +1,67 @@
+.sg-report-inspector {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    min-height: 0;
+    border-left: 1px solid var(--g-color-line-generic);
+    background: var(--g-color-base-background);
+
+    &__header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 12px 12px 8px 16px;
+    }
+
+    &__body {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        padding: 4px 16px 16px;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+    }
+
+    &__field,
+    &__group {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    &__grid {
+        display: grid;
+        grid-template-columns: auto 1fr auto 1fr;
+        align-items: center;
+        gap: 6px 8px;
+        color: var(--g-color-text-secondary);
+        font-size: 12px;
+    }
+
+    &__row {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    &__color {
+        width: 40px;
+        height: 28px;
+        padding: 0;
+        border: 1px solid var(--g-color-line-generic);
+        border-radius: var(--g-border-radius-s);
+        background: none;
+        cursor: pointer;
+    }
+
+    &__range {
+        flex: 1;
+        accent-color: var(--g-color-base-brand);
+    }
+
+    &__actions {
+        display: flex;
+        gap: 6px;
+        padding-top: 4px;
+    }
+}

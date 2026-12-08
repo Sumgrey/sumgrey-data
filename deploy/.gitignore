@@ -1,0 +1,3 @@
+# Local artefacts of the deploy scripts
+sumgrey_db.dump
+docker-compose.tmp.yaml

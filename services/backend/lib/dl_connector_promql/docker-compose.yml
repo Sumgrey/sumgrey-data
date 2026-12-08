@@ -1,0 +1,34 @@
+services:
+  prometheus-node-exporter:
+    build:
+      context: docker-compose
+      dockerfile: Dockerfile.node-exporter
+    command:
+      - '--collector.textfile.directory=/data'
+
+  db-prometheus:
+    depends_on:
+      - prometheus-node-exporter
+    build:
+      context: docker-compose
+      dockerfile: Dockerfile.prometheus
+    command:
+      - '--config.file=/etc/prometheus/prometheus.yml'
+      - '--web.config.file=/etc/prometheus/web.yml'
+    ports:
+      - "50518:9090"
+
+  # INFRA
+  pg-us:
+    extends:
+      file: ../testenv-common/docker-compose.common.yml
+      service: pg-us
+    ports:
+      - "51910:5432"
+
+  us:
+    extends:
+      file: ../testenv-common/docker-compose.common.yml
+      service: us
+    ports:
+      - "51911:8080"

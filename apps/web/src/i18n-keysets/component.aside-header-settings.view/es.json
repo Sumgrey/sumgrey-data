@@ -1,0 +1,17 @@
+{
+  "field_interface-theme": "Tema de la interfaz",
+  "field_interface-theme-contrast": "Contraste",
+  "field_language": "Idioma",
+  "label_language-en": "English",
+  "label_language-es": "Español",
+  "label_not-found": "Sin resultados",
+  "label_placeholder-search": "Buscar ajustes",
+  "label_title": "Ajustes",
+  "section_appearance": "Apariencia",
+  "section_language": "Idioma",
+  "value_theme-contrast-enhanced": "Alto",
+  "value_theme-contrast-normal": "Normal",
+  "value_theme-dark": "Oscuro",
+  "value_theme-light": "Claro",
+  "value_theme-system": "Sistema"
+}

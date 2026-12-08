@@ -1,0 +1,9 @@
+{
+  "button_retry": "Repetir",
+  "button_secrets": "Añadir secreto",
+  "button_show-preview": "Ejecutar",
+  "label_load-failed": "No se ha podido cargar",
+  "label_new-chart": "Nuevo gráfico",
+  "section_choose-template": "Seleccionar plantilla",
+  "toast_unsaved": "Hay cambios sin guardar en la página. ¿Seguro?"
+}

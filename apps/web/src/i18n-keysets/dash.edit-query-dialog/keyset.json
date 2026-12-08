@@ -1,0 +1,40 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "button_apply": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_cancel": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "error_invalid-typed-query-response": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "title_database-response": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "title_edit-query": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "title_invalid-sql-query": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "title_sent-query": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

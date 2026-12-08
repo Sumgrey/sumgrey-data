@@ -1,0 +1,19 @@
+{
+  "apply-btn": "Desvincular",
+  "cancel-btn": "Cancelar",
+  "dialog-title": "¿Desvincular {{entry}}?",
+  "entries-list-title-connection": "Conexiones",
+  "label-current-entry": "Objeto seleccionado",
+  "label-of-shared-dataset": "dataset",
+  "label-relation-dataset": "dataset",
+  "label-relation-entity": "Dónde se usa",
+  "label-relation-workbook": "libro de trabajo",
+  "label-shared-connection": "Conexión",
+  "label-shared-dataset": "Dataset",
+  "label-workbook": "Libro de trabajo",
+  "message-alert": "Si {{relation}} están creados con datos de {{entry}}, dejarán de funcionar.",
+  "message-relation-alert": "gráficos",
+  "message-relations-alert": "datasets y gráficos",
+  "open-relation": "Abrir {{relation}}",
+  "title-alert": "{{entry}} se usa en {{relation}}"
+}

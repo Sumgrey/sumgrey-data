@@ -1,0 +1,19 @@
+import {dashActions} from './dash';
+import {editorActions} from './editor';
+import {entriesActions} from './entries';
+import {markdownActions} from './markdown';
+import {navigationActions} from './navigation';
+import {qlActions} from './ql';
+import {reportActions} from './report';
+import {wizardActions} from './wizard';
+
+export const actions = {
+    ...navigationActions,
+    ...entriesActions,
+    ...markdownActions,
+    ...dashActions,
+    ...editorActions,
+    ...wizardActions,
+    ...qlActions,
+    ...reportActions,
+};

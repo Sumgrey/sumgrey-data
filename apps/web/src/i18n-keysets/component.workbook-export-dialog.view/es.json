@@ -1,0 +1,22 @@
+{
+  "button_back-to-export": "Atrás",
+  "button_begin-export": "Exportar",
+  "button_cancel": "Cancelar",
+  "button_cancel-export": "Cancelar exportación",
+  "button_close": "Cerrar",
+  "button_close-export": "Cerrar",
+  "button_download": "Descargar",
+  "label_cancel-export-description": "No se creará el archivo de configuración del libro de trabajo",
+  "label_close-export-description": "Si no descargas el archivo ahora, tendrás que volver a exportarlo",
+  "label_info-documentation": "¿Cómo funciona la exportación de libros de trabajo?",
+  "label_info-file": "Estamos exportando la configuración del libro de trabajo a un archivo",
+  "label_info-secrets": "Tendrás que volver a introducir tus contraseñas durante la importación",
+  "label_info-time": "La exportación puede tardar varios minutos",
+  "label_info-versions": "En otras versiones de Sumgrey Data, <link>algunas</link> conexiones no funcionarán",
+  "label_success-export": "Descargar el archivo con la configuración del libro de trabajo",
+  "title_cancel-export": "¿Cancelar la exportación?",
+  "title_close-export": "¿Cerrar la ventana con el archivo de exportación terminado?",
+  "title_export": "Exportación del libro de trabajo",
+  "title_export-success": "El archivo de exportación está listo",
+  "title_fatal-error": "Error al exportar el libro de trabajo"
+}

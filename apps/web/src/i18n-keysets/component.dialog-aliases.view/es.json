@@ -1,0 +1,14 @@
+{
+  "button_add-alias": "Añadir alias",
+  "button_apply": "Aplicar",
+  "button_cancel": "Cancelar",
+  "label_card": "No puedes crear alias entre campos del mismo dataset ni entre campos con el mismo ID en distintos datasets.",
+  "label_card-used-params": "No puedes añadir un alias a un widget sin parámetros establecidos",
+  "label_collapse-label": "Lista de todos los alias añadidos",
+  "label_empty": "No hay alias configurados",
+  "label_info_1": "Los alias te permiten usar campos coincidentes para vincular widgets basados en distintos datasets, así como selectores manuales.",
+  "label_info_2": "Los tipos de campo de los alias deben coincidir.",
+  "label_link-type": "Tipo de vínculo actual",
+  "label_required-add-alias": "Añade un alias para cambiar el tipo de vínculo",
+  "title_add-alias": "Configuración de alias"
+}

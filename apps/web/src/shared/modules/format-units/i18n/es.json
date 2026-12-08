@@ -1,0 +1,17 @@
+{
+  "chartkit-units": {
+    "value_short-bytes": "B",
+    "value_short-kilobytes": "KB",
+    "value_short-megabytes": "MB",
+    "value_short-milliseconds": "ms",
+    "value_short-seconds": "s",
+    "value_short-minutes": "min",
+    "value_short-empty": "",
+    "value_short-k": "mil",
+    "value_short-m": "M",
+    "value_short-b": "mil M",
+    "value_short-t": "B",
+    "value_space-delimiter": " ",
+    "value_number-delimiter": " "
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "button_add-tab": "Añadir",
+  "button_cancel": "Cancelar",
+  "button_save": "Guardar",
+  "label_tabs": "Pestañas",
+  "menu_delete": "Eliminar",
+  "menu_delete_other": "Eliminar todas menos esta",
+  "menu_duplicate": "Duplicar",
+  "menu_order": "Orden de los widgets",
+  "menu_rename": "Renombrar",
+  "value_default": "Pestaña {{index}}",
+  "value_default-duplicated": "{{title}} (copia)"
+}

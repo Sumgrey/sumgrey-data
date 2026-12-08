@@ -1,0 +1,60 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "label_array_float": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_array_int": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_array_str": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_date": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_float": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_genericdatetime": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_geopoint": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_geopolygon": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_integer": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_markup": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_string": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_unsupported": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

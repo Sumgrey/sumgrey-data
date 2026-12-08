@@ -1,0 +1,4 @@
+# Only the SQL files are needed to seed a new installation; the generators stay in the repo.
+demo-data/README.md
+demo-data/*.py
+demo-data/provincias.json

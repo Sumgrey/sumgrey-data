@@ -1,0 +1,21 @@
+{
+  "export_failed": "Error al exportar los datos",
+  "export_limit_error": "Puedes exportar datos hasta {{limit}}; el tamaño de tus datos es {{length}}.",
+  "export_success": "Copiado al portapapeles",
+  "format_csv": "CSV",
+  "format_image": "Imagen",
+  "format_markdown": "Markdown",
+  "format_wiki": "Wiki",
+  "format_xlsx": "XLSX",
+  "label_data-export-forbidden": "El propietario de la conexión o del dataset ha prohibido la exportación de datos",
+  "label_export-forbidden.DISABLED_EXPORT_CONNECTION": "El propietario de la conexión ha prohibido la exportación de datos",
+  "label_export-forbidden.DISABLED_EXPORT_DATASET": "El propietario del dataset ha prohibido la exportación de datos",
+  "label_export-forbidden.DISABLED_EXPORT_TENANT": "El administrador de la organización ha prohibido la exportación de datos",
+  "label_export-forbidden.PROHIBITED_EXPORT_CONNECTION": "La exportación de datos no está disponible para este tipo de conexión",
+  "label_export-forbidden.PROHIBITED_EXPORT_PIVOT_TABLE": "La exportación de datos no está disponible para este tipo de gráfico",
+  "label_export-forbidden.PROHIBITED_EXPORT_QL_CHART": "La exportación de datos no está disponible para este tipo de gráfico",
+  "label_export-forbidden.PROHIBITED_EXPORT_TENANT": "La exportación de datos no está disponible en esta organización",
+  "label_export-forbidden.PROHIBITED_EXPORT_TYPED_QUERY": "La exportación de datos no está disponible para este tipo de gráfico",
+  "menu-export": "Guardar como",
+  "menu-screenshot": "Guardar como imagen"
+}

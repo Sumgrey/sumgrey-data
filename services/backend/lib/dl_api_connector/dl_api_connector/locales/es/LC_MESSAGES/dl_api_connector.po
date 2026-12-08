@@ -1,0 +1,125 @@
+# Spanish translation of Sumgrey Data.
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: 2023-09-22 08:16+0000\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "field_host"
+msgstr "Nombre de host"
+
+msgid "field_port"
+msgstr "Puerto"
+
+msgid "field_path"
+msgstr "Ruta de la URL"
+
+msgid "field_username"
+msgstr "Nombre de usuario"
+
+msgid "field_password"
+msgstr "Contraseña"
+
+msgid "field_db-name"
+msgstr "Ruta a la base de datos"
+
+msgid "value_raw-sql-level-text-subselect"
+msgstr "Solo subconsultas"
+
+msgid "value_raw-sql-level-text-template"
+msgstr "Subconsultas y parámetros"
+
+msgid "value_raw-sql-level-text-dashsql"
+msgstr "SQL de lectura"
+
+msgid "value_raw-sql-level-text-readwrite"
+msgstr "SQL de escritura"
+
+msgid "value_raw-sql-level-hint-subselect"
+msgstr "Definir fuentes del dataset mediante consultas SQL"
+
+msgid "value_raw-sql-level-hint-template"
+msgstr "Subconsultas + parametrización de fuentes"
+
+msgid "value_raw-sql-level-hint-dashsql"
+msgstr ""
+"Subconsultas y parámetros + creación de gráficos QL y ejecución de "
+"consultas SQL de solo lectura"
+
+msgid "value_raw-sql-level-hint-dashsql-no-params"
+msgstr ""
+"Subconsultas + creación de gráficos QL y ejecución de consultas SQL de solo "
+"lectura"
+
+msgid "value_raw-sql-level-hint-readwrite"
+msgstr ""
+"Subconsultas y parámetros, creación de gráficos QL y ejecución de consultas "
+"SQL de lectura y escritura"
+
+msgid "value_raw-sql-level-hint-readwrite-no-params"
+msgstr ""
+"Subconsultas, creación de gráficos QL y ejecución de consultas SQL de "
+"lectura y escritura"
+
+msgid "value_raw-sql-level-off"
+msgstr "Prohibir"
+
+msgid "label_allow-subselect-hint-2"
+msgstr ""
+"No recomendamos usar subconsultas en datasets con RLS o con restricciones "
+"de acceso a las tablas."
+
+msgid "label_allow-subselect-hint-3"
+msgstr ""
+"Las consultas SQL de los gráficos se envían directamente a la conexión y no "
+"tienen en cuenta la RLS configurada en los datasets."
+
+msgid "field_raw-sql-level"
+msgstr "Nivel de SQL directo"
+
+msgid "field_access-token"
+msgstr "Token de acceso"
+
+msgid "field_auto-create-dashboard"
+msgstr ""
+"Crear automáticamente un dashboard, gráficos y un dataset a partir de la "
+"conexión"
+
+msgid "label_advanced-settings"
+msgstr "Ajustes avanzados de la conexión"
+
+msgid "label_ssl-enabled"
+msgstr "TLS"
+
+msgid "value_ssl-enabled-off"
+msgstr "Desactivado"
+
+msgid "value_ssl-enabled-on"
+msgstr "Activado"
+
+msgid "label_ssl-ca"
+msgstr "Certificado de CA"
+
+msgid "label_exports-history"
+msgstr "Historial de exportaciones"
+
+msgid "label_data-export-forbidden"
+msgstr "Desactivar la exportación de datos"
+
+msgid "help_text_data-export-forbidden"
+msgstr ""
+"Al desactivar la exportación de datos, se ocultará el botón de exportar "
+"datos en los gráficos, aunque seguirá siendo posible extraer datos de los "
+"gráficos y hacer capturas de pantalla."
+
+msgid "value_data-export-forbidden-off"
+msgstr "Desactivado"
+
+msgid "value_data-export-forbidden-on"
+msgstr "Activado"
+
+msgid "label_cache-settings"
+msgstr "Ajustes de caché"

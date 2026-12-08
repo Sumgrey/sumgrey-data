@@ -1,0 +1,48 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "button_open-revision-in-new-window": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "field_split-diff": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_author": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_compare-with": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_status": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_without-diff": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "toast_fetch-initial-diff-failed": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "toast_get-revisions-failed": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "toast_get-script-failed": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

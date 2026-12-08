@@ -1,0 +1,26 @@
+from collections.abc import Collection
+
+import attr
+
+from dl_api_connector.connector import ApiConnector
+import dl_api_lib as package
+from dl_api_lib.connector_registrator import CONN_REG_BI_API
+from dl_utils.entrypoints import EntrypointClassManager
+
+
+def _register_connector(connector_cls: type[ApiConnector]) -> None:
+    CONN_REG_BI_API.register_connector(connector_cls)
+
+
+_CONNECTOR_EP_GROUP = f"{package.__name__}.connectors"
+
+
+@attr.s
+class ApiConnectorEntrypointManager(EntrypointClassManager[ApiConnector]):
+    entrypoint_group_name = attr.ib(init=False, default=_CONNECTOR_EP_GROUP)
+
+
+def register_all_connectors(connector_ep_names: Collection[str] | None = None) -> None:
+    connectors = ApiConnectorEntrypointManager().get_all_ep_classes(connector_ep_names)
+    for _ep_name, connector_cls in sorted(connectors.items()):
+        CONN_REG_BI_API.register_connector(connector_cls)

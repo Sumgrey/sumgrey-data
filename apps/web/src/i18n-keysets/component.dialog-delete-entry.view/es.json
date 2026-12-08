@@ -1,0 +1,7 @@
+{
+  "button_cancel": "Cancelar",
+  "button_delete": "Eliminar",
+  "label_delete": "Eliminar",
+  "section_caption": "¿Seguro?",
+  "toast_delete-failed": "No se ha podido eliminar"
+}

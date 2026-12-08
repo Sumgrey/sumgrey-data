@@ -1,0 +1,34 @@
+import {endpoints} from '../constants';
+
+export const opensourceEndpoints = {
+    development: {
+        bi: {
+            endpoint: endpoints.development.api.bi,
+            datasetDataApiEndpoint: endpoints.development.api.biData,
+        },
+        us: {
+            endpoint: endpoints.development.api.us,
+        },
+        auth: {
+            endpoint: endpoints.development.api.auth,
+        },
+        metaManager: {
+            endpoint: endpoints.development.api.metaManager,
+        },
+    },
+    production: {
+        bi: {
+            endpoint: endpoints.production.api.bi,
+            datasetDataApiEndpoint: endpoints.production.api.biData,
+        },
+        us: {
+            endpoint: endpoints.production.api.us,
+        },
+        auth: {
+            endpoint: endpoints.production.api.auth,
+        },
+        metaManager: {
+            endpoint: endpoints.production.api.metaManager,
+        },
+    },
+};

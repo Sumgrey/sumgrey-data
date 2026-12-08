@@ -1,0 +1,80 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "apply-btn": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "cancel-btn": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "dialog-title": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "entries-list-title-connection": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label-current-entry": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label-of-shared-dataset": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label-relation-dataset": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label-relation-entity": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label-relation-workbook": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label-shared-connection": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label-shared-dataset": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label-workbook": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "message-alert": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "message-relation-alert": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "message-relations-alert": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "open-relation": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "title-alert": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

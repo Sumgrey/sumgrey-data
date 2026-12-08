@@ -1,0 +1,51 @@
+# Spanish translation of Sumgrey Data.
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: 2023-09-22 08:16+0000\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "source_templates-tab_title-table"
+msgstr "Tabla"
+
+msgid "source_templates-label-db_name"
+msgstr "Nombre de la base de datos"
+
+msgid "source_templates-label-schema_name"
+msgstr "Nombre del esquema"
+
+msgid "source_templates-label-table"
+msgstr "Nombre de la tabla"
+
+msgid "source_templates-tab_title-sql"
+msgstr "SQL"
+
+msgid "source_templates-label-subquery"
+msgstr "Subconsulta"
+
+msgid "source_templates-disabled-subselect-title"
+msgstr "No se pueden añadir fuentes"
+
+msgid "source_templates-disabled-subselect-description"
+msgstr ""
+"La creación manual de fuentes de datos está desactivada en los ajustes de "
+"la conexión."
+
+msgid "source_templates-enabled-subselect-title"
+msgstr "Se pueden añadir fuentes"
+
+msgid "source_templates-enabled-subselect-description"
+msgstr "Puedes añadir una fuente de datos manualmente."
+
+msgid "notif_check-creds"
+msgstr ""
+"Después de importar, tienes que cambiar y volver a guardar los campos "
+"secretos, como contraseñas y tokens"
+
+msgid "notif_rls"
+msgstr ""
+"La RLS se exporta tal cual. No se garantiza que la RLS funcione "
+"correctamente después de la importación"

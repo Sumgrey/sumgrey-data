@@ -1,0 +1,72 @@
+.sg-report-settings {
+    &__section {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+
+        & + & {
+            margin-top: 20px;
+            padding-top: 16px;
+            border-top: 1px solid var(--g-color-line-generic);
+        }
+    }
+
+    &__row {
+        display: grid;
+        grid-template-columns: 140px 1fr;
+        gap: 12px;
+        align-items: start;
+    }
+
+    &__label {
+        padding-top: 6px;
+    }
+
+    &__control {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        min-height: 28px;
+    }
+
+    &__stack {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        width: 100%;
+    }
+
+    &__color {
+        width: 40px;
+        height: 28px;
+        padding: 2px;
+        border: 1px solid var(--g-color-line-generic);
+        border-radius: var(--g-border-radius-s);
+        background: transparent;
+        cursor: pointer;
+    }
+
+    &__range {
+        width: 180px;
+        accent-color: var(--g-color-base-brand);
+    }
+
+    &__value {
+        min-width: 44px;
+        color: var(--g-color-text-secondary);
+        font-variant-numeric: tabular-nums;
+    }
+
+    &__link {
+        padding: 0;
+        border: 0;
+        background: none;
+        color: var(--g-color-text-link);
+        cursor: pointer;
+        font: inherit;
+
+        &:hover {
+            color: var(--g-color-text-link-hover);
+        }
+    }
+}

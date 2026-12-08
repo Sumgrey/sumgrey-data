@@ -1,0 +1,120 @@
+{
+  "context": "",
+  "allowedStatuses": [
+    "APPROVED",
+    "EXPIRED",
+    "GENERATED",
+    "REQUIRES_TRANSLATION",
+    "TRANSLATED"
+  ],
+  "status": {
+    "button_apply": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_cancel": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_close": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_delete-cancel": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_delete-confirm": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_delete-title": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "button_save": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_add-color": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_add-color-disabled": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_add-palette": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_bars-custom-color-error": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_default-palette": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_delete-message": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_delete-palette": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_edit-palette": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_gradient-palette-description": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_gradient-palette-title": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_header-caption": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_palette-description": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_palette-name": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "label_palette-title": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "toast_create-failed": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "toast_delete-failed": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "toast_update-default-palette-failed": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "toast_update-default-palette-success": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "toast_update-failed": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
+    "tooltip_disabled-due-rights": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    }
+  }
+}

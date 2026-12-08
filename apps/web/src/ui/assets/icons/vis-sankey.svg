@@ -1,0 +1,7 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="3" y="4" width="3" height="16" rx="1" fill="var(--dl-viz-icon-main-color, currentColor)"/>
+<rect x="18" y="4" width="3" height="7" rx="1" fill="var(--dl-viz-icon-main-color, currentColor)"/>
+<rect x="18" y="13" width="3" height="7" rx="1" fill="var(--dl-viz-icon-secondary-color, currentColor)"/>
+<path d="M6 4.5C12 4.5 12 4.5 18 4.5V10.5C12 10.5 12 13 6 13V4.5Z" fill="var(--dl-viz-icon-main-color, currentColor)" opacity="0.5"/>
+<path d="M6 13C12 13 12 13.5 18 13.5V19.5C12 19.5 12 19.5 6 19.5V13Z" fill="var(--dl-viz-icon-secondary-color, currentColor)" opacity="0.5"/>
+</svg>
