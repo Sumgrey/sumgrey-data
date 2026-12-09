@@ -10,6 +10,10 @@ import {EntryDialogQA, normalizeDestination} from '../../../../shared';
 import type {EntryScope} from '../../../../shared';
 import logger from '../../../libs/logger';
 import Utils from '../../../utils';
+import {
+    getInvalidEntryNameMessage,
+    isInvalidEntryNameError,
+} from '../../../utils/errors/errorByCode';
 import type {PathSelectProps} from '../../PathSelect/PathSelect';
 import PathSelect from '../../PathSelect/PathSelect';
 
@@ -218,7 +222,11 @@ export class EntryDialogBase<T> extends React.Component<
             this.setState({progress: false});
         } catch (error) {
             logger.logError('EntryDialogBase: onApply failed', error);
-            const errorReturn = this.props.onError(error);
+            // the name is typed in this dialog's input: the rule goes right under it
+            const errorReturn =
+                this.props.withInput && isInvalidEntryNameError(error)
+                    ? {inputError: getInvalidEntryNameMessage()}
+                    : this.props.onError(error);
             const inputError = errorReturn?.inputError || false;
             if (this.isUnmounted) {
                 return;

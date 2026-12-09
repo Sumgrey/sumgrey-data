@@ -17,11 +17,15 @@ const ajv = new Ajv({
 
 // unicode spaces https://jkorpela.fi/chars/spaces.html
 // letters with accents (Spanish and other European languages) are allowed: À-ÖØ-öø-ÿĀ-ž
+// the middle dot is allowed inside a name, as in Catalan "col·lecció" or "Ventas · 2026"
 export const KEY_REG =
-    /^[\wÀ-ÖØ-öø-ÿĀ-žА-Яа-яЁё_@()%¿¡]([\wÀ-ÖØ-öø-ÿĀ-žА-Яа-яЁё_@().,:;'\u00A0\u180E\u2000-\u200B\u202F\u205F\u3000\uFEFF| \-–—−$*&%¿?¡!]*[\wÀ-ÖØ-öø-ÿĀ-žА-Яа-яЁё_@()%?!]+)?$/;
+    /^[\wÀ-ÖØ-öø-ÿĀ-žА-Яа-яЁё_@()%¿¡]([\wÀ-ÖØ-öø-ÿĀ-žА-Яа-яЁё_@().,:;'·\u00A0\u180E\u2000-\u200B\u202F\u205F\u3000\uFEFF| \-–—−$*&%¿?¡!]*[\wÀ-ÖØ-öø-ÿĀ-žА-Яа-яЁё_@()%?!]+)?$/;
 
 export const symbolsValidateMessage =
-    "should start and end with a letter, a digit or _@()% and can contain only letters, digits, spaces and the symbols _@()%.,:;'|-–—−$*&?!¿¡";
+    "should start with a letter, a digit or _@()%¿¡, end with a letter, a digit or _@()%?! and can contain only letters, digits, spaces and the symbols _@()%.,:;'·|-–—−$*&?!¿¡";
+
+// reported with the error, so clients can explain the rule instead of a generic message
+export const INVALID_NAME_REASON = 'INVALID_ENTITY_NAME';
 
 ajv.addKeyword('verifyEntryKey', {
     validate: function validate(schema: object | string | boolean, data: any) {

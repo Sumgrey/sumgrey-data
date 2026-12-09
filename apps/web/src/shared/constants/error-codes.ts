@@ -32,6 +32,7 @@ export enum ErrorCode {
     EntryIsLocked = 'ERR.US.ENTRY_IS_LOCKED',
     EntryAlreadyExists = 'ERR.US.ENTRY_ALREADY_EXISTS',
     UsUniqViolation = 'ERR.US.DB.UNIQUE_VIOLATION',
+    UsValidationError = 'VALIDATION_ERROR',
     ReadOnlyMode = 'READ_ONLY_MODE_ENABLED',
     InvalidTokenFormat = 'ERR.CHARTS.INVALID_TOKEN_FORMAT',
     TokenNotFound = 'ERR.CHARTS.TOKEN_NOT_FOUND',

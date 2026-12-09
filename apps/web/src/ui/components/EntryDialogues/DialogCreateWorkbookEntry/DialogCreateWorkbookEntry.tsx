@@ -8,6 +8,10 @@ import {DialogCreateWorkbookEntryQa} from 'shared';
 import {I18n} from '../../../../i18n';
 import logger from '../../../libs/logger';
 import type {DataLensApiError} from '../../../typings';
+import {
+    getInvalidEntryNameMessage,
+    isInvalidEntryNameError,
+} from '../../../utils/errors/errorByCode';
 
 import './DialogCreateWorkbookEntry.scss';
 
@@ -174,7 +178,10 @@ export class DialogCreateWorkbookEntry<T> extends React.Component<
             this.setState({loading: false});
         } catch (error) {
             logger.logError('DialogCreateWorkbookEntry: onApply failed', error);
-            const errorReturn = this.props.onError?.(error);
+            // the rule of names goes right under the input
+            const errorReturn = isInvalidEntryNameError(error)
+                ? {inputError: getInvalidEntryNameMessage()}
+                : this.props.onError?.(error);
             const inputError = errorReturn?.inputError || false;
             if (this.isUnmounted) {
                 return;

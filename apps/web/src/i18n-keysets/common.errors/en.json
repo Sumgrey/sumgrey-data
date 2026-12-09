@@ -1,5 +1,6 @@
 {
   "label_error-access-message": "This token cannot be used with the specified parameters",
+  "label_error-invalid-entry-name": "The name can only contain letters, digits, spaces and the symbols _@()%.,:;'·|-–—−$*&?!¿¡, and must start and end with a letter, a digit or one of _@()% (or ¿¡ at the start and ?! at the end)",
   "label_error-invalid-format-token-message": "Invalid token format",
   "label_error-invalid-token-message": "This token is not suitable for this embed",
   "label_error-outdated-message": "Embed settings expired",

@@ -22,6 +22,8 @@ const UPLOADS_DB = process.env.SG_UPLOADS_DB || 'sg-uploads-db';
 const READER_ROLE = 'sg_uploads_reader';
 const SETTING_NAME = 'uploads';
 const INSERT_BATCH_SIZE = 500;
+// PostgreSQL accepts at most 65535 parameters in one statement
+const MAX_STATEMENT_PARAMETERS = 65535;
 export const MAX_COLUMNS = 200;
 
 export const COLUMN_TYPES = ['string', 'integer', 'float', 'date', 'datetime', 'boolean'] as const;
@@ -67,6 +69,20 @@ function getUploadsDb() {
     }
 
     return uploadsDb;
+}
+
+// Statements that carry column names taken from the file go to the driver as written. Knex
+// would read a dot in a name as "table.column" and turn every "?" into a bind parameter, and
+// headers such as "Núm. de pedidos" or "¿Pagado?" have both.
+async function execute(sql: string, values: unknown[] = []) {
+    const {client} = getUploadsDb();
+    const connection = await client.acquireConnection();
+
+    try {
+        return await connection.query(sql, values);
+    } finally {
+        await client.releaseConnection(connection);
+    }
 }
 
 async function getReaderPassword(ctx: AppContext) {
@@ -208,11 +224,9 @@ export async function createUploadTable(
         .map((column) => `${quoteIdent(column.name)} ${SQL_TYPES[column.type]}`)
         .join(', ');
 
-    await getUploadsDb().raw(`CREATE TABLE ${quoteIdent(table)} (${definition})`);
+    await execute(`CREATE TABLE ${quoteIdent(table)} (${definition})`);
     // utility statements take no bind parameters: the title goes in as an escaped literal
-    await getUploadsDb().raw(
-        `COMMENT ON TABLE ${quoteIdent(table)} IS '${title.replace(/'/g, "''")}'`,
-    );
+    await execute(`COMMENT ON TABLE ${quoteIdent(table)} IS '${title.replace(/'/g, "''")}'`);
 
     ctx.log('UPLOADS_TABLE_CREATED', {table, columns: normalized.length});
 
@@ -297,16 +311,28 @@ export async function appendUploadRows(
         throw new Error('Table not found');
     }
 
-    const records = rows.map((row) => {
-        const record: Record<string, unknown> = {};
-        columns.forEach((column, index) => {
-            record[column.name] = convertValue(row[index], column.type);
-        });
-        return record;
-    });
+    const records = rows.map((row) =>
+        columns.map((column, index) => convertValue(row[index], column.type)),
+    );
+    const columnList = columns.map((column) => quoteIdent(column.name)).join(', ');
+    // wide tables insert fewer rows at a time, to stay within the parameter limit
+    const batchSize = Math.max(
+        1,
+        Math.min(INSERT_BATCH_SIZE, Math.floor(MAX_STATEMENT_PARAMETERS / columns.length)),
+    );
 
-    for (let start = 0; start < records.length; start += INSERT_BATCH_SIZE) {
-        await getUploadsDb()(table).insert(records.slice(start, start + INSERT_BATCH_SIZE));
+    for (let start = 0; start < records.length; start += batchSize) {
+        const batch = records.slice(start, start + batchSize);
+        const tuples = batch.map((_, rowIndex) => {
+            const first = rowIndex * columns.length;
+            const placeholders = columns.map((__, columnIndex) => `$${first + columnIndex + 1}`);
+            return `(${placeholders.join(', ')})`;
+        });
+
+        await execute(
+            `INSERT INTO ${quoteIdent(table)} (${columnList}) VALUES ${tuples.join(', ')}`,
+            batch.flat(),
+        );
     }
 
     return {inserted: records.length};

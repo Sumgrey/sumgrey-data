@@ -5,6 +5,7 @@ import {useDispatch} from 'react-redux';
 import {showToast} from 'store/actions/toaster';
 import {getSdk} from 'ui/libs/schematic-sdk';
 import type {AppDispatch} from 'ui/store';
+import {getEntryNameErrorMessage} from 'utils/errors/errorByCode';
 
 import DialogManager from '../../components/DialogManager/DialogManager';
 
@@ -50,7 +51,7 @@ export const EditSharedEntryDialog: React.FC<Props> = ({
             setIsLoading(false);
             dispatch(
                 showToast({
-                    title: error.message,
+                    title: getEntryNameErrorMessage(error),
                     error,
                 }),
             );

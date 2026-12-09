@@ -1,5 +1,6 @@
 {
   "label_error-access-message": "Este token no se puede usar con los parámetros especificados",
+  "label_error-invalid-entry-name": "El nombre solo puede tener letras, números, espacios y los símbolos _@()%.,:;'·|-–—−$*&?!¿¡, y tiene que empezar y acabar con una letra, un número o uno de _@()% (o ¿¡ al principio y ?! al final)",
   "label_error-invalid-format-token-message": "Formato de token no válido",
   "label_error-invalid-token-message": "Este token no es adecuado para esta inserción",
   "label_error-outdated-message": "La configuración de la inserción ha caducado",

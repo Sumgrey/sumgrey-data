@@ -1,6 +1,7 @@
 import crypto from 'crypto';
 
 import {GradientType} from '../../../../shared/constants/gradients';
+import {createMeasureNames} from '../../../../shared/modules/wizard-helpers';
 import {SumgreyError} from '../common';
 
 // Turns a simple chart description (what the assistant writes) into a chart config in the
@@ -242,7 +243,8 @@ export function getAggregationOverride(field: DatasetField, aggregation?: string
 }
 
 // A local copy of a field with another aggregation, as the chart wizard makes them: it travels
-// in the chart's updates, with a technical title and the original one shown.
+// in the chart's updates, with a technical title and the original one shown. Like the wizard's
+// own copies it is a quick formula, so the wizard keeps it out of the list of dataset fields.
 export function makeAggregatedField(
     field: DatasetField,
     datasetId: string,
@@ -259,6 +261,7 @@ export function makeAggregatedField(
         type: 'MEASURE',
         aggregation,
         local: true,
+        quickFormula: true,
         datasetId,
     };
 }
@@ -460,6 +463,10 @@ export function buildChartConfig(
 
     let visualization: Record<string, unknown>;
     let colors: unknown[] = color ? [color] : [];
+    // Several measures and no field to color by: each measure gets its own color, as the wizard
+    // does with "Measure Names" in Colors. Without it every series would share one color.
+    const colorsOrMeasureNames = () =>
+        !color && measures.length > 1 ? [createMeasureNames()] : colors;
 
     switch (spec.type) {
         case 'line':
@@ -473,6 +480,7 @@ export function buildChartConfig(
                     ...(spec.type === 'line' ? [{id: 'y2', settings: Y_SETTINGS, items: []}] : []),
                 ],
             };
+            colors = colorsOrMeasureNames();
             break;
         case 'column':
             needMeasures();
@@ -483,6 +491,7 @@ export function buildChartConfig(
                     {id: 'y', settings: Y_SETTINGS, items: measures},
                 ],
             };
+            colors = colorsOrMeasureNames();
             break;
         case 'bar':
             needMeasures();
@@ -493,11 +502,15 @@ export function buildChartConfig(
                     {id: 'x', settings: Y_SETTINGS, items: measures},
                 ],
             };
+            colors = colorsOrMeasureNames();
             break;
         case 'pie':
         case 'donut': {
             needMeasures();
-            const category = dimensions[0] ?? color;
+            // The slices take their colors from the Color section, as in the wizard, so the
+            // category goes there. When a color field is given as well, it colors the slices and
+            // the category (in Categories) splits them.
+            const category = color ?? dimensions[0];
             if (!category) {
                 throw new SumgreyError(
                     400,
@@ -505,10 +518,12 @@ export function buildChartConfig(
                     `A ${spec.type} chart needs a dimension`,
                 );
             }
+            const split = color ? dimensions.find((item) => item.guid !== color.guid) : undefined;
             visualization = {
                 id: spec.type,
                 placeholders: [
-                    {id: 'dimensions', items: [category]},
+                    {id: 'dimensions', items: split ? [split] : []},
+                    {id: 'colors', items: [category]},
                     {id: 'measures', items: measures.slice(0, 1)},
                 ],
             };

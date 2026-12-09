@@ -2,6 +2,7 @@ import type {AppDispatch} from 'store';
 import {showToast} from 'store/actions/toaster';
 import {ErrorCode} from 'shared/constants';
 import {I18n} from 'i18n';
+import {getEntryNameErrorMessage} from 'utils/errors/errorByCode';
 
 const i18n = I18n.keyset('component.collections-structure');
 
@@ -18,7 +19,8 @@ export const showCollectionEntityErrorToast = (error: Error) => (dispatch: AppDi
                 title = i18n('label_workbook-already-exists-error');
                 break;
             default:
-                title = error.message;
+                // a name with characters that are not allowed: say which ones are
+                title = getEntryNameErrorMessage(error);
         }
     }
 

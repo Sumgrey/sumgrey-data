@@ -12,6 +12,10 @@
       "en": "APPROVED",
       "es": "TRANSLATED"
     },
+    "label_error-invalid-entry-name": {
+      "en": "APPROVED",
+      "es": "TRANSLATED"
+    },
     "label_error-invalid-format-token-message": {
       "en": "APPROVED",
       "es": "TRANSLATED"

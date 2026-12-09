@@ -6,7 +6,11 @@ import {I18n} from 'i18n';
 import type {ResolveThunks} from 'react-redux';
 import {connect} from 'react-redux';
 import {showToast} from 'store/actions/toaster';
-import {isEntryAlreadyExists} from 'utils/errors/errorByCode';
+import {
+    getInvalidEntryNameMessage,
+    isEntryAlreadyExists,
+    isInvalidEntryNameError,
+} from 'utils/errors/errorByCode';
 
 import type {RenameEntryResponse} from '../../../../shared/schema';
 import {getSdk} from '../../../libs/schematic-sdk';
@@ -91,6 +95,10 @@ class DialogRenameEntry extends React.Component<Props, DialogRenameEntryState> {
     private onError = (error: DataLensApiError) => {
         if (isEntryAlreadyExists(error)) {
             this.setState({inputError: i18n('label_entry-name-already-exists')});
+            return null;
+        }
+        if (isInvalidEntryNameError(error)) {
+            this.setState({inputError: getInvalidEntryNameMessage()});
             return null;
         }
         this.props.showToast({

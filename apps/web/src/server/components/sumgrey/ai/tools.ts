@@ -2516,8 +2516,11 @@ export const TOOLS: Tool[] = [
                 const placeholders =
                     (visualization.placeholders as {
                         id: string;
-                        items: {title: string}[];
+                        items: {title: string; fakeTitle?: string}[];
                     }[]) ?? [];
+                // copies of a field with another aggregation keep a technical title
+                const shownTitle = (item: {title: string; fakeTitle?: string}) =>
+                    item.fakeTitle || item.title;
 
                 return {
                     kind: 'chart',
@@ -2527,9 +2530,11 @@ export const TOOLS: Tool[] = [
                     datasetIds: shared.datasetsIds,
                     placeholders: placeholders.map((placeholder) => ({
                         id: placeholder.id,
-                        fields: placeholder.items.map((item) => item.title),
+                        fields: placeholder.items.map(shownTitle),
                     })),
-                    colors: ((shared.colors as {title: string}[]) ?? []).map((item) => item.title),
+                    colors: ((shared.colors as {title: string; fakeTitle?: string}[]) ?? []).map(
+                        shownTitle,
+                    ),
                     filters: ((shared.filters as {title: string; filter?: unknown}[]) ?? []).map(
                         (item) => ({field: item.title, filter: item.filter}),
                     ),

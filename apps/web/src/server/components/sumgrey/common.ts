@@ -198,7 +198,7 @@ export function sendError(req: Request, res: Response, error: unknown) {
 
 // Entry names accept letters (accents included), digits, spaces and a few symbols, and must
 // start and end with a letter or digit (same rule as the meta service).
-const NAME_FORBIDDEN = /[^\wÀ-ÖØ-öø-ÿĀ-ž@()%.,:;'| \-–—$*&?!¿¡]/g;
+const NAME_FORBIDDEN = /[^\wÀ-ÖØ-öø-ÿĀ-ž@()%.,:;'·| \-–—$*&?!¿¡]/g;
 
 export function toEntryName(title: string, fallback = 'Datos') {
     const name = title

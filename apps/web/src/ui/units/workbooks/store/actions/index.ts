@@ -5,6 +5,7 @@ import type {ThunkDispatch} from 'redux-thunk';
 import {EntryScope} from 'shared';
 import {showToast} from 'store/actions/toaster';
 import {CounterName, GoalId, reachMetricaGoal} from 'ui/libs/metrica';
+import {getEntryNameErrorMessage} from 'utils/errors/errorByCode';
 
 import type {
     AddFavoriteResponse,
@@ -588,7 +589,7 @@ export const renameEntry = ({
                     logger.logError('workbooks/renameEntry failed', error);
                     dispatch(
                         showToast({
-                            title: error.message,
+                            title: getEntryNameErrorMessage(error),
                             error,
                         }),
                     );
